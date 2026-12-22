@@ -16,8 +16,10 @@ DIGITAL PHOTO FRAME FOR AN OLD IPAD — SETUP
    - JPG, PNG and iPhone HEIC photos all work.
    - In index.html, SETTINGS lets you change the interval, shuffle, clock, fit,
      the blurred fill beside portrait photos, and switch the place or date off.
-   - Portrait photos on the horizontal screen: the sides are filled with a soft,
-     blurred copy of the same photo instead of black bars (blurFill).
+   - Upright iPhone photos fill the whole upright screen. Horizontal photos get
+     a soft, blurred copy of the same photo above and below instead of black
+     bars (blurFill). If you ever turn the iPad on its side, the page adapts
+     by itself: then the blurred fill appears beside upright photos.
 
 2. PUT IT ONLINE FOR FREE (GitHub Pages)
    - Make a free account at github.com.
@@ -31,8 +33,8 @@ DIGITAL PHOTO FRAME FOR AN OLD IPAD — SETUP
 3. ON THE IPAD
    - Open the address in Safari.
    - Share button -> "Add to Home Screen". Open it from the new icon: full screen.
-   - LANDSCAPE: stand the iPad on its side, then lock the rotation so it
-     stays horizontal:
+   - UPRIGHT (portrait): stand the iPad upright, then lock the rotation so it
+     stays vertical:
        * swipe open Control Center and tap the rotation lock (padlock) icon,
          or on older iPads with a side switch, set the switch to lock rotation
          (Settings -> General -> "Use Side Switch to: Lock Rotation");
