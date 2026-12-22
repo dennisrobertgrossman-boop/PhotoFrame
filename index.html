@@ -59,7 +59,7 @@
 <div id="caption"></div>
 <div id="clock"><div id="time"></div><div id="date"></div></div>
 <div id="paused">&#10074;&#10074; Szünet</div>
-<div id="empty">Még nincs fotó. Tölts fel képeket a photos mappába, és írd be a nevüket a PHOTOS listába.</div>
+<div id="empty">Még nincs fotó. Tölts fel képeket a GitHubon a photos mappába, pár perc múlva megjelennek.</div>
 
 <script>
 /* ===================== SETTINGS (edit these) ===================== */
@@ -70,15 +70,11 @@ var SETTINGS = {
   fit: 'contain'     // 'contain' = whole photo visible, 'cover' = fill screen (may crop)
 };
 
-/* ===================== PHOTOS (edit this list) =====================
-   1. Put the photo into the "photos" folder.
-   2. Add a line here: { file: 'filename.jpg', caption: 'optional text' },
-   File names are case-sensitive: IMG_1234.JPG is not the same as img_1234.jpg. */
-var PHOTOS = [
-  { file: 'photo1.jpg', caption: 'Sample caption' },
-  { file: 'photo2.jpg', caption: '' },
-  { file: 'photo3.jpg', caption: '' }
-];
+/* ===================== PHOTOS =====================
+   Nothing to edit here. Just upload photos into the "photos" folder on GitHub.
+   GitHub then shrinks them and writes the list (photos.json) by itself. */
+var PHOTOS = [];
+var RELOAD_HOURS = 6; // reload the page every few hours to pick up new photos
 
 /* ===================== CODE (no need to edit) ===================== */
 (function () {
@@ -170,12 +166,30 @@ var PHOTOS = [
     document.getElementById('clock').style.display = 'none';
   }
 
-  if (PHOTOS.length === 0) {
-    document.getElementById('empty').style.display = 'block';
-  } else {
+  function start() {
+    if (PHOTOS.length === 0) {
+      document.getElementById('empty').style.display = 'block';
+      setTimeout(function () { location.reload(); }, 5 * 60 * 1000);
+      return;
+    }
     buildOrder();
     showNext();
   }
+
+  // Load the photo list that GitHub writes automatically.
+  var xhr = new XMLHttpRequest();
+  xhr.open('GET', 'photos.json?t=' + new Date().getTime(), true);
+  xhr.onreadystatechange = function () {
+    if (xhr.readyState !== 4) { return; }
+    try {
+      var names = JSON.parse(xhr.responseText);
+      for (var i = 0; i < names.length; i++) { PHOTOS.push({ file: names[i], caption: '' }); }
+    } catch (err) { /* list missing or broken: show the empty message */ }
+    start();
+  };
+  xhr.send();
+
+  setTimeout(function () { location.reload(); }, RELOAD_HOURS * 60 * 60 * 1000);
 })();
 </script>
 </body>

@@ -1,11 +1,13 @@
 DIGITAL PHOTO FRAME FOR AN OLD IPAD — SETUP
 
 1. ADD PHOTOS
-   - Put your photos (JPG) into the "photos" folder. Delete the 3 sample photos.
-   - Tip: shrink them to about 2000 px wide first; old iPads choke on huge files.
-   - Open index.html in a text editor and update the PHOTOS list with the exact
-     file names (case-sensitive). Captions are optional.
-   - In SETTINGS you can change the interval, shuffle, clock and fit.
+   - On github.com open the repository -> photos folder -> Add file -> Upload files.
+   - Drop the photos in (the web upload takes up to 100 files at a time) -> Commit.
+   - That's all. Within a few minutes GitHub shrinks big photos to 2000 px and
+     updates the photo list (photos.json) by itself. You never edit any code.
+   - You can delete the 3 sample photos the same way (open one -> Delete file).
+   - Use JPG or PNG. iPhone HEIC photos will not show; export them as JPG.
+   - In index.html, SETTINGS lets you change the interval, shuffle, clock and fit.
 
 2. PUT IT ONLINE FOR FREE (GitHub Pages)
    - Make a free account at github.com.
@@ -26,8 +28,7 @@ DIGITAL PHOTO FRAME FOR AN OLD IPAD — SETUP
 
 4. USING IT
    - Tap the screen to pause / resume.
-   - To add photos later: upload them to the repository and add the names to
-     the PHOTOS list. The iPad picks them up the next time the page reloads.
+   - New photos appear on the iPad by themselves: the page reloads every 6 hours.
 
 Safety: an old iPad plugged in all day can have a swelling battery. If the
 screen starts to bulge or lift, unplug it and stop using it.

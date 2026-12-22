@@ -1,0 +1,51 @@
+name: Update photo list
+
+on:
+  push:
+    branches: [main]
+    paths: ['photos/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-photos
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Shrink large photos to max 2000 px
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick >/dev/null
+          find photos -maxdepth 1 -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' \) -print0 |
+          while IFS= read -r -d '' f; do
+            w=$(identify -format '%w' "$f[0]" 2>/dev/null || echo 0)
+            h=$(identify -format '%h' "$f[0]" 2>/dev/null || echo 0)
+            if [ "$w" -gt 2000 ] || [ "$h" -gt 2000 ]; then
+              mogrify -auto-orient -resize '2000x2000>' -quality 82 "$f"
+              echo "Resized: $f"
+            fi
+          done
+
+      - name: Write photos.json
+        run: |
+          python3 - <<'PY'
+          import json, os
+          exts = ('.jpg', '.jpeg', '.png', '.gif')
+          files = sorted(f for f in os.listdir('photos') if f.lower().endswith(exts) and not f.startswith('.'))
+          with open('photos.json', 'w') as fh:
+              json.dump(files, fh, ensure_ascii=False, indent=0)
+          print(len(files), 'photos')
+          PY
+
+      - name: Commit changes
+        run: |
+          git config user.name "photo-list-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A photos photos.json
+          git diff --cached --quiet || git commit -m "Update photo list" && git push
