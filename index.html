@@ -27,9 +27,9 @@
   }
   .slide.show { opacity: 1; }
   #caption {
-    position: absolute; left: 0; right: 0; bottom: 28px;
-    text-align: center; color: #fff; font-size: 22px; font-weight: 300;
-    letter-spacing: 0.5px; padding: 0 24px;
+    position: absolute; right: 24px; bottom: 20px; max-width: 70%;
+    text-align: right; color: #fff; font-size: 18px; font-weight: 300;
+    letter-spacing: 0.3px; line-height: 1.35;
     text-shadow: 0 1px 6px rgba(0,0,0,0.9);
     opacity: 0;
     -webkit-transition: opacity 1.5s ease-in-out;
@@ -67,7 +67,9 @@ var SETTINGS = {
   interval: 15,      // seconds per photo
   shuffle: true,     // true = random order, false = list order
   showClock: true,   // true = show clock and date in the corner
-  fit: 'contain'     // 'contain' = whole photo visible, 'cover' = fill screen (may crop)
+  fit: 'contain',    // 'contain' = whole photo visible, 'cover' = fill screen (may crop)
+  showPlace: true,   // show where the photo was taken (bottom right)
+  showDate: true     // show when the photo was taken (bottom right)
 };
 
 /* ===================== PHOTOS =====================
@@ -102,6 +104,18 @@ var RELOAD_HOURS = 6; // reload the page every few hours to pick up new photos
     }
   }
 
+  function photoInfo(p) {
+    var parts = [];
+    if (SETTINGS.showPlace && p.place) { parts.push(p.place); }
+    if (SETTINGS.showDate && p.date) {
+      var d = p.date.split('-');
+      if (d.length === 3) {
+        parts.push(d[0] + '. ' + MONTHS[parseInt(d[1], 10) - 1] + ' ' + parseInt(d[2], 10) + '.');
+      }
+    }
+    return parts.join(' \u00b7 ');
+  }
+
   function photoUrl(p) { return 'photos/' + encodeURIComponent(p.file); }
 
   function schedule(seconds) {
@@ -116,8 +130,9 @@ var RELOAD_HOURS = 6; // reload the page every few hours to pick up new photos
     slides[current].className = 'slide';
     captionEl.className = '';
     setTimeout(function () {
-      captionEl.textContent = photo.caption || '';
-      if (photo.caption) { captionEl.className = 'show'; }
+      var text = photoInfo(photo);
+      captionEl.textContent = text;
+      if (text) { captionEl.className = 'show'; }
     }, 700);
     current = next;
     schedule(SETTINGS.interval);
@@ -183,7 +198,11 @@ var RELOAD_HOURS = 6; // reload the page every few hours to pick up new photos
     if (xhr.readyState !== 4) { return; }
     try {
       var names = JSON.parse(xhr.responseText);
-      for (var i = 0; i < names.length; i++) { PHOTOS.push({ file: names[i], caption: '' }); }
+      for (var i = 0; i < names.length; i++) {
+        var item = names[i];
+        if (typeof item === 'string') { item = { file: item }; }
+        if (item && item.file) { PHOTOS.push(item); }
+      }
     } catch (err) { /* list missing or broken: show the empty message */ }
     start();
   };

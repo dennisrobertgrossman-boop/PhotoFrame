@@ -19,52 +19,25 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
       - name: Install image tools
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick libheif-examples >/dev/null
+        run: pip install --quiet pillow pillow-heif reverse_geocoder babel
 
-      - name: Convert iPhone HEIC photos to JPG
-        run: |
-          find photos -maxdepth 1 -type f \( -iname '*.heic' -o -iname '*.heif' \) -print0 |
-          while IFS= read -r -d '' f; do
-            base="${f%.*}"
-            out="$base.jpg"
-            n=1
-            while [ -e "$out" ]; do out="${base}_$n.jpg"; n=$((n+1)); done
-            if heif-convert -q 90 "$f" "$out" >/dev/null; then
-              rm -f "$f"
-              rm -f "${base}"-depth*.jpg "${base}"-aux*.jpg 2>/dev/null || true
-              echo "Converted: $f -> $out"
-            else
-              echo "Could not convert: $f"
-            fi
-          done
-
-      - name: Shrink large photos to max 2000 px
-        run: |
-          find photos -maxdepth 1 -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' \) -print0 |
-          while IFS= read -r -d '' f; do
-            w=$(identify -format '%w' "$f[0]" 2>/dev/null || echo 0)
-            h=$(identify -format '%h' "$f[0]" 2>/dev/null || echo 0)
-            if [ "$w" -gt 2000 ] || [ "$h" -gt 2000 ]; then
-              mogrify -auto-orient -resize '2000x2000>' -quality 82 "$f"
-              echo "Resized: $f"
-            fi
-          done
-
-      - name: Write photos.json
-        run: |
-          python3 - <<'PY'
-          import json, os
-          exts = ('.jpg', '.jpeg', '.png', '.gif')
-          files = sorted(f for f in os.listdir('photos') if f.lower().endswith(exts) and not f.startswith('.'))
-          with open('photos.json', 'w') as fh:
-              json.dump(files, fh, ensure_ascii=False, indent=0)
-          print(len(files), 'photos')
-          PY
+      - name: Convert, shrink, read date and place, write photos.json
+        run: python scripts/process_photos.py
 
       - name: Commit changes
         run: |
           git config user.name "photo-list-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A photos photos.json
-          git diff --cached --quiet || git commit -m "Update photo list" && git push
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git commit -m "Update photo list"
+            git pull --rebase
+            git push
+          fi
