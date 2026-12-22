@@ -1,5 +1,19 @@
 [
-"photo1.jpg",
-"photo2.jpg",
-"photo3.jpg"
+{
+"file": "IMG_GPS_TEST.jpg",
+"date": "2025-06-21",
+"place": "Amsterdam, Hollandia"
+},
+{
+"file": "IMG_TEST.jpg"
+},
+{
+"file": "photo1.jpg"
+},
+{
+"file": "photo2.jpg"
+},
+{
+"file": "photo3.jpg"
+}
 ]
