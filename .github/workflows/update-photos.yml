@@ -19,9 +19,28 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Install image tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick libheif-examples >/dev/null
+
+      - name: Convert iPhone HEIC photos to JPG
+        run: |
+          find photos -maxdepth 1 -type f \( -iname '*.heic' -o -iname '*.heif' \) -print0 |
+          while IFS= read -r -d '' f; do
+            base="${f%.*}"
+            out="$base.jpg"
+            n=1
+            while [ -e "$out" ]; do out="${base}_$n.jpg"; n=$((n+1)); done
+            if heif-convert -q 90 "$f" "$out" >/dev/null; then
+              rm -f "$f"
+              rm -f "${base}"-depth*.jpg "${base}"-aux*.jpg 2>/dev/null || true
+              echo "Converted: $f -> $out"
+            else
+              echo "Could not convert: $f"
+            fi
+          done
+
       - name: Shrink large photos to max 2000 px
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick >/dev/null
           find photos -maxdepth 1 -type f \( -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.png' \) -print0 |
           while IFS= read -r -d '' f; do
             w=$(identify -format '%w' "$f[0]" 2>/dev/null || echo 0)
