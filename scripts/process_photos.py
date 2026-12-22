@@ -13,13 +13,14 @@ import os
 import re
 from datetime import datetime
 
-from PIL import Image, ImageOps
+from PIL import Image, ImageFilter, ImageOps
 import pillow_heif
 
 pillow_heif.register_heif_opener()
 
 PHOTO_DIR = 'photos'
 LIST_FILE = 'photos.json'
+BG_DIR = 'backgrounds'   # small blurred copies that fill the black bars
 MAX_SIDE = 2000
 READY_EXT = ('.jpg', '.jpeg', '.png')
 HEIC_EXT = ('.heic', '.heif')
@@ -98,6 +99,20 @@ def place_names(coords):
     return names
 
 
+def make_background(name):
+    """Tiny, blurred, darkened copy used behind portrait photos on a landscape screen."""
+    out = os.path.join(BG_DIR, os.path.splitext(name)[0] + '.jpg')
+    if os.path.exists(out):
+        return out
+    with Image.open(os.path.join(PHOTO_DIR, name)) as im:
+        im = im.convert('RGB')
+        im.thumbnail((200, 200))
+        im = im.filter(ImageFilter.GaussianBlur(6))
+        im = Image.eval(im, lambda v: int(v * 0.55))
+        im.save(out, 'JPEG', quality=70)
+    return out
+
+
 def free_name(base):
     out = base + '.jpg'
     n = 1
@@ -160,6 +175,20 @@ def main():
 
     present = set(os.listdir(PHOTO_DIR))
     final = [entries[f] for f in sorted(entries) if f in present]
+
+    # blurred backgrounds: make missing ones, remove ones whose photo was deleted
+    os.makedirs(BG_DIR, exist_ok=True)
+    keep = set()
+    for entry in final:
+        try:
+            bg = make_background(entry['file'])
+            entry['bg'] = bg.replace(os.sep, '/')
+            keep.add(os.path.basename(bg))
+        except Exception as err:
+            print('No background for %s: %s' % (entry['file'], err))
+    for f in os.listdir(BG_DIR):
+        if f not in keep:
+            os.remove(os.path.join(BG_DIR, f))
     with open(LIST_FILE, 'w', encoding='utf-8') as fh:
         json.dump(final, fh, ensure_ascii=False, indent=0)
     print('%d photos in the list' % len(final))

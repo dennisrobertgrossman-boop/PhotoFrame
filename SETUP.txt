@@ -15,7 +15,9 @@ DIGITAL PHOTO FRAME FOR AN OLD IPAD — SETUP
    - You can delete the 3 sample photos the same way (open one -> Delete file).
    - JPG, PNG and iPhone HEIC photos all work.
    - In index.html, SETTINGS lets you change the interval, shuffle, clock, fit,
-     and switch the place or date label off.
+     the blurred fill beside portrait photos, and switch the place or date off.
+   - Portrait photos on the horizontal screen: the sides are filled with a soft,
+     blurred copy of the same photo instead of black bars (blurFill).
 
 2. PUT IT ONLINE FOR FREE (GitHub Pages)
    - Make a free account at github.com.
@@ -29,6 +31,13 @@ DIGITAL PHOTO FRAME FOR AN OLD IPAD — SETUP
 3. ON THE IPAD
    - Open the address in Safari.
    - Share button -> "Add to Home Screen". Open it from the new icon: full screen.
+   - LANDSCAPE: stand the iPad on its side, then lock the rotation so it
+     stays horizontal:
+       * swipe open Control Center and tap the rotation lock (padlock) icon,
+         or on older iPads with a side switch, set the switch to lock rotation
+         (Settings -> General -> "Use Side Switch to: Lock Rotation");
+       * and in Guided Access (below), tap Options and switch Motion OFF:
+         then the screen cannot turn while the frame is running.
    - Settings -> Display & Brightness (or General) -> Auto-Lock -> Never.
    - Settings -> General -> Accessibility -> Guided Access -> On, set a passcode.
      Open the frame, triple-click the Home button -> Start. It is now locked to the frame.

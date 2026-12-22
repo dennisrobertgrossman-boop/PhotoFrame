@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "photo-list-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A photos photos.json
+          git add -A photos photos.json backgrounds
           if git diff --cached --quiet; then
             echo "Nothing to commit"
           else
