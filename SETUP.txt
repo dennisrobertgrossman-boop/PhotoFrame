@@ -1,0 +1,33 @@
+DIGITAL PHOTO FRAME FOR AN OLD IPAD — SETUP
+
+1. ADD PHOTOS
+   - Put your photos (JPG) into the "photos" folder. Delete the 3 sample photos.
+   - Tip: shrink them to about 2000 px wide first; old iPads choke on huge files.
+   - Open index.html in a text editor and update the PHOTOS list with the exact
+     file names (case-sensitive). Captions are optional.
+   - In SETTINGS you can change the interval, shuffle, clock and fit.
+
+2. PUT IT ONLINE FOR FREE (GitHub Pages)
+   - Make a free account at github.com.
+   - New repository -> name it e.g. "photo-frame" -> Public -> Create.
+   - "uploading an existing file" -> drag in index.html and the photos folder -> Commit.
+   - Settings -> Pages -> Source: "Deploy from a branch", Branch: main, / (root) -> Save.
+   - After 1-2 minutes the address appears there, e.g.
+     https://YOURNAME.github.io/photo-frame/
+   (Alternative without an account: drag the folder onto app.netlify.com/drop.)
+
+3. ON THE IPAD
+   - Open the address in Safari.
+   - Share button -> "Add to Home Screen". Open it from the new icon: full screen.
+   - Settings -> Display & Brightness (or General) -> Auto-Lock -> Never.
+   - Settings -> General -> Accessibility -> Guided Access -> On, set a passcode.
+     Open the frame, triple-click the Home button -> Start. It is now locked to the frame.
+     Triple-click again + passcode to exit.
+
+4. USING IT
+   - Tap the screen to pause / resume.
+   - To add photos later: upload them to the repository and add the names to
+     the PHOTOS list. The iPad picks them up the next time the page reloads.
+
+Safety: an old iPad plugged in all day can have a swelling battery. If the
+screen starts to bulge or lift, unplug it and stop using it.

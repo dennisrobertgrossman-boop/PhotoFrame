@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>Photo Frame</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Photos">
+<style>
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%;
+    background: #000; overflow: hidden;
+    font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-user-select: none; -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: rgba(0,0,0,0);
+    cursor: pointer;
+  }
+  .slide {
+    position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+    background-color: #000; background-repeat: no-repeat;
+    background-position: center center;
+    -webkit-background-size: contain; background-size: contain;
+    opacity: 0;
+    -webkit-transition: opacity 1.5s ease-in-out;
+    transition: opacity 1.5s ease-in-out;
+  }
+  .slide.show { opacity: 1; }
+  #caption {
+    position: absolute; left: 0; right: 0; bottom: 28px;
+    text-align: center; color: #fff; font-size: 22px; font-weight: 300;
+    letter-spacing: 0.5px; padding: 0 24px;
+    text-shadow: 0 1px 6px rgba(0,0,0,0.9);
+    opacity: 0;
+    -webkit-transition: opacity 1.5s ease-in-out;
+    transition: opacity 1.5s ease-in-out;
+  }
+  #caption.show { opacity: 1; }
+  #clock {
+    position: absolute; top: 18px; right: 24px; text-align: right;
+    color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,0.9);
+  }
+  #time { font-size: 40px; font-weight: 300; line-height: 1.1; }
+  #date { font-size: 16px; opacity: 0.85; }
+  #paused {
+    position: absolute; top: 50%; left: 0; right: 0; margin-top: -20px;
+    text-align: center; color: #fff; font-size: 26px;
+    text-shadow: 0 1px 6px rgba(0,0,0,0.9); display: none;
+  }
+  #empty {
+    position: absolute; top: 40%; left: 0; right: 0; text-align: center;
+    color: #aaa; font-size: 20px; padding: 0 30px; display: none;
+  }
+</style>
+</head>
+<body>
+<div id="a" class="slide"></div>
+<div id="b" class="slide"></div>
+<div id="caption"></div>
+<div id="clock"><div id="time"></div><div id="date"></div></div>
+<div id="paused">&#10074;&#10074; Szünet</div>
+<div id="empty">Még nincs fotó. Tölts fel képeket a photos mappába, és írd be a nevüket a PHOTOS listába.</div>
+
+<script>
+/* ===================== SETTINGS (edit these) ===================== */
+var SETTINGS = {
+  interval: 15,      // seconds per photo
+  shuffle: true,     // true = random order, false = list order
+  showClock: true,   // true = show clock and date in the corner
+  fit: 'contain'     // 'contain' = whole photo visible, 'cover' = fill screen (may crop)
+};
+
+/* ===================== PHOTOS (edit this list) =====================
+   1. Put the photo into the "photos" folder.
+   2. Add a line here: { file: 'filename.jpg', caption: 'optional text' },
+   File names are case-sensitive: IMG_1234.JPG is not the same as img_1234.jpg. */
+var PHOTOS = [
+  { file: 'photo1.jpg', caption: 'Sample caption' },
+  { file: 'photo2.jpg', caption: '' },
+  { file: 'photo3.jpg', caption: '' }
+];
+
+/* ===================== CODE (no need to edit) ===================== */
+(function () {
+  var slides = [document.getElementById('a'), document.getElementById('b')];
+  var captionEl = document.getElementById('caption');
+  var pausedEl = document.getElementById('paused');
+  var current = 0, index = -1, order = [], timer = null, paused = false, failures = 0;
+  var MONTHS = ['január', 'február', 'március', 'április', 'május', 'június',
+                'július', 'augusztus', 'szeptember', 'október', 'november', 'december'];
+  var DAYS = ['vasárnap', 'hétfő', 'kedd', 'szerda', 'csütörtök', 'péntek', 'szombat'];
+
+  for (var s = 0; s < slides.length; s++) {
+    slides[s].style.webkitBackgroundSize = SETTINGS.fit;
+    slides[s].style.backgroundSize = SETTINGS.fit;
+  }
+
+  function buildOrder() {
+    order = [];
+    for (var i = 0; i < PHOTOS.length; i++) { order.push(i); }
+    if (SETTINGS.shuffle) {
+      for (var j = order.length - 1; j > 0; j--) {
+        var k = Math.floor(Math.random() * (j + 1));
+        var t = order[j]; order[j] = order[k]; order[k] = t;
+      }
+    }
+  }
+
+  function photoUrl(p) { return 'photos/' + encodeURIComponent(p.file); }
+
+  function schedule(seconds) {
+    clearTimeout(timer);
+    if (!paused) { timer = setTimeout(showNext, seconds * 1000); }
+  }
+
+  function swap(photo) {
+    var next = 1 - current;
+    slides[next].style.backgroundImage = 'url("' + photoUrl(photo) + '")';
+    slides[next].className = 'slide show';
+    slides[current].className = 'slide';
+    captionEl.className = '';
+    setTimeout(function () {
+      captionEl.textContent = photo.caption || '';
+      if (photo.caption) { captionEl.className = 'show'; }
+    }, 700);
+    current = next;
+    schedule(SETTINGS.interval);
+  }
+
+  function showNext() {
+    index++;
+    if (index >= order.length) { buildOrder(); index = 0; }
+    var photo = PHOTOS[order[index]];
+    var img = new Image();
+    img.onload = function () { failures = 0; swap(photo); };
+    img.onerror = function () {
+      failures++;
+      schedule(failures > PHOTOS.length ? 30 : 1); // skip a missing photo
+    };
+    img.src = photoUrl(photo);
+  }
+
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+  function updateClock() {
+    var d = new Date();
+    document.getElementById('time').textContent = d.getHours() + ':' + pad(d.getMinutes());
+    document.getElementById('date').textContent =
+      MONTHS[d.getMonth()] + ' ' + d.getDate() + '., ' + DAYS[d.getDay()];
+  }
+
+  function togglePause() {
+    paused = !paused;
+    pausedEl.style.display = paused ? 'block' : 'none';
+    if (paused) { clearTimeout(timer); } else { showNext(); }
+  }
+
+  var touched = false;
+  document.addEventListener('touchend', function (e) {
+    touched = true; e.preventDefault(); togglePause();
+  }, false);
+  document.addEventListener('click', function () {
+    if (!touched) { togglePause(); }
+  }, false);
+  document.addEventListener('touchmove', function (e) { e.preventDefault(); }, false);
+
+  if (SETTINGS.showClock) {
+    updateClock();
+    setInterval(updateClock, 10000);
+  } else {
+    document.getElementById('clock').style.display = 'none';
+  }
+
+  if (PHOTOS.length === 0) {
+    document.getElementById('empty').style.display = 'block';
+  } else {
+    buildOrder();
+    showNext();
+  }
+})();
+</script>
+</body>
+</html>
