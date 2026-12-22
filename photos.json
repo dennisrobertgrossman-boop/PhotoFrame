@@ -1,11 +1,14 @@
 [
 {
-"file": "photo1.jpg"
+"file": "photo1.jpg",
+"bg": "backgrounds/photo1.jpg"
 },
 {
-"file": "photo2.jpg"
+"file": "photo2.jpg",
+"bg": "backgrounds/photo2.jpg"
 },
 {
-"file": "photo3.jpg"
+"file": "photo3.jpg",
+"bg": "backgrounds/photo3.jpg"
 }
 ]
