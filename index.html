@@ -76,7 +76,7 @@ var SETTINGS = {
    Nothing to edit here. Just upload photos into the "photos" folder on GitHub.
    GitHub then shrinks them and writes the list (photos.json) by itself. */
 var PHOTOS = [];
-var RELOAD_HOURS = 6; // reload the page every few hours to pick up new photos
+var REFRESH_HOURS = 6; // look for new photos every few hours
 
 /* ===================== CODE (no need to edit) ===================== */
 (function () {
@@ -94,12 +94,16 @@ var RELOAD_HOURS = 6; // reload the page every few hours to pick up new photos
   }
 
   function buildOrder() {
+    var last = order.length ? order[order.length - 1] : -1;
     order = [];
     for (var i = 0; i < PHOTOS.length; i++) { order.push(i); }
     if (SETTINGS.shuffle) {
       for (var j = order.length - 1; j > 0; j--) {
         var k = Math.floor(Math.random() * (j + 1));
         var t = order[j]; order[j] = order[k]; order[k] = t;
+      }
+      if (order.length > 1 && order[0] === last) {
+        order[0] = order[order.length - 1]; order[order.length - 1] = last;
       }
     }
   }
@@ -139,6 +143,7 @@ var RELOAD_HOURS = 6; // reload the page every few hours to pick up new photos
   }
 
   function showNext() {
+    if (PHOTOS.length === 0) { return; }
     index++;
     if (index >= order.length) { buildOrder(); index = 0; }
     var photo = PHOTOS[order[index]];
@@ -181,34 +186,44 @@ var RELOAD_HOURS = 6; // reload the page every few hours to pick up new photos
     document.getElementById('clock').style.display = 'none';
   }
 
-  function start() {
-    if (PHOTOS.length === 0) {
-      document.getElementById('empty').style.display = 'block';
-      setTimeout(function () { location.reload(); }, 5 * 60 * 1000);
-      return;
-    }
-    buildOrder();
-    showNext();
-  }
-
-  // Load the photo list that GitHub writes automatically.
-  var xhr = new XMLHttpRequest();
-  xhr.open('GET', 'photos.json?t=' + new Date().getTime(), true);
-  xhr.onreadystatechange = function () {
-    if (xhr.readyState !== 4) { return; }
-    try {
-      var names = JSON.parse(xhr.responseText);
-      for (var i = 0; i < names.length; i++) {
-        var item = names[i];
-        if (typeof item === 'string') { item = { file: item }; }
-        if (item && item.file) { PHOTOS.push(item); }
+  // Load the photo list that GitHub writes automatically. If the internet is
+  // down, keep showing the photos we already have and try again later
+  // (never reload the whole page: offline, that would leave an error screen).
+  var started = false;
+  function loadList() {
+    var xhr = new XMLHttpRequest();
+    xhr.open('GET', 'photos.json?t=' + new Date().getTime(), true);
+    xhr.onreadystatechange = function () {
+      if (xhr.readyState !== 4) { return; }
+      var list = null;
+      if (xhr.status === 200) {
+        try {
+          var names = JSON.parse(xhr.responseText);
+          list = [];
+          for (var i = 0; i < names.length; i++) {
+            var item = names[i];
+            if (typeof item === 'string') { item = { file: item }; }
+            if (item && item.file) { list.push(item); }
+          }
+        } catch (err) { list = null; }
       }
-    } catch (err) { /* list missing or broken: show the empty message */ }
-    start();
-  };
-  xhr.send();
-
-  setTimeout(function () { location.reload(); }, RELOAD_HOURS * 60 * 60 * 1000);
+      if (list !== null) {
+        PHOTOS = list;
+        order = []; index = -1;   // new round with the new list
+      }
+      var emptyEl = document.getElementById('empty');
+      if (PHOTOS.length === 0) {
+        emptyEl.style.display = 'block';
+        setTimeout(loadList, 5 * 60 * 1000);   // try again in 5 minutes
+        return;
+      }
+      emptyEl.style.display = 'none';
+      if (!started) { started = true; showNext(); }
+      setTimeout(loadList, (list === null ? 0.25 : REFRESH_HOURS) * 60 * 60 * 1000);
+    };
+    xhr.send();
+  }
+  loadList();
 })();
 </script>
 </body>

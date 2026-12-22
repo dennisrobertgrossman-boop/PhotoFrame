@@ -18,13 +18,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # always the newest state, not the commit that started this run
 
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
       - name: Install image tools
-        run: pip install --quiet pillow pillow-heif reverse_geocoder babel
+        run: pip install --quiet pillow pillow-heif reverse_geocode babel
 
       - name: Convert, shrink, read date and place, write photos.json
         run: python scripts/process_photos.py

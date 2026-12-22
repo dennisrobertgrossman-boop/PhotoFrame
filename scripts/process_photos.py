@@ -10,6 +10,7 @@ then write photos.json with file name, date and place for every photo.
 """
 import json
 import os
+import re
 from datetime import datetime
 
 from PIL import Image, ImageOps
@@ -59,6 +60,9 @@ def read_date(exif):
 
 
 def to_degrees(value, ref):
+    if isinstance(ref, bytes):
+        ref = ref.decode('ascii', 'ignore')
+    ref = (ref or '').strip().upper()
     d, m, s = (float(x) for x in value)
     deg = d + m / 60 + s / 3600
     return -deg if ref in ('S', 'W') else deg
@@ -80,13 +84,16 @@ def place_names(coords):
     """Town + country (country in Hungarian) for each coordinate, offline."""
     if not coords:
         return []
-    import reverse_geocoder
+    import reverse_geocode
     from babel import Locale
     countries = Locale('hu').territories
     names = []
-    for hit in reverse_geocoder.search(coords, mode=1, verbose=False):
-        town = hit.get('name') or ''
-        country = countries.get(hit.get('cc', ''), hit.get('cc', ''))
+    for hit in reverse_geocode.search(coords):
+        town = (hit.get('city') or '').strip()
+        # "Budapest VI. kerület" -> "Budapest" (the nearest district is often wrong)
+        town = re.sub(r'\s+[IVXLC]+\.\s*kerület$', '', town)
+        cc = hit.get('country_code', '')
+        country = countries.get(cc, hit.get('country', cc))
         names.append(', '.join(x for x in (town, country) if x))
     return names
 
