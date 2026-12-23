@@ -1,13 +1,5 @@
 [
 {
-"file": "ZZ_TEST_A.jpg",
-"fp": "8cf98db99d79f339239fa3fff1f98dc9ad8f8d8f8dcf8d79bdf9997d197cd96c",
-"size": 326252,
-"taken": "2024-01-01 12:00:00",
-"date": "2024-01-01",
-"bg": "backgrounds/ZZ_TEST_A.jpg"
-},
-{
 "file": "photo1.jpg",
 "bg": "backgrounds/photo1.jpg",
 "fp": "0000000000000000000000000000010001000000000000000000000000000000",
