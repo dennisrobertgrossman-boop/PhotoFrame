@@ -13,7 +13,9 @@ import os
 import re
 from datetime import datetime
 
-from PIL import Image, ImageFilter, ImageOps
+import io
+
+from PIL import Image, ImageCms, ImageFilter, ImageOps
 import pillow_heif
 
 pillow_heif.register_heif_opener()
@@ -48,16 +50,61 @@ def load_list():
     return entries
 
 
-def read_date(exif):
+def read_taken(exif):
+    """When the photo was taken, as 'YYYY-MM-DD HH:MM:SS', or None."""
     sub = exif.get_ifd(EXIF_IFD)
     for raw in (sub.get(DATETIME_ORIGINAL), sub.get(DATETIME_DIGITIZED), exif.get(DATETIME)):
         if not raw:
             continue
         try:
-            return datetime.strptime(str(raw).strip()[:19], '%Y:%m:%d %H:%M:%S').strftime('%Y-%m-%d')
+            return datetime.strptime(str(raw).strip()[:19], '%Y:%m:%d %H:%M:%S').strftime('%Y-%m-%d %H:%M:%S')
         except ValueError:
             continue
     return None
+
+
+SRGB = ImageCms.createProfile('sRGB')
+
+
+def to_srgb(im):
+    """iPhone photos use a wider colour space (Display P3). Convert to standard
+    sRGB so colours stay right after the metadata is removed."""
+    icc = im.info.get('icc_profile')
+    if im.mode not in ('RGB', 'RGBA'):
+        im = im.convert('RGBA' if 'A' in im.getbands() else 'RGB')
+    if not icc:
+        return im
+    try:
+        src = ImageCms.ImageCmsProfile(io.BytesIO(icc))
+        return ImageCms.profileToProfile(im, src, SRGB, outputMode=im.mode)
+    except Exception:
+        return im
+
+
+def fingerprint(im):
+    """256-bit picture fingerprint (difference hash). The same photo gives the
+    same or almost the same fingerprint, even after converting or shrinking."""
+    small = im.convert('L').resize((17, 16), Image.BILINEAR)
+    px = small.tobytes()
+    bits = 0
+    for row in range(16):
+        for col in range(16):
+            bits = (bits << 1) | (1 if px[row * 17 + col] > px[row * 17 + col + 1] else 0)
+    return '%064x' % bits
+
+
+def distance(a, b):
+    return bin(int(a, 16) ^ int(b, 16)).count('1')
+
+
+def is_duplicate(fp, taken, known):
+    """True if a photo already in the frame looks the same and was taken at the
+    same moment (or one of them has no time). Burst shots taken a second apart
+    are kept."""
+    for other_fp, other_taken in known:
+        if distance(fp, other_fp) <= 6 and (not taken or not other_taken or taken == other_taken):
+            return True
+    return False
 
 
 def to_degrees(value, ref):
@@ -122,53 +169,102 @@ def free_name(base):
     return out
 
 
-def process(path):
-    """Return (new_file_name, date, gps) after converting and shrinking."""
-    with Image.open(path) as im:
-        exif = im.getexif()
-        date = read_date(exif)
+def read_photo(path):
+    """Open a photo upright and in sRGB; return (image, taken, gps, fingerprint)."""
+    with Image.open(path) as src:
+        exif = src.getexif()
+        taken = read_taken(exif)
         gps = read_gps(exif)
-        im = ImageOps.exif_transpose(im)
-        im.thumbnail((MAX_SIDE, MAX_SIDE))
-        is_heic = path.lower().endswith(HEIC_EXT)
-        if is_heic:
-            out = free_name(os.path.splitext(path)[0])
-        else:
-            out = path
-        if out.lower().endswith('.png'):
-            im.save(out, 'PNG')            # saved without metadata
-        else:
-            if im.mode not in ('RGB', 'L'):
-                im = im.convert('RGB')
-            im.save(out, 'JPEG', quality=85)   # saved without metadata
+        icc = src.info.get('icc_profile')
+        im = ImageOps.exif_transpose(src)
+        im.load()
+    if icc:
+        im.info['icc_profile'] = icc
+    im = to_srgb(im)
+    return im, taken, gps, fingerprint(im)
+
+
+def save_photo(im, path):
+    """Shrink, convert HEIC to JPG, save without metadata. Returns the file name."""
+    im.thumbnail((MAX_SIDE, MAX_SIDE))
+    is_heic = path.lower().endswith(HEIC_EXT)
+    if is_heic:
+        out = free_name(os.path.splitext(path)[0])
+    else:
+        out = path
+    if out.lower().endswith('.png'):
+        im.save(out, 'PNG')            # saved without metadata
+    else:
+        if im.mode not in ('RGB', 'L'):
+            im = im.convert('RGB')
+        im.save(out, 'JPEG', quality=85)   # saved without metadata
     if is_heic:
         os.remove(path)
-    return os.path.basename(out), date, gps
+    return os.path.basename(out)
 
 
 def main():
     entries = load_list()
     present = set(os.listdir(PHOTO_DIR))
-    todo = sorted(f for f in present
-                  if f.lower().endswith(READY_EXT + HEIC_EXT) and f not in entries
-                  and not f.startswith('.'))
+    # A photo re-uploaded under exactly the same name replaces the prepared
+    # copy on GitHub: its size changes, so prepare it again.
+    for fname in list(entries):
+        size = entries[fname].get('size')
+        if fname in present and size and os.path.getsize(os.path.join(PHOTO_DIR, fname)) != size:
+            del entries[fname]
+    # shortest names first, so "IMG_1.jpg" is kept and "IMG_1 copy.jpg" is the duplicate
+    todo = sorted((f for f in present
+                   if f.lower().endswith(READY_EXT + HEIC_EXT) and f not in entries
+                   and not f.startswith('.')),
+                  key=lambda f: (len(os.path.splitext(f)[0]), f))
+    # fingerprints of the photos already in the frame
+    known = []
+    for fname, entry in entries.items():
+        if fname not in present:
+            continue
+        if not entry.get('fp'):
+            try:
+                with Image.open(os.path.join(PHOTO_DIR, fname)) as old:
+                    entry['fp'] = fingerprint(to_srgb(ImageOps.exif_transpose(old)))
+            except Exception:
+                continue
+        known.append((entry['fp'], entry.get('taken')))
+        if not entry.get('size'):
+            entry['size'] = os.path.getsize(os.path.join(PHOTO_DIR, fname))
+
     new = []
+    removed = 0
     for name in todo:
+        path = os.path.join(PHOTO_DIR, name)
         try:
-            out, date, gps = process(os.path.join(PHOTO_DIR, name))
+            im, taken, gps, fp = read_photo(path)
         except Exception as err:            # one bad file must not stop the rest
             print('Skipped %s: %s' % (name, err))
             continue
-        print('Prepared %s -> %s (date %s, gps %s)' % (name, out, date, 'yes' if gps else 'no'))
-        new.append({'file': out, 'date': date, 'gps': gps})
+        if is_duplicate(fp, taken, known):
+            im.close()
+            os.remove(path)
+            removed += 1
+            print('Removed duplicate: %s' % name)
+            continue
+        try:
+            out = save_photo(im, path)
+        except Exception as err:
+            print('Skipped %s: %s' % (name, err))
+            continue
+        known.append((fp, taken))
+        print('Prepared %s -> %s (taken %s, gps %s)' % (name, out, taken, 'yes' if gps else 'no'))
+        new.append({'file': out, 'taken': taken, 'gps': gps, 'fp': fp})
 
     with_gps = [n for n in new if n['gps']]
     for item, place in zip(with_gps, place_names([n['gps'] for n in with_gps])):
         item['place'] = place
     for item in new:
-        entry = {'file': item['file']}
-        if item['date']:
-            entry['date'] = item['date']
+        entry = {'file': item['file'], 'fp': item['fp'],
+                 'size': os.path.getsize(os.path.join(PHOTO_DIR, item['file']))}
+        if item['taken']:
+            entry['taken'] = item['taken']
+            entry['date'] = item['taken'][:10]
         if item.get('place'):
             entry['place'] = item['place']
         entries[item['file']] = entry
@@ -191,7 +287,7 @@ def main():
             os.remove(os.path.join(BG_DIR, f))
     with open(LIST_FILE, 'w', encoding='utf-8') as fh:
         json.dump(final, fh, ensure_ascii=False, indent=0)
-    print('%d photos in the list' % len(final))
+    print('%d photos in the list, %d duplicates removed' % (len(final), removed))
 
 
 if __name__ == '__main__':

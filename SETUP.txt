@@ -10,6 +10,9 @@ DIGITAL PHOTO FRAME FOR AN OLD IPAD — SETUP
          (e.g. "Budapest, Magyarország · 2023. július 14."),
        * removes the exact GPS position from the published copy (only the
          town and country stay visible),
+       * removes duplicates: if you upload the same photo twice (even under
+         another name, or once as HEIC and once as JPG), the extra copy is
+         deleted. Burst shots taken a second apart are kept,
        * updates the photo list (photos.json). You never edit any code.
    - Keep your originals elsewhere: the copies on GitHub are the smaller ones.
    - You can delete the 3 sample photos the same way (open one -> Delete file).
