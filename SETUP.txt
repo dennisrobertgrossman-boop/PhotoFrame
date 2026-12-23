@@ -29,7 +29,10 @@ DIGITAL PHOTO FRAME FOR AN OLD IPAD — SETUP
 1b. ADD PHOTOS THE EASY WAY: THE SHARED DRIVE FOLDER
    - Drop photos into the shared Google Drive folder, from any phone or computer.
    - Every night, around 3-4 am, GitHub fetches the new ones and does everything
-     listed above. Videos are ignored. Nothing is changed or deleted in Drive.
+     listed above. Videos are ignored.
+   - Once a photo is on the frame, a small script in Google Drive ("Photo frame
+     clean-up", at script.google.com) moves it from the folder to the trash,
+     where it can be restored for 30 days. Videos and unusable files stay.
    - To run it right away: repository -> Actions -> "Update photo list" ->
      Run workflow.
    - Deleting a photo in Drive does not remove it from the frame. Delete it in
