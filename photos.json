@@ -1,1 +1,4406 @@
-[]
+[
+{
+"file": "000026920007.jpeg",
+"fp": "dc7ffc6fcc7f9c1f34dfb45f7c3f783f783e303e313ef11ec19cc39da3992199",
+"size": 480141,
+"bg": "backgrounds/000026920007.jpeg.jpg"
+},
+{
+"file": "4021.JPG",
+"fp": "000383fec27c073c797ffc7f4cfe34c626c7bc1e851cc3f3c1f1e1a0e389e39c",
+"size": 416947,
+"taken": "2024-08-07 14:13:41",
+"date": "2024-08-07",
+"bg": "backgrounds/4021.JPG"
+},
+{
+"file": "4a5ff51e5f03fc52cb476044c632d725.jpeg",
+"fp": "000000000003000f003f063e0e3f7f3f71bf49bf4d3f59b9db6ec27d83974b77",
+"size": 476538,
+"bg": "backgrounds/4a5ff51e5f03fc52cb476044c632d725.jpeg.jpg"
+},
+{
+"file": "589.jpg",
+"fp": "c9c40fcc07988278622452265326502452005202638c439a0b9a1e523e623ee0",
+"size": 152779,
+"bg": "backgrounds/589.jpg"
+},
+{
+"file": "8006ABD6-012E-45AE-A59D-266D09822FBD.JPG",
+"fp": "36097619f51c859ee198e2cc61c763e3e3a1c720e330e3387ee05a307618749c",
+"size": 445219,
+"taken": "2025-01-25 15:51:40",
+"date": "2025-01-25",
+"bg": "backgrounds/8006ABD6-012E-45AE-A59D-266D09822FBD.JPG"
+},
+{
+"file": "813BA296-B105-4F2F-A230-E99A21E2251D.JPG",
+"fp": "d214e014643064646547768b6707478be3c367033303db22c7066327616f35db",
+"size": 412469,
+"taken": "2024-12-24 18:09:24",
+"date": "2024-12-24",
+"bg": "backgrounds/813BA296-B105-4F2F-A230-E99A21E2251D.JPG"
+},
+{
+"file": "997D7A0E-19BE-4C97-9B83-B6088222C71D.JPG",
+"fp": "f03f601f781f7c1ffe0f7f8e033243283d0f69c138c112c11b941f123c503e70",
+"size": 320423,
+"taken": "2025-01-24 20:39:49",
+"date": "2025-01-24",
+"bg": "backgrounds/997D7A0E-19BE-4C97-9B83-B6088222C71D.JPG"
+},
+{
+"file": "IMG_0006.jpg",
+"fp": "c024f040d880cc203e080800f000f618ba807b86eb22f0ef93c601cc04c50729",
+"size": 562150,
+"taken": "2026-08-23 18:13:35",
+"date": "2026-08-23",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_0006.jpg"
+},
+{
+"file": "IMG_0025.jpg",
+"fp": "80002040100006000008400868087c04b819007b0e0ae700fed8a6f2f4beed6e",
+"size": 526201,
+"taken": "2026-08-24 10:39:03",
+"date": "2026-08-24",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_0025.jpg"
+},
+{
+"file": "IMG_0027.jpg",
+"fp": "06030607000f0017003f000680010c0007002474a034007087e1fe46382d922b",
+"size": 389253,
+"taken": "2026-08-24 10:39:14",
+"date": "2026-08-24",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_0027.jpg"
+},
+{
+"file": "IMG_0028.jpg",
+"fp": "0007001700c7000f000d08c01d000f0e49f900710be17fe7f60bb00b343d6435",
+"size": 531008,
+"taken": "2026-08-24 10:39:19",
+"date": "2026-08-24",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_0028.jpg"
+},
+{
+"file": "IMG_0031.jpg",
+"fp": "6fdd079f0fdf070d07090e050f07c7076306234431400e4523409a9a8cb4ac34",
+"size": 607947,
+"taken": "2026-08-24 10:39:43",
+"date": "2026-08-24",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_0031.jpg"
+},
+{
+"file": "IMG_0043.JPG",
+"fp": "a01a013b9563b66a3a6718435ae218f23933391138a169b6c272c610cf34d330",
+"size": 1247280,
+"taken": "2025-08-11 15:32:40",
+"date": "2025-08-11",
+"place": "Solčava, Szlovénia",
+"bg": "backgrounds/IMG_0043.JPG"
+},
+{
+"file": "IMG_0043_1.jpg",
+"fp": "3c6edc1ef81e3822185b3907fb00f244f48ddc4e9c0e3ca378e171ecf88ffd01",
+"size": 456004,
+"taken": "2026-08-24 12:15:33",
+"date": "2026-08-24",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_0043_1.jpg"
+},
+{
+"file": "IMG_0044.jpg",
+"fp": "18f038f0387c382e38c4f1c2e3a3c320424486448e0c1e143c303827fc07fe03",
+"size": 421868,
+"taken": "2026-08-24 12:15:38",
+"date": "2026-08-24",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_0044.jpg"
+},
+{
+"file": "IMG_0045.jpg",
+"fp": "0c990dc99c68380030533c461c0e390efd0eff07f700ef60efe1e3f163f273e0",
+"size": 488049,
+"taken": "2026-08-24 12:15:48",
+"date": "2026-08-24",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_0045.jpg"
+},
+{
+"file": "IMG_0063.jpg",
+"fp": "387f30ff10ff03cb63c761c713c305e701ff05e713c361c763c7038d10cf15c3",
+"size": 312972,
+"taken": "2026-08-24 17:20:02",
+"date": "2026-08-24",
+"place": "Jackson, Egyesült Államok",
+"bg": "backgrounds/IMG_0063.jpg"
+},
+{
+"file": "IMG_0073.JPG",
+"fp": "00ff04ff01bdcd9d8d638727066f10dd14cc04ecc0d8b0f920f10c930c836d48",
+"size": 1218233,
+"taken": "2025-08-13 15:05:01",
+"date": "2025-08-13",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_0073.JPG"
+},
+{
+"file": "IMG_0095.jpg",
+"fp": "f4899cc71b876cdf84f78027c63750371033842704778c7f998e973c1bd5bec7",
+"size": 673146,
+"taken": "2026-08-25 13:32:42",
+"date": "2026-08-25",
+"place": "Moose Wilson Road, Egyesült Államok",
+"bg": "backgrounds/IMG_0095.jpg"
+},
+{
+"file": "IMG_0102.jpg",
+"fp": "7300f301e383e4e0e0f843798f3c07fe06dec38fc29fe06f724f0f0f0f11c013",
+"size": 603580,
+"taken": "2026-08-25 16:19:21",
+"date": "2026-08-25",
+"place": "Moose Wilson Road, Egyesült Államok",
+"bg": "backgrounds/IMG_0102.jpg"
+},
+{
+"file": "IMG_0132.jpg",
+"fp": "c3d008f001c42104e0060206006f28f6cfd6727c053c35ad978d83dd8af4399e",
+"size": 634769,
+"taken": "2026-08-28 15:06:19",
+"date": "2026-08-28",
+"place": "Panguitch, Egyesült Államok",
+"bg": "backgrounds/IMG_0132.jpg"
+},
+{
+"file": "IMG_0134.jpg",
+"fp": "b00e038400047000b04091e6b3c0e68cf115331721936387e483e600f204fe08",
+"size": 440290,
+"taken": "2026-08-28 15:06:43",
+"date": "2026-08-28",
+"place": "Panguitch, Egyesült Államok",
+"bg": "backgrounds/IMG_0134.jpg"
+},
+{
+"file": "IMG_0135.jpg",
+"fp": "f82c7c031c003000200e006003e947b76eb22be66361274da32cf368715678cc",
+"size": 635980,
+"taken": "2026-08-28 15:08:26",
+"date": "2026-08-28",
+"place": "Panguitch, Egyesült Államok",
+"bg": "backgrounds/IMG_0135.jpg"
+},
+{
+"file": "IMG_0138.jpg",
+"fp": "04040f341c23383f76e236cb12c333e24bf8f8e4f8c079c0edc79f85118449e6",
+"size": 852461,
+"taken": "2026-08-28 15:12:48",
+"date": "2026-08-28",
+"place": "Panguitch, Egyesült Államok",
+"bg": "backgrounds/IMG_0138.jpg"
+},
+{
+"file": "IMG_0143.jpg",
+"fp": "00d370141c3314c270c7f1cfd19f51c934c830cc62cc618c818203820d035222",
+"size": 526465,
+"taken": "2026-08-28 15:14:38",
+"date": "2026-08-28",
+"place": "Panguitch, Egyesült Államok",
+"bg": "backgrounds/IMG_0143.jpg"
+},
+{
+"file": "IMG_0144.jpg",
+"fp": "00f270341c2314c230c7f18fd19f51c936c830e462ec618c818203800c011122",
+"size": 532774,
+"taken": "2026-08-28 15:14:38",
+"date": "2026-08-28",
+"place": "Panguitch, Egyesült Államok",
+"bg": "backgrounds/IMG_0144.jpg"
+},
+{
+"file": "IMG_0153.jpg",
+"fp": "82b3e034706191838d9380c7071f869f863a9b2cbb8c938c1f9e1b8f63cf2f4f",
+"size": 452539,
+"taken": "2026-08-28 15:14:49",
+"date": "2026-08-28",
+"place": "Panguitch, Egyesült Államok",
+"bg": "backgrounds/IMG_0153.jpg"
+},
+{
+"file": "IMG_0155.jpg",
+"fp": "c033e034702199818d9380d7078fc69fc21a1944bbcc93ce1bcf1b8f274f254f",
+"size": 488039,
+"taken": "2026-08-28 15:14:50",
+"date": "2026-08-28",
+"place": "Panguitch, Egyesült Államok",
+"bg": "backgrounds/IMG_0155.jpg"
+},
+{
+"file": "IMG_0157.jpg",
+"fp": "4401412bc41bd607fbe7ffe7882f8c2f90ae84be92be67db0b9083d6c1f381f1",
+"size": 620668,
+"taken": "2026-08-28 15:19:39",
+"date": "2026-08-28",
+"place": "Panguitch, Egyesült Államok",
+"bg": "backgrounds/IMG_0157.jpg"
+},
+{
+"file": "IMG_0172.jpg",
+"fp": "328722872287370c2304260ca65c223a6702ed49cdc7ce4ceffbdfe71f3c01e0",
+"size": 1085078,
+"taken": "2026-08-29 11:59:09",
+"date": "2026-08-29",
+"place": "Hildale, Egyesült Államok",
+"bg": "backgrounds/IMG_0172.jpg"
+},
+{
+"file": "IMG_0175.jpg",
+"fp": "e8e1e1e3d9c351d3594359c25902d902c30cd905913121f020e2e1e3f1f377dc",
+"size": 1206736,
+"taken": "2026-08-29 11:59:20",
+"date": "2026-08-29",
+"place": "Hildale, Egyesült Államok",
+"bg": "backgrounds/IMG_0175.jpg"
+},
+{
+"file": "IMG_0181.jpg",
+"fp": "e8d7c897c88ec98ec9c4ebe099609e7037383f1c3c9c183c18bc399c769c678d",
+"size": 533375,
+"taken": "2026-08-29 15:27:45",
+"date": "2026-08-29",
+"place": "Hildale, Egyesült Államok",
+"bg": "backgrounds/IMG_0181.jpg"
+},
+{
+"file": "IMG_0198.jpg",
+"fp": "d879d909d279b37bb1ebb97e7b1ffa38ff944b06cf376ff67fe4bbfcf3fef1de",
+"size": 388645,
+"taken": "2026-08-31 15:19:15",
+"date": "2026-08-31",
+"place": "Central City, Egyesült Államok",
+"bg": "backgrounds/IMG_0198.jpg"
+},
+{
+"file": "IMG_0330.jpg",
+"fp": "f9c0e7c4e7e01d881f188f18cfc60dc6cf260f2661a273903aa294d2ffc47e61",
+"size": 385342,
+"taken": "2026-09-20 16:38:33",
+"date": "2026-09-20",
+"place": "Nagykovácsi, Magyarország",
+"bg": "backgrounds/IMG_0330.jpg"
+},
+{
+"file": "IMG_0331.jpg",
+"fp": "007f9818987810f21b212793c71bc77e871c872036013489fc0be50e33063a0e",
+"size": 488844,
+"taken": "2026-09-20 16:38:37",
+"date": "2026-09-20",
+"place": "Nagykovácsi, Magyarország",
+"bg": "backgrounds/IMG_0331.jpg"
+},
+{
+"file": "IMG_0337.jpg",
+"fp": "ff83ff9fffdfffc3fd873d8319e132f162e9e3a3e1f092708b3a031f33067b0c",
+"size": 388944,
+"taken": "2026-09-20 16:45:47",
+"date": "2026-09-20",
+"place": "Nagykovácsi, Magyarország",
+"bg": "backgrounds/IMG_0337.jpg"
+},
+{
+"file": "IMG_0341.jpg",
+"fp": "e9c4f78677847f097f317a31cb390f3930ed08afc52f3707f307f9b7f933f912",
+"size": 935212,
+"taken": "2026-09-20 17:03:30",
+"date": "2026-09-20",
+"place": "Nagykovácsi, Magyarország",
+"bg": "backgrounds/IMG_0341.jpg"
+},
+{
+"file": "IMG_0343.jpg",
+"fp": "b38cef80e7817f187f38feaeb38f5233f2b8ed21eda1e0d0ee56f927cba19f84",
+"size": 1026304,
+"taken": "2026-09-20 17:03:41",
+"date": "2026-09-20",
+"place": "Nagykovácsi, Magyarország",
+"bg": "backgrounds/IMG_0343.jpg"
+},
+{
+"file": "IMG_0359.jpg",
+"fp": "1f0cdf01e1cfe3e7e1ef63ef7b7b7b7b5979996919eb18e318e758f718f71c77",
+"size": 689577,
+"taken": "2026-09-24 20:10:25",
+"date": "2026-09-24",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_0359.jpg"
+},
+{
+"file": "IMG_0416.jpg",
+"fp": "23e84343caca83c461c8a9d231d831d833d8c747438107230322071046e0c0ec",
+"size": 541899,
+"taken": "2026-09-25 18:56:50",
+"date": "2026-09-25",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_0416.jpg"
+},
+{
+"file": "IMG_0418.jpg",
+"fp": "03e0434bc2cb83c421c8a1d299d811dc11d8b75297810741072207104260c2e4",
+"size": 540033,
+"taken": "2026-09-25 18:56:51",
+"date": "2026-09-25",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_0418.jpg"
+},
+{
+"file": "IMG_0423.jpg",
+"fp": "160b07039d4f81cb89c989cc89cd4dcc559ed59393e6b262945236d232731970",
+"size": 494929,
+"taken": "2026-09-25 21:06:48",
+"date": "2026-09-25",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_0423.jpg"
+},
+{
+"file": "IMG_0481.jpg",
+"fp": "7f8c3fdc1e98b83ff4f8ec9cf5343b4c4b5e47dc15da3764f7c77787d705ff07",
+"size": 759220,
+"taken": "2026-09-27 13:28:23",
+"date": "2026-09-27",
+"place": "Etyek, Magyarország",
+"bg": "backgrounds/IMG_0481.jpg"
+},
+{
+"file": "IMG_0483.jpg",
+"fp": "1fcf1d271de713e307ff1bdfb99cbe9e32c23bc35981db81d988df869f869f82",
+"size": 589893,
+"taken": "2026-09-27 13:28:28",
+"date": "2026-09-27",
+"place": "Etyek, Magyarország",
+"bg": "backgrounds/IMG_0483.jpg"
+},
+{
+"file": "IMG_0498.jpg",
+"fp": "9e7dbe616e667b04699c49ac4f984f5167212e1b3d079f83879303977cb8f1e9",
+"size": 329246,
+"taken": "2026-09-27 15:37:51",
+"date": "2026-09-27",
+"place": "Etyek, Magyarország",
+"bg": "backgrounds/IMG_0498.jpg"
+},
+{
+"file": "IMG_0500.jpg",
+"fp": "1bb26b16ca5e992cb13cab3eab1e0e1e060c2e489e108e3002c0e398cfcedfc2",
+"size": 383732,
+"taken": "2026-09-27 15:37:58",
+"date": "2026-09-27",
+"place": "Etyek, Magyarország",
+"bg": "backgrounds/IMG_0500.jpg"
+},
+{
+"file": "IMG_0527.jpg",
+"fp": "004707078f8389f319f039f01b27096de94dcd8fc683330b7f07bf8fc799de13",
+"size": 502402,
+"taken": "2026-10-04 16:08:07",
+"date": "2026-10-04",
+"place": "Budakeszi, Magyarország",
+"bg": "backgrounds/IMG_0527.jpg"
+},
+{
+"file": "IMG_0528.jpg",
+"fp": "1cc61ef01cf01eb81fc19b63bc7b18df0f473d641cc4ccc864c4c6e0e678e438",
+"size": 512834,
+"taken": "2026-10-04 16:08:13",
+"date": "2026-10-04",
+"place": "Budakeszi, Magyarország",
+"bg": "backgrounds/IMG_0528.jpg"
+},
+{
+"file": "IMG_0547.jpg",
+"fp": "2a19465d447dc07fc33f611e6e8e6e2fe66db085e183c3e18bc086c463802386",
+"size": 609841,
+"taken": "2026-10-11 17:43:42",
+"date": "2026-10-11",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_0547.jpg"
+},
+{
+"file": "IMG_0561.jpg",
+"fp": "0fc02f002e103c18e44ed44ddc5ecc06c646e303c4e0f4c0dd80ccc0dc40cf50",
+"size": 461895,
+"taken": "2026-10-17 12:46:19",
+"date": "2026-10-17",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_0561.jpg"
+},
+{
+"file": "IMG_0568.jpg",
+"fp": "0780008000000400c401ae61a63086360e301c383838f83878687878f8d8f090",
+"size": 400867,
+"taken": "2026-10-17 15:02:10",
+"date": "2026-10-17",
+"place": "Keszthely, Magyarország",
+"bg": "backgrounds/IMG_0568.jpg"
+},
+{
+"file": "IMG_0573.jpg",
+"fp": "01c7878fc78706c38cdb04580939c1b8c5b073b07938fc3ce81fe807f943f9c0",
+"size": 373732,
+"taken": "2026-10-17 17:28:41",
+"date": "2026-10-17",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_0573.jpg"
+},
+{
+"file": "IMG_0618.jpg",
+"fp": "0c008c000c00148033002601270f6713e078e84ee81be85bc8cd98cfc0e3e8e1",
+"size": 387358,
+"taken": "2026-10-25 11:35:58",
+"date": "2026-10-25",
+"place": "Fót, Magyarország",
+"bg": "backgrounds/IMG_0618.jpg"
+},
+{
+"file": "IMG_0624.jpg",
+"fp": "38300c7040e840c040e080e001e00300065007301e199c093c091c093c0b3e09",
+"size": 288005,
+"taken": "2026-10-25 11:36:17",
+"date": "2026-10-25",
+"place": "Fót, Magyarország",
+"bg": "backgrounds/IMG_0624.jpg"
+},
+{
+"file": "IMG_0691.jpg",
+"fp": "c01ff03ff83ffc1e1e140e330e330eb31f98199a1cd03cf87b29fb31f8f3fcd3",
+"size": 419103,
+"taken": "2026-11-20 11:12:48",
+"date": "2026-11-20",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_0691.jpg"
+},
+{
+"file": "IMG_0705.jpg",
+"fp": "9fedc7ede7cde3dce738f798ff98ff19f719fe1bfe0b9e031c033f037f036603",
+"size": 474904,
+"taken": "2026-11-23 10:23:42",
+"date": "2026-11-23",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_0705.jpg"
+},
+{
+"file": "IMG_0774.JPG",
+"fp": "f3fff1e7f160e26847f86791e53863396b377de23c323c793cf93cf93cd82c58",
+"size": 400760,
+"taken": "2026-12-23 01:01:43",
+"date": "2026-12-23",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_0774.JPG"
+},
+{
+"file": "IMG_1469.JPG",
+"fp": "0001008000800000000000000008000800040020007000581e387c8d748d6e1d",
+"size": 151808,
+"bg": "backgrounds/IMG_1469.JPG"
+},
+{
+"file": "IMG_2680.jpg",
+"fp": "801b8438879d3e3f70b741f621d807d3cce70c965d971885188c188c78891223",
+"size": 842290,
+"taken": "2024-08-13 16:21:07",
+"date": "2024-08-13",
+"place": "Mojstrana, Szlovénia",
+"bg": "backgrounds/IMG_2680.jpg"
+},
+{
+"file": "IMG_2682.jpg",
+"fp": "0f23a607338749966008f04ce187e58767c246809cd1f6d8c9e8c8e9c1e2c9e6",
+"size": 953745,
+"taken": "2024-08-13 16:21:17",
+"date": "2024-08-13",
+"place": "Mojstrana, Szlovénia",
+"bg": "backgrounds/IMG_2682.jpg"
+},
+{
+"file": "IMG_2720.jpg",
+"fp": "1e115a9074c1bc65b671d473c43c2633261b25d925cc244c36edf3e173704397",
+"size": 987090,
+"taken": "2024-08-13 16:43:34",
+"date": "2024-08-13",
+"place": "Mojstrana, Szlovénia",
+"bg": "backgrounds/IMG_2720.jpg"
+},
+{
+"file": "IMG_2725.jpg",
+"fp": "1a884cc0fc65b661b477d038063e063b1a5b98d8144e344d92c1c3e147bec799",
+"size": 1004032,
+"taken": "2024-08-13 16:43:39",
+"date": "2024-08-13",
+"place": "Mojstrana, Szlovénia",
+"bg": "backgrounds/IMG_2725.jpg"
+},
+{
+"file": "IMG_2726.jpg",
+"fp": "1a8cc4c0bc65b661b477d038063e063b125b94d8164fb44d92c143e147bec79d",
+"size": 1006153,
+"taken": "2024-08-13 16:43:40",
+"date": "2024-08-13",
+"place": "Mojstrana, Szlovénia",
+"bg": "backgrounds/IMG_2726.jpg"
+},
+{
+"file": "IMG_2729.jpg",
+"fp": "1c121691dcc0f8cdb661bc76d4780e3e06331d9b94d8144fbc4ddac103e0c7af",
+"size": 979586,
+"taken": "2024-08-13 16:43:42",
+"date": "2024-08-13",
+"place": "Mojstrana, Szlovénia",
+"bg": "backgrounds/IMG_2729.jpg"
+},
+{
+"file": "IMG_2730.jpg",
+"fp": "01870587009700f3409f419d611ce18c8180c9c061e039e848fae0fee0f1c83c",
+"size": 741412,
+"taken": "2024-08-13 16:48:46",
+"date": "2024-08-13",
+"place": "Mojstrana, Szlovénia",
+"bg": "backgrounds/IMG_2730.jpg"
+},
+{
+"file": "IMG_2748.jpg",
+"fp": "107e807100330c071e071707133c56e68ce71ba139a8f918f91cf397e3c4e3c8",
+"size": 523631,
+"taken": "2024-08-14 12:04:42",
+"date": "2024-08-14",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_2748.jpg"
+},
+{
+"file": "IMG_2750.jpg",
+"fp": "327132f332fb40f301e393c3238b289e00ee06831673b5142396b3d215db164d",
+"size": 1142373,
+"taken": "2024-08-14 12:52:12",
+"date": "2024-08-14",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_2750.jpg"
+},
+{
+"file": "IMG_2751.JPEG",
+"fp": "937b81fb81d2019b219f233c433ee59de399c399c30dc30cc31cc31ec31c831c",
+"size": 273329,
+"taken": "2025-07-10 09:50:36",
+"date": "2025-07-10",
+"bg": "backgrounds/IMG_2751.JPEG.jpg"
+},
+{
+"file": "IMG_2757.jpg",
+"fp": "002f043f197f180f041f431f41de615e415f085e8c1e0c3e249fa4f799f31fbb",
+"size": 819937,
+"taken": "2024-08-14 13:20:50",
+"date": "2024-08-14",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_2757.jpg"
+},
+{
+"file": "IMG_2759.jpg",
+"fp": "064b22e36284314c330c2b8c4cae48fc68e645e64ce789a78b278b3b33692361",
+"size": 618317,
+"taken": "2024-08-14 13:22:00",
+"date": "2024-08-14",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_2759.jpg"
+},
+{
+"file": "IMG_2761.jpg",
+"fp": "bbcbf24be81af81a381b3c1b181a189838d93892399b2f1d875f07cf07cf03cf",
+"size": 913321,
+"taken": "2024-08-14 13:27:51",
+"date": "2024-08-14",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_2761.jpg"
+},
+{
+"file": "IMG_2764.jpg",
+"fp": "08df10df399f3d1f1c1f0a1f0e3b0636073345b367373137b83731f630fea2fe",
+"size": 798794,
+"taken": "2024-08-14 13:29:02",
+"date": "2024-08-14",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_2764.jpg"
+},
+{
+"file": "IMG_2769.jpg",
+"fp": "fc00ff00ff00c784c6c405c489c75c1636173afb3ceb7ce3fcc07e087ed3fff3",
+"size": 526742,
+"taken": "2024-08-14 19:34:39",
+"date": "2024-08-14",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_2769.jpg"
+},
+{
+"file": "IMG_2788.jpg",
+"fp": "092001001180b0c2a002e003c007a24308d32753c111c3c3c0e3c067c18a619e",
+"size": 682207,
+"taken": "2024-08-16 12:28:33",
+"date": "2024-08-16",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_2788.jpg"
+},
+{
+"file": "IMG_2789.jpg",
+"fp": "1100012061006086c807c007c20f12e70ab7c6b7832393c580e78117c33bc8bc",
+"size": 712881,
+"taken": "2024-08-16 12:28:35",
+"date": "2024-08-16",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_2789.jpg"
+},
+{
+"file": "IMG_2800.jpg",
+"fp": "4007440f4c1f49ce3d4e8d6e2c6f99c79a45fa41fa59f671b650bc88f0dace1d",
+"size": 781435,
+"taken": "2024-08-16 12:31:03",
+"date": "2024-08-16",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_2800.jpg"
+},
+{
+"file": "IMG_2803.jpg",
+"fp": "4807480f083f49ce7b4e9d6c064f9bc79ac3fad3fad1f671f650fc88f0daca1d",
+"size": 781464,
+"taken": "2024-08-16 12:31:06",
+"date": "2024-08-16",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_2803.jpg"
+},
+{
+"file": "IMG_2806.jpg",
+"fp": "9c008827800f003f207f34fb153b75b3211a63396b0fe327a4239c639963b836",
+"size": 609866,
+"taken": "2024-08-16 12:31:31",
+"date": "2024-08-16",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_2806.jpg"
+},
+{
+"file": "IMG_2812.jpg",
+"fp": "00b7001c008d00ccb40cb40db64ce75ede0eff77ff85ff0cfd1ebd8c6c6c5b4e",
+"size": 804224,
+"taken": "2024-08-16 12:33:41",
+"date": "2024-08-16",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_2812.jpg"
+},
+{
+"file": "IMG_2823.jpg",
+"fp": "1fe0cf104c12cc368cd70cf70c6780ff9917d871887d59dfb991fc0af2a435a3",
+"size": 787589,
+"taken": "2024-08-16 12:34:10",
+"date": "2024-08-16",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_2823.jpg"
+},
+{
+"file": "IMG_2829.jpg",
+"fp": "09ff017f0067034540dc40dc60dd71ebe4e1f71ed88470c4c184c14671cc4740",
+"size": 745375,
+"taken": "2024-08-16 12:35:26",
+"date": "2024-08-16",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_2829.jpg"
+},
+{
+"file": "IMG_2833.jpg",
+"fp": "03e301ff2de9ed83dc8fb88d208fa00d6801ff01df07cb3f9f3f8e514b111a5a",
+"size": 787373,
+"taken": "2024-08-16 12:36:08",
+"date": "2024-08-16",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_2833.jpg"
+},
+{
+"file": "IMG_2839.jpg",
+"fp": "9389938111c035e16c816200861cdf9e9c948f1d8c5a8e248e3aab368f3e3d33",
+"size": 925521,
+"taken": "2024-08-16 12:36:21",
+"date": "2024-08-16",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_2839.jpg"
+},
+{
+"file": "IMG_2840.jpg",
+"fp": "007e003fa09f3ed87f787e783a5872d83ec0bec19b119302b709e7094647ce47",
+"size": 487049,
+"taken": "2024-08-16 12:36:25",
+"date": "2024-08-16",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_2840.jpg"
+},
+{
+"file": "IMG_2896.JPG",
+"fp": "758f3b43e70c7e1cf80af00684e404e146721eb11e313e461c147c23cc260d42",
+"size": 534275,
+"taken": "2024-08-17 09:48:10",
+"date": "2024-08-17",
+"bg": "backgrounds/IMG_2896.JPG"
+},
+{
+"file": "IMG_2927.jpg",
+"fp": "64ca4cc86c486c466c406c606e608e66cc7be4afe5cc87e49b9d9b9b03892381",
+"size": 807420,
+"taken": "2024-08-22 12:51:15",
+"date": "2024-08-22",
+"place": "Kistanje, Horvátország",
+"bg": "backgrounds/IMG_2927.jpg"
+},
+{
+"file": "IMG_2933.jpg",
+"fp": "1b071f071f0e0e2e0e3c0c39a43d667f07ef77e33e311e301a381e3f1e290e40",
+"size": 894917,
+"taken": "2024-08-22 12:52:29",
+"date": "2024-08-22",
+"place": "Kistanje, Horvátország",
+"bg": "backgrounds/IMG_2933.jpg"
+},
+{
+"file": "IMG_2966.jpg",
+"fp": "00490009000b0106008606ff00ff01ff01ff36fe33fef3efe277825fc09c00da",
+"size": 496639,
+"taken": "2024-08-24 19:54:32",
+"date": "2024-08-24",
+"place": "Pučišća, Horvátország",
+"bg": "backgrounds/IMG_2966.jpg"
+},
+{
+"file": "IMG_2969.jpg",
+"fp": "f0e1d4118c070f0317062380f390c7f3cf607f741e76ce7ec7fcc0fb011f015f",
+"size": 442456,
+"taken": "2024-08-24 19:55:08",
+"date": "2024-08-24",
+"place": "Pučišća, Horvátország",
+"bg": "backgrounds/IMG_2969.jpg"
+},
+{
+"file": "IMG_2970.jpg",
+"fp": "f99fe19fa1bde339dbb19cc0dec1ff857b8c6719c7001c010c8319833809321b",
+"size": 449474,
+"taken": "2024-08-24 19:55:14",
+"date": "2024-08-24",
+"place": "Pučišća, Horvátország",
+"bg": "backgrounds/IMG_2970.jpg"
+},
+{
+"file": "IMG_2980.jpg",
+"fp": "7d497d693d674c67ccc5acc5ecd5ccf70de6cf869f07d607de17cf8fe78fe787",
+"size": 690571,
+"taken": "2024-08-25 19:34:36",
+"date": "2024-08-25",
+"place": "Split, Horvátország",
+"bg": "backgrounds/IMG_2980.jpg"
+},
+{
+"file": "IMG_2985.jpg",
+"fp": "6d1c6ddc6dce4cce8c6dcce9cdc98ccd0ccc8c8b8e899f890ba109310d1d4f0f",
+"size": 313684,
+"taken": "2024-08-25 19:35:09",
+"date": "2024-08-25",
+"place": "Split, Horvátország",
+"bg": "backgrounds/IMG_2985.jpg"
+},
+{
+"file": "IMG_2987.jpg",
+"fp": "733803031323393e3e3c3a083a6733273274a6610e614e07ce1fcf1f9f9a1fa3",
+"size": 570963,
+"taken": "2024-08-25 19:39:07",
+"date": "2024-08-25",
+"place": "Split, Horvátország",
+"bg": "backgrounds/IMG_2987.jpg"
+},
+{
+"file": "IMG_2997.JPG",
+"fp": "ff67ff60fc701c731c7399c2cdc298c219824f18cf38cda04d88cfe08f800da0",
+"size": 421493,
+"taken": "2024-08-25 19:40:33",
+"date": "2024-08-25",
+"place": "Split, Horvátország",
+"bg": "backgrounds/IMG_2997.JPG"
+},
+{
+"file": "IMG_3010.JPG",
+"fp": "ff67ff60fc701c731c7399c2cda2cec20ec20f9883b886f027c027a007e00de0",
+"size": 420205,
+"taken": "2024-08-25 19:40:45",
+"date": "2024-08-25",
+"place": "Split, Horvátország",
+"bg": "backgrounds/IMG_3010.JPG"
+},
+{
+"file": "IMG_3035.jpg",
+"fp": "198361830c838cc39c879886c816c86ff03df06fe4277607b6078d878cce991d",
+"size": 328236,
+"taken": "2024-08-25 20:03:50",
+"date": "2024-08-25",
+"place": "Split, Horvátország",
+"bg": "backgrounds/IMG_3035.jpg"
+},
+{
+"file": "IMG_3039.jpg",
+"fp": "9c189438d43054215a67c367a3619766177210e29064c0cec4f4cc73fc373426",
+"size": 412056,
+"taken": "2024-08-25 20:04:29",
+"date": "2024-08-25",
+"place": "Split, Horvátország",
+"bg": "backgrounds/IMG_3039.jpg"
+},
+{
+"file": "IMG_3052.JPEG",
+"fp": "e733e703b36303e202f2062f86bb0e930e93071f071c171c031f835e836fb34d",
+"size": 266685,
+"taken": "2025-07-10 10:33:18",
+"date": "2025-07-10",
+"bg": "backgrounds/IMG_3052.JPEG.jpg"
+},
+{
+"file": "IMG_3069.jpg",
+"fp": "80fcc0f8c1e0e3c9e3b8c365d07be079e0fbfcf3c4d7e4eee0ec90f894da94ff",
+"size": 500468,
+"taken": "2024-09-01 19:19:48",
+"date": "2024-09-01",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_3069.jpg"
+},
+{
+"file": "IMG_3101.JPEG",
+"fp": "c9358394098f233dc33cc33f079f13cf33d330bb217304f7384c38c93fc93f98",
+"size": 331869,
+"taken": "2025-07-10 10:37:58",
+"date": "2025-07-10",
+"bg": "backgrounds/IMG_3101.JPEG.jpg"
+},
+{
+"file": "IMG_3106.JPEG",
+"fp": "2ece1cde1e5c1c5dbc4f7cef786f3c3f39973a133d273de304c206eb0c4d08cd",
+"size": 296001,
+"taken": "2025-07-10 10:38:22",
+"date": "2025-07-10",
+"bg": "backgrounds/IMG_3106.JPEG.jpg"
+},
+{
+"file": "IMG_3119.jpg",
+"fp": "8710134318431c832d860cc68d828190b090e798c3d2c9f2cdf9c7d8e5cec4df",
+"size": 434723,
+"taken": "2024-09-12 21:36:00",
+"date": "2024-09-12",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_3119.jpg"
+},
+{
+"file": "IMG_3122.jpg",
+"fp": "1db50dae0ea80e080e2b0f7e0f7a0c737a337c3be93cc9aa48cb18cc30f670ff",
+"size": 440180,
+"taken": "2024-09-12 21:36:17",
+"date": "2024-09-12",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_3122.jpg"
+},
+{
+"file": "IMG_3149.JPEG",
+"fp": "c3ec8e7a7c7bd977787f38deb89eb08f309ff03fc33f033b817b8177817f013e",
+"size": 290865,
+"taken": "2025-07-10 10:41:17",
+"date": "2025-07-10",
+"bg": "backgrounds/IMG_3149.JPEG.jpg"
+},
+{
+"file": "IMG_3179.jpg",
+"fp": "280318031807301e0cbd8c639b22e33ec79ac383cf23cd7bcf7acf5bc73ee636",
+"size": 456744,
+"taken": "2024-09-21 13:55:17",
+"date": "2024-09-21",
+"place": "Balatonberény, Magyarország",
+"bg": "backgrounds/IMG_3179.jpg"
+},
+{
+"file": "IMG_3193.jpg",
+"fp": "800800120081000804845a430e931e871b027b0c3f263f271b211eb04c88aec1",
+"size": 476945,
+"taken": "2024-09-22 09:31:13",
+"date": "2024-09-22",
+"place": "Balatonszabadi, Magyarország",
+"bg": "backgrounds/IMG_3193.jpg"
+},
+{
+"file": "IMG_3198.jpg",
+"fp": "8004000904030203070703070f0f1f871f8189818985078f079382533bbf7993",
+"size": 647543,
+"taken": "2024-09-22 09:31:41",
+"date": "2024-09-22",
+"place": "Balatonszabadi, Magyarország",
+"bg": "backgrounds/IMG_3198.jpg"
+},
+{
+"file": "IMG_3205.jpg",
+"fp": "007f007f007f007f007b01bb07bc1d961f870f980f9c8f8f0f8c0f842f910ccc",
+"size": 771254,
+"taken": "2024-09-22 16:13:50",
+"date": "2024-09-22",
+"place": "Zánka, Magyarország",
+"bg": "backgrounds/IMG_3205.jpg"
+},
+{
+"file": "IMG_3206.jpg",
+"fp": "007f007f007f007f083b073b07ad1d961f878f980f9c8f0f0f080f8c2d928c8c",
+"size": 788074,
+"taken": "2024-09-22 16:13:51",
+"date": "2024-09-22",
+"place": "Zánka, Magyarország",
+"bg": "backgrounds/IMG_3206.jpg"
+},
+{
+"file": "IMG_3210.jpg",
+"fp": "fe00f802f87f3ff386400e404b607f21db308ff03e736c760c67206ca06be624",
+"size": 778639,
+"taken": "2024-09-22 16:14:17",
+"date": "2024-09-22",
+"place": "Zánka, Magyarország",
+"bg": "backgrounds/IMG_3210.jpg"
+},
+{
+"file": "IMG_3211.jpg",
+"fp": "fc00f81ffff89d024f402f602d30bf33cdb00e703e73cc770e77206fe46de224",
+"size": 806837,
+"taken": "2024-09-22 16:14:19",
+"date": "2024-09-22",
+"place": "Zánka, Magyarország",
+"bg": "backgrounds/IMG_3211.jpg"
+},
+{
+"file": "IMG_3251.jpg",
+"fp": "f8bf3bbf4fbf4d7d4fffe9dff8cddcc7c667964ff64d6e20e638e638ebb089c0",
+"size": 565870,
+"taken": "2024-09-29 14:20:10",
+"date": "2024-09-29",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_3251.jpg"
+},
+{
+"file": "IMG_3260.jpg",
+"fp": "4e37f9bff87e71fc9fb0cf9889d82dd83d382e11c600cf23ef3133103e983e88",
+"size": 606321,
+"taken": "2024-09-29 14:58:02",
+"date": "2024-09-29",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_3260.jpg"
+},
+{
+"file": "IMG_3328.JPEG",
+"fp": "038605040d140114008418c418c418c408c610ca22f200f600f601f601e481cc",
+"size": 398910,
+"taken": "2025-07-10 11:09:53",
+"date": "2025-07-10",
+"bg": "backgrounds/IMG_3328.JPEG.jpg"
+},
+{
+"file": "IMG_3353.jpg",
+"fp": "f83cf871e671e7f1cf19cf91c619b239985098f0b9f089d082508272817281b0",
+"size": 512809,
+"taken": "2024-10-12 13:08:37",
+"date": "2024-10-12",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_3353.jpg"
+},
+{
+"file": "IMG_3366.jpg",
+"fp": "0dc767c701c701cf01df00ff00ef00ff00ff40bf40df605f324fb3f691f28df8",
+"size": 422319,
+"taken": "2024-10-12 17:00:04",
+"date": "2024-10-12",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_3366.jpg"
+},
+{
+"file": "IMG_3368.jpg",
+"fp": "ff0f7f0f3f8b2ff10ac1f091f59be51f8f0dc31fc61e861e061cde1c99389bf0",
+"size": 688246,
+"taken": "2024-10-12 17:00:09",
+"date": "2024-10-12",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_3368.jpg"
+},
+{
+"file": "IMG_3371.jpg",
+"fp": "f1c2ebc0ef80ff00ff83ff3f7fcf073f839d60ef784f5c345e39d89b180c8806",
+"size": 576424,
+"taken": "2024-10-12 17:30:54",
+"date": "2024-10-12",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_3371.jpg"
+},
+{
+"file": "IMG_3372.jpg",
+"fp": "4780014000863000400440e001c00380078019201820382038c3b821fc1d7519",
+"size": 379600,
+"taken": "2024-10-12 17:30:59",
+"date": "2024-10-12",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_3372.jpg"
+},
+{
+"file": "IMG_3373.jpg",
+"fp": "1c000f00030800084090018003c003000f008b807b40932493a393a533a338e1",
+"size": 350216,
+"taken": "2024-10-12 17:31:01",
+"date": "2024-10-12",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_3373.jpg"
+},
+{
+"file": "IMG_3378.jpg",
+"fp": "ef3f3fff1f1f3fc73163c1e3f2c9f389cb0c9b131c837cc8fc98fd98fd30fe30",
+"size": 462763,
+"taken": "2024-10-12 17:31:18",
+"date": "2024-10-12",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_3378.jpg"
+},
+{
+"file": "IMG_3379.jpg",
+"fp": "0001000f007f07ffbfefde7b862d3b0c1d9c3df89c715878785d688dfc9df498",
+"size": 354132,
+"taken": "2024-10-12 17:32:04",
+"date": "2024-10-12",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_3379.jpg"
+},
+{
+"file": "IMG_3380.jpg",
+"fp": "0900210008003805fe4ff620f514689c633c893d1b373a1b3e0c3b8cd38c9382",
+"size": 472559,
+"taken": "2024-10-12 17:32:17",
+"date": "2024-10-12",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_3380.jpg"
+},
+{
+"file": "IMG_3553.jpg",
+"fp": "06010607c66f5777d77fef4c8994a19bc39913807b80fdc2f6c0f2e4fb66fa78",
+"size": 619304,
+"taken": "2024-10-27 12:51:26",
+"date": "2024-10-27",
+"place": "Budakeszi, Magyarország",
+"bg": "backgrounds/IMG_3553.jpg"
+},
+{
+"file": "IMG_3559.jpg",
+"fp": "e2ccf1cef9cfd9c3f2c9f2edb0e71cf05c7266314f1d0e0d1d0f1e8e6e6cfe33",
+"size": 735330,
+"taken": "2024-10-27 12:58:20",
+"date": "2024-10-27",
+"place": "Budakeszi, Magyarország",
+"bg": "backgrounds/IMG_3559.jpg"
+},
+{
+"file": "IMG_3595.jpg",
+"fp": "007f503f181d0c1c0cfc99c089a48188a1c8e1c1c3e3c3e185f0077203326631",
+"size": 460835,
+"taken": "2024-10-29 21:37:32",
+"date": "2024-10-29",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_3595.jpg"
+},
+{
+"file": "IMG_3623.jpg",
+"fp": "e1c663c769876bb2419963c963c923e32be36d31cc7ac4cec48fc38fc943d941",
+"size": 735308,
+"taken": "2024-11-01 14:07:26",
+"date": "2024-11-01",
+"place": "Visegrád, Magyarország",
+"bg": "backgrounds/IMG_3623.jpg"
+},
+{
+"file": "IMG_3659.jpg",
+"fp": "e49ce41e468c18c49160919219967904fc04fc8e9c073d34673023a0e7e06f21",
+"size": 714753,
+"taken": "2024-11-02 15:25:26",
+"date": "2024-11-02",
+"place": "Visegrád, Magyarország",
+"bg": "backgrounds/IMG_3659.jpg"
+},
+{
+"file": "IMG_3852.jpg",
+"fp": "65cd4aad25244b020f005c012e8713b685778da693a353a163e371d970c8f9cc",
+"size": 520768,
+"taken": "2024-12-07 12:28:56",
+"date": "2024-12-07",
+"place": "Bécs, Ausztria",
+"bg": "backgrounds/IMG_3852.jpg"
+},
+{
+"file": "IMG_3853.jpg",
+"fp": "5baddbadb7555baa57255c897c0b278d27658d6d1da29321a3a1c363e1c9f0d8",
+"size": 463010,
+"taken": "2024-12-07 12:28:57",
+"date": "2024-12-07",
+"place": "Bécs, Ausztria",
+"bg": "backgrounds/IMG_3853.jpg"
+},
+{
+"file": "IMG_3866.jpg",
+"fp": "61f3a4332e03e76cf23e921e94d9b079e0f11cb83f9cf306f323f320b360ed60",
+"size": 614028,
+"taken": "2024-12-07 15:38:49",
+"date": "2024-12-07",
+"place": "Bécs, Ausztria",
+"bg": "backgrounds/IMG_3866.jpg"
+},
+{
+"file": "IMG_3875.jpg",
+"fp": "7f803f007f80fb827f861f06dfa49ab499fc0fcb0b9b1adb1af01ee09ef09ef2",
+"size": 501426,
+"taken": "2024-12-07 16:44:04",
+"date": "2024-12-07",
+"place": "Bécs, Ausztria",
+"bg": "backgrounds/IMG_3875.jpg"
+},
+{
+"file": "IMG_3879.jpg",
+"fp": "61e041e861ac27ae072ef20e33bf133f1c1f1cc31e431e372e3fcc0b1c83f883",
+"size": 512651,
+"taken": "2024-12-07 17:19:10",
+"date": "2024-12-07",
+"place": "Bécs, Ausztria",
+"bg": "backgrounds/IMG_3879.jpg"
+},
+{
+"file": "IMG_3889.jpg",
+"fp": "be103e003e004f00cf01bf09ffc9c7c9c183cb9381d28cd29cf190708878ce60",
+"size": 507444,
+"taken": "2024-12-07 16:46:00",
+"date": "2024-12-07",
+"place": "Bécs, Ausztria",
+"bg": "backgrounds/IMG_3889.jpg"
+},
+{
+"file": "IMG_3892.jpg",
+"fp": "3e103e003e015f00cf01af09f70b513ac118a304c314019681a6809640ed40c5",
+"size": 537117,
+"taken": "2024-12-07 16:46:05",
+"date": "2024-12-07",
+"place": "Bécs, Ausztria",
+"bg": "backgrounds/IMG_3892.jpg"
+},
+{
+"file": "IMG_3893.jpg",
+"fp": "3c003e013e015f01cf00af09f70bf93b293909080306898689a6849680f680c7",
+"size": 543941,
+"taken": "2024-12-07 16:46:06",
+"date": "2024-12-07",
+"place": "Bécs, Ausztria",
+"bg": "backgrounds/IMG_3893.jpg"
+},
+{
+"file": "IMG_4196.jpg",
+"fp": "e06f88f6b7c7be6ef2c0fe8090c04324169b90d3c2dbe2dbccd8c2e1db63cce7",
+"size": 594984,
+"taken": "2025-01-25 11:58:25",
+"date": "2025-01-25",
+"place": "Párizs, Franciaország",
+"bg": "backgrounds/IMG_4196.jpg"
+},
+{
+"file": "IMG_4202.jpg",
+"fp": "33f733666b337960c9eb78c348635dd8dd9cc4bce4a6dbcecb26fb3cee18fe38",
+"size": 545206,
+"taken": "2025-01-25 12:07:14",
+"date": "2025-01-25",
+"place": "Marseille, Franciaország",
+"bg": "backgrounds/IMG_4202.jpg"
+},
+{
+"file": "IMG_4203.jpg",
+"fp": "ffc9ff9bff32fc47f8c7798f169f963a86721e53067f061f444e424f1ae7b1f3",
+"size": 597826,
+"taken": "2025-01-25 12:19:52",
+"date": "2025-01-25",
+"place": "Marseille, Franciaország",
+"bg": "backgrounds/IMG_4203.jpg"
+},
+{
+"file": "IMG_4206.jpg",
+"fp": "fc7d239d27936793778f599f79870fccce4adc70fc09fc0bf61bf20cfc8ce5bc",
+"size": 772523,
+"taken": "2025-01-25 12:23:05",
+"date": "2025-01-25",
+"place": "Marseille, Franciaország",
+"bg": "backgrounds/IMG_4206.jpg"
+},
+{
+"file": "IMG_4207.jpg",
+"fp": "fc7d7c3d278b679367877e1f798f6dcccf4cde50dc41f809fe0bf26dfa2c748c",
+"size": 782868,
+"taken": "2025-01-25 12:23:07",
+"date": "2025-01-25",
+"place": "Marseille, Franciaország",
+"bg": "backgrounds/IMG_4207.jpg"
+},
+{
+"file": "IMG_4213.jpg",
+"fp": "10fa03fa1c788c580cf849f96ad968486c680e203a257c0cfe0c7e0c731c711c",
+"size": 541051,
+"taken": "2025-01-25 15:46:38",
+"date": "2025-01-25",
+"place": "Párizs, Franciaország",
+"bg": "backgrounds/IMG_4213.jpg"
+},
+{
+"file": "IMG_4214.jpg",
+"fp": "02fa06f01c588c5800f968f978d9726df2673221fc18fd98e984c380c3c0e280",
+"size": 470972,
+"taken": "2025-01-25 15:46:40",
+"date": "2025-01-25",
+"place": "Párizs, Franciaország",
+"bg": "backgrounds/IMG_4214.jpg"
+},
+{
+"file": "IMG_4217.jpg",
+"fp": "6fbdc79cc3de21e748ef4e3f36779c5b3c39161947c063a7318408cf8cce3c0e",
+"size": 647327,
+"taken": "2025-01-25 15:56:02",
+"date": "2025-01-25",
+"place": "Párizs, Franciaország",
+"bg": "backgrounds/IMG_4217.jpg"
+},
+{
+"file": "IMG_4221.jpg",
+"fp": "6a082b0c3344330633c0a1c0f31c872687c287c183c0cdccc1f8c1988f1ecc1e",
+"size": 476981,
+"taken": "2025-01-25 17:48:44",
+"date": "2025-01-25",
+"place": "Marseille, Franciaország",
+"bg": "backgrounds/IMG_4221.jpg"
+},
+{
+"file": "IMG_4227.jpg",
+"fp": "16033029380fb827f333930179c373b0e3b871f871b0e5b8f330f1b8f0f8e0f9",
+"size": 513712,
+"taken": "2025-01-25 17:49:01",
+"date": "2025-01-25",
+"place": "Marseille, Franciaország",
+"bg": "backgrounds/IMG_4227.jpg"
+},
+{
+"file": "IMG_4230.jpg",
+"fp": "c47fc3da32daeebdc5bfc17b1d6b1e070018820dc5cccb8cb60c819eb11b9c41",
+"size": 465575,
+"taken": "2025-01-25 17:58:13",
+"date": "2025-01-25",
+"place": "Marseille, Franciaország",
+"bg": "backgrounds/IMG_4230.jpg"
+},
+{
+"file": "IMG_4232.jpg",
+"fp": "11c700c320e10038f09cd8200cd204b14cd8f8d8f9d8f310e634fe66fc46df02",
+"size": 422670,
+"taken": "2025-01-25 17:58:43",
+"date": "2025-01-25",
+"place": "Marseille, Franciaország",
+"bg": "backgrounds/IMG_4232.jpg"
+},
+{
+"file": "IMG_4240.jpg",
+"fp": "1fbe9faf6df3bf3dccd3f639799c3e673739f1aee063f870e03cf0fee1ffe1fe",
+"size": 546029,
+"taken": "2025-01-25 23:30:36",
+"date": "2025-01-25",
+"place": "Párizs, Franciaország",
+"bg": "backgrounds/IMG_4240.jpg"
+},
+{
+"file": "IMG_4250.jpg",
+"fp": "9e9b1c1f790f7a3f70f1d3c1a7d0f996f187c18f810f9a1f1a17381f711f743c",
+"size": 773580,
+"taken": "2025-01-26 11:38:01",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4250.jpg"
+},
+{
+"file": "IMG_4252.jpg",
+"fp": "be18fe38ffb16717634e730623c7470663672c6724639661b1e0086070617cb1",
+"size": 769649,
+"taken": "2025-01-26 11:38:21",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4252.jpg"
+},
+{
+"file": "IMG_4262.jpg",
+"fp": "40008000c4007c007800fc00f180f180d9a00e902618cc34f42f697f49f771f7",
+"size": 476383,
+"taken": "2025-01-26 11:45:30",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4262.jpg"
+},
+{
+"file": "IMG_4264.jpg",
+"fp": "00000000000100030007041c0e300f384b1867a636a71cf31f309f330c110d20",
+"size": 467113,
+"taken": "2025-01-26 11:45:58",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4264.jpg"
+},
+{
+"file": "IMG_4265.jpg",
+"fp": "0000000000030006040c0cb80cb019909f8047847da21d301f243c031c240e2e",
+"size": 487482,
+"taken": "2025-01-26 11:46:02",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4265.jpg"
+},
+{
+"file": "IMG_4266.jpg",
+"fp": "000e007b873b2d9f199f589338b3ac992e44ac822d921d9b8d8f670332011600",
+"size": 640567,
+"taken": "2025-01-26 11:54:55",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4266.jpg"
+},
+{
+"file": "IMG_4267.jpg",
+"fp": "003987f300750077906f9b0f99c61cd8d43e0f068d238d33c719960cce00ef80",
+"size": 633125,
+"taken": "2025-01-26 11:54:58",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4267.jpg"
+},
+{
+"file": "IMG_4270.jpg",
+"fp": "80c101d081d4c66c4cbc8cf8a631ae1f8e07ce63a213a60dcd83cf81ef007e1c",
+"size": 623358,
+"taken": "2025-01-26 11:55:16",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4270.jpg"
+},
+{
+"file": "IMG_4272.jpg",
+"fp": "04c019c019e498c898f81a780e3916099e058ce3a433c80dcf07cf81cf005e1c",
+"size": 574654,
+"taken": "2025-01-26 11:55:19",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4272.jpg"
+},
+{
+"file": "IMG_4273.jpg",
+"fp": "8000600030000800000000010007800ea01f243f24dfb3872c87eee3eee167d9",
+"size": 479659,
+"taken": "2025-01-26 11:56:08",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4273.jpg"
+},
+{
+"file": "IMG_4276.jpg",
+"fp": "0000000000012003000e003e01ba016d8375970f4f0ff9c33f470306c3401750",
+"size": 509808,
+"taken": "2025-01-26 11:56:20",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4276.jpg"
+},
+{
+"file": "IMG_4278.jpg",
+"fp": "00000000600030010803001f003980bc409cc9976b87fe677f67038361c00f90",
+"size": 500834,
+"taken": "2025-01-26 11:56:23",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4278.jpg"
+},
+{
+"file": "IMG_4285.jpg",
+"fp": "00ff00fc40b3108f309f563ee31f70ff327700f720ffa3a5e1e870cd72e9d889",
+"size": 786717,
+"taken": "2025-01-26 12:06:04",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4285.jpg"
+},
+{
+"file": "IMG_4289.jpg",
+"fp": "00023002060000004100e8007a0317871d8cf8f54ce4ecb9c9fdd38f36071783",
+"size": 788981,
+"taken": "2025-01-26 12:18:42",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4289.jpg"
+},
+{
+"file": "IMG_4291.jpg",
+"fp": "80f8887009d08b82dd86d547c1f37b41f9119e1d8b3b107aca668e4608c663c6",
+"size": 592703,
+"taken": "2025-01-26 12:19:18",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4291.jpg"
+},
+{
+"file": "IMG_4299.jpg",
+"fp": "d0000c00c306107e201e1c1d2e3fc0bfec32cc59dc5bee5a6ff2c1f3d2f2ddf3",
+"size": 836542,
+"taken": "2025-01-26 13:16:35",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4299.jpg"
+},
+{
+"file": "IMG_4304.jpg",
+"fp": "c73d87a79f7099e499b2bbb372537379f33eb339191f7ccffcc7fd83f501f100",
+"size": 677180,
+"taken": "2025-01-26 13:20:01",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4304.jpg"
+},
+{
+"file": "IMG_4308.jpg",
+"fp": "de07d78ee3f8f7e49bee0eed98b399a7e9272c0e8cef6d0e7c66d8f8d8f0dbe0",
+"size": 855608,
+"taken": "2025-01-26 13:24:48",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4308.jpg"
+},
+{
+"file": "IMG_4310.jpg",
+"fp": "fcb4ffeef9e4fb7ab0773c362ce665e10cf1c8701d40ca500e403832f3bcd016",
+"size": 1140338,
+"taken": "2025-01-26 13:25:53",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4310.jpg"
+},
+{
+"file": "IMG_4311.jpg",
+"fp": "fe39fc38fcf8fef3feec1fe91c7106d202cc62c1f341f6411c303470a0e3e1db",
+"size": 1069084,
+"taken": "2025-01-26 13:25:55",
+"date": "2025-01-26",
+"place": "Sormiou, Franciaország",
+"bg": "backgrounds/IMG_4311.jpg"
+},
+{
+"file": "IMG_4348.jpg",
+"fp": "c086c050027801630b6d2f4d8c491d66d96418e31c67cb0fe38ca399e710e7a2",
+"size": 514315,
+"taken": "2025-01-27 13:05:46",
+"date": "2025-01-27",
+"place": "Párizs, Franciaország",
+"bg": "backgrounds/IMG_4348.jpg"
+},
+{
+"file": "IMG_4380.jpg",
+"fp": "2fe1a7f1e39ada069e2096289448906ca067897019741926199219d035b03580",
+"size": 565081,
+"taken": "2025-02-02 12:05:40",
+"date": "2025-02-02",
+"place": "Villeneuve, Franciaország",
+"bg": "backgrounds/IMG_4380.jpg"
+},
+{
+"file": "IMG_4395.jpg",
+"fp": "03c00e609e62f860fc04cd389f0c3e873c8712b512116ac18b601f8c5dccd9e8",
+"size": 483583,
+"taken": "2025-02-02 17:00:40",
+"date": "2025-02-02",
+"place": "Saint-Chaffrey, Franciaország",
+"bg": "backgrounds/IMG_4395.jpg"
+},
+{
+"file": "IMG_4481.jpg",
+"fp": "001fc00f7803fc03f833d831f83bf0f3e079d87fd43b96578b37f72b77154d35",
+"size": 486116,
+"taken": "2025-02-07 16:51:58",
+"date": "2025-02-07",
+"place": "Saint-Chaffrey, Franciaország",
+"bg": "backgrounds/IMG_4481.jpg"
+},
+{
+"file": "IMG_4878.jpg",
+"fp": "2fd0bb86f388e2c9cc638cc70e340f184713663d7807fc30a6919299b21c8317",
+"size": 893990,
+"taken": "2025-04-05 14:42:41",
+"date": "2025-04-05",
+"place": "Felsőtárkány, Magyarország",
+"bg": "backgrounds/IMG_4878.jpg"
+},
+{
+"file": "IMG_4879.jpg",
+"fp": "d959fe188e300e38144ed8e4916ce9e598e71cc61e075f29cb28c948c94cc10e",
+"size": 932428,
+"taken": "2025-04-05 14:42:43",
+"date": "2025-04-05",
+"place": "Felsőtárkány, Magyarország",
+"bg": "backgrounds/IMG_4879.jpg"
+},
+{
+"file": "IMG_4880.jpg",
+"fp": "7eb06eb89e9c991c2198e5c665c063e1f33a7a0ffc07a4b1a6b0a6b186b99604",
+"size": 926107,
+"taken": "2025-04-05 14:42:48",
+"date": "2025-04-05",
+"place": "Felsőtárkány, Magyarország",
+"bg": "backgrounds/IMG_4880.jpg"
+},
+{
+"file": "IMG_4887.jpg",
+"fp": "819c27b86ec227821da29330a398e34c674cf64c99c91b891b080b064b416540",
+"size": 694612,
+"taken": "2025-04-06 11:28:20",
+"date": "2025-04-06",
+"place": "Eger, Magyarország",
+"bg": "backgrounds/IMG_4887.jpg"
+},
+{
+"file": "IMG_4892.jpg",
+"fp": "fff2bff233f33b3319c239c2b9e698c45e08d630a6cc2709d859c65f65dc19f8",
+"size": 397119,
+"taken": "2025-04-08 08:01:58",
+"date": "2025-04-08",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_4892.jpg"
+},
+{
+"file": "IMG_4952.jpg",
+"fp": "7e107c1100838febc7f997608c6119e630e3316330e33c670ec99f2019303870",
+"size": 514548,
+"taken": "2025-04-19 14:04:50",
+"date": "2025-04-19",
+"place": "Tapolca, Magyarország",
+"bg": "backgrounds/IMG_4952.jpg"
+},
+{
+"file": "IMG_4974.jpg",
+"fp": "ef80cbc018813c367627672763300e78065806716f20e787e787e78fe7874aa9",
+"size": 535730,
+"taken": "2025-04-21 14:53:58",
+"date": "2025-04-21",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_4974.jpg"
+},
+{
+"file": "IMG_5048.jpg",
+"fp": "ff98ff18d798f09896189678707cb27ce2fcae7cc63c8678067803fa0efcb03e",
+"size": 301192,
+"taken": "2025-05-25 16:22:21",
+"date": "2025-05-25",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_5048.jpg"
+},
+{
+"file": "IMG_5051.jpg",
+"fp": "c003e003f0c7a1c7b373b279332c334e364e89e1da4118030047801fc03f603f",
+"size": 505253,
+"taken": "2025-05-25 16:26:18",
+"date": "2025-05-25",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_5051.jpg"
+},
+{
+"file": "IMG_5055.jpg",
+"fp": "3b081d821da31d26af32a7330b2d0725072d03c631f27360396874736259f0cd",
+"size": 536039,
+"taken": "2025-05-25 17:01:32",
+"date": "2025-05-25",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_5055.jpg"
+},
+{
+"file": "IMG_5058.jpg",
+"fp": "ff06ff83f1c3c3c3b2833cb927186349633b239dc7199c0edd0edd67cfd0a69e",
+"size": 570353,
+"taken": "2025-05-25 17:01:38",
+"date": "2025-05-25",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_5058.jpg"
+},
+{
+"file": "IMG_5187.jpg",
+"fp": "01fd01fe403c041e189f18df3c87324b186b9263b0e73063f263f0ebf0cbe0c8",
+"size": 424085,
+"taken": "2025-06-21 01:16:12",
+"date": "2025-06-21",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_5187.jpg"
+},
+{
+"file": "IMG_5190.jpg",
+"fp": "001801b00121060c0c1f007f1033343d207f383e33c033e327a2672247200802",
+"size": 335419,
+"taken": "2025-06-21 01:17:18",
+"date": "2025-06-21",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_5190.jpg"
+},
+{
+"file": "IMG_5197.jpg",
+"fp": "0000002f03ff1fef1ff606fe04fd161f1ccfbe78af1cef9c4f939f13331b738c",
+"size": 455870,
+"taken": "2025-06-21 19:15:46",
+"date": "2025-06-21",
+"place": "Siófok, Magyarország",
+"bg": "backgrounds/IMG_5197.jpg"
+},
+{
+"file": "IMG_5201.jpg",
+"fp": "0000003007300780078c0f9c1f8019e21ec61ec71fb73da97ca97cf43174583e",
+"size": 361624,
+"taken": "2025-06-21 19:16:01",
+"date": "2025-06-21",
+"place": "Siófok, Magyarország",
+"bg": "backgrounds/IMG_5201.jpg"
+},
+{
+"file": "IMG_5205.jpg",
+"fp": "0017000f000f00033fe006e10fd019901b8093a0f1a1fb19be303e203c31787c",
+"size": 410715,
+"taken": "2025-06-21 20:41:13",
+"date": "2025-06-21",
+"place": "Siófok, Magyarország",
+"bg": "backgrounds/IMG_5205.jpg"
+},
+{
+"file": "IMG_5323.jpg",
+"fp": "033f8bb705bc07fc939c879c861f4e1f1d1d1cdf1cf73cf0f8e4fcecf8ccf09e",
+"size": 462205,
+"taken": "2025-07-04 21:12:24",
+"date": "2025-07-04",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_5323.jpg"
+},
+{
+"file": "IMG_5514.jpg",
+"fp": "e63846c3b0c3d8a9f93909b003a5e1fde2b953ce78e7bc0238c018e010d9019d",
+"size": 638903,
+"taken": "2025-07-25 14:17:24",
+"date": "2025-07-25",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_5514.jpg"
+},
+{
+"file": "IMG_5515.jpg",
+"fp": "1efc031dc19fc19dc3eac38267826f07138f9477b442323938700298c7bd0673",
+"size": 937803,
+"taken": "2025-07-25 15:11:11",
+"date": "2025-07-25",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_5515.jpg"
+},
+{
+"file": "IMG_5529.jpg",
+"fp": "3f1f2e09b81f19ff3ffbfe18fa1e1a36be26cf22870899c659e30f670fa31df1",
+"size": 371415,
+"taken": "2025-07-26 18:10:28",
+"date": "2025-07-26",
+"place": "Tihany, Magyarország",
+"bg": "backgrounds/IMG_5529.jpg"
+},
+{
+"file": "IMG_5542.jpg",
+"fp": "0001004000001602096719137d98ef986fe467bc60d46f187d18713379a63d38",
+"size": 402449,
+"taken": "2025-07-27 22:20:14",
+"date": "2025-07-27",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_5542.jpg"
+},
+{
+"file": "IMG_5601.jpg",
+"fp": "77c0f7008e0807082f002f201b821f039f1fdf0fdf1dd730f73177333e365d1d",
+"size": 445354,
+"taken": "2025-08-01 21:19:07",
+"date": "2025-08-01",
+"place": "Playa de las Américas, Spanyolország",
+"bg": "backgrounds/IMG_5601.jpg"
+},
+{
+"file": "IMG_5607.jpg",
+"fp": "019b182038033c221e331e393e1f7e094c1b4c1b0e0d2f387e58f0efe13ccb96",
+"size": 400937,
+"taken": "2025-08-02 12:38:13",
+"date": "2025-08-02",
+"place": "Playa de las Américas, Spanyolország",
+"bg": "backgrounds/IMG_5607.jpg"
+},
+{
+"file": "IMG_5610.jpg",
+"fp": "0ffc0ff80de14ee37ec3cc9e411f40ae6673c6275a4f1a0d1dd80ff83ff039c3",
+"size": 362977,
+"taken": "2025-08-02 12:52:33",
+"date": "2025-08-02",
+"place": "Playa de las Américas, Spanyolország",
+"bg": "backgrounds/IMG_5610.jpg"
+},
+{
+"file": "IMG_5624.jpg",
+"fp": "838460c14330604401c003800d899991b30039601c643cf89cd05ec0dfc9d379",
+"size": 425641,
+"taken": "2025-08-02 15:15:50",
+"date": "2025-08-02",
+"place": "San Isidro, Spanyolország",
+"bg": "backgrounds/IMG_5624.jpg"
+},
+{
+"file": "IMG_5635.jpg",
+"fp": "b66ddcffddfefcff81930bc4191c87861c1e335e33cfe3938b999999c599e793",
+"size": 648868,
+"taken": "2025-08-02 16:04:57",
+"date": "2025-08-02",
+"place": "San Isidro, Spanyolország",
+"bg": "backgrounds/IMG_5635.jpg"
+},
+{
+"file": "IMG_5638.jpg",
+"fp": "de43dfc16fc1cec77cfffdf181af8a599318078c3c3e785ec65b86ca0e4f1ce7",
+"size": 601893,
+"taken": "2025-08-02 16:05:07",
+"date": "2025-08-02",
+"place": "San Isidro, Spanyolország",
+"bg": "backgrounds/IMG_5638.jpg"
+},
+{
+"file": "IMG_5639.jpg",
+"fp": "83c81c0b34bf8490c3f081bc8452763e726e466cc30f488e2f173dc3ccd1cfcc",
+"size": 548341,
+"taken": "2025-08-02 16:05:19",
+"date": "2025-08-02",
+"place": "San Isidro, Spanyolország",
+"bg": "backgrounds/IMG_5639.jpg"
+},
+{
+"file": "IMG_5642.jpg",
+"fp": "6783278775cde99dc19ce18fa1c3b33339387330e36481e68bb613a619c788fe",
+"size": 656186,
+"taken": "2025-08-02 16:05:50",
+"date": "2025-08-02",
+"place": "San Isidro, Spanyolország",
+"bg": "backgrounds/IMG_5642.jpg"
+},
+{
+"file": "IMG_5645.jpg",
+"fp": "3fe7ffe3b21fe25ee2076b276b0c6b0cf38cc7ccc5098501c554ce30bfd01e50",
+"size": 481433,
+"taken": "2025-08-02 18:56:40",
+"date": "2025-08-02",
+"place": "Playa de las Américas, Spanyolország",
+"bg": "backgrounds/IMG_5645.jpg"
+},
+{
+"file": "IMG_5650.jpg",
+"fp": "013f003f007f00ff00ff00ff00ff11ff21ff01ff00ff00ff007d007d187cc430",
+"size": 268876,
+"taken": "2025-08-02 20:21:18",
+"date": "2025-08-02",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5650.jpg"
+},
+{
+"file": "IMG_5655.jpg",
+"fp": "00010001000f138fff0302230133027126592708334c3b473d813dc01f831fe7",
+"size": 379231,
+"taken": "2025-08-02 20:22:19",
+"date": "2025-08-02",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5655.jpg"
+},
+{
+"file": "IMG_5656.jpg",
+"fp": "00030001000b110f330f020301630273465966d8b34c9b463f033d011b031f83",
+"size": 370279,
+"taken": "2025-08-02 20:22:21",
+"date": "2025-08-02",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5656.jpg"
+},
+{
+"file": "IMG_5658.jpg",
+"fp": "000000000000000000000000000000000000000000800e06ee0e79479ca28c4b",
+"size": 286483,
+"taken": "2025-08-02 20:22:42",
+"date": "2025-08-02",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5658.jpg"
+},
+{
+"file": "IMG_5676.jpg",
+"fp": "0000000000030003000700070007003300f367f337c358c26a62832041c0c064",
+"size": 204094,
+"taken": "2025-08-02 20:30:26",
+"date": "2025-08-02",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5676.jpg"
+},
+{
+"file": "IMG_5679.jpg",
+"fp": "0000000000000000000100030063006311e11363100320038081000000008000",
+"size": 186756,
+"taken": "2025-08-02 20:30:31",
+"date": "2025-08-02",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5679.jpg"
+},
+{
+"file": "IMG_5681.jpg",
+"fp": "0000000100030003000700073b0fb00f28070077187500650360c26002708261",
+"size": 202334,
+"taken": "2025-08-02 20:31:42",
+"date": "2025-08-02",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5681.jpg"
+},
+{
+"file": "IMG_5685.jpg",
+"fp": "e900ea00f500ea00ea00e900f800fc00fc00fc00fc00e8008000019d408064a0",
+"size": 164908,
+"taken": "2025-08-02 20:42:29",
+"date": "2025-08-02",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5685.jpg"
+},
+{
+"file": "IMG_5686.jpg",
+"fp": "00000000000000000000000000000000081021202d022500a5a88c9caaf8e8f8",
+"size": 398578,
+"taken": "2025-08-02 20:42:35",
+"date": "2025-08-02",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5686.jpg"
+},
+{
+"file": "IMG_5693.jpg",
+"fp": "0f800e100e203e213343e38ee79b2711a718d619d64fd44dc46507070f841f40",
+"size": 427593,
+"taken": "2025-08-02 20:50:13",
+"date": "2025-08-02",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5693.jpg"
+},
+{
+"file": "IMG_5696.jpg",
+"fp": "3ffee7fee1b13070e8f8d0fc42fe205ca058d07062703bf41cecbc37b8b079fc",
+"size": 375775,
+"taken": "2025-08-02 20:50:41",
+"date": "2025-08-02",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5696.jpg"
+},
+{
+"file": "IMG_5697.jpg",
+"fp": "c7fec1fe71f0c831d911cb13c99fc9812f3106031e003c02dc029cc1f148998e",
+"size": 434261,
+"taken": "2025-08-02 20:50:47",
+"date": "2025-08-02",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5697.jpg"
+},
+{
+"file": "IMG_5704.jpg",
+"fp": "77a0e740ce5c8e3c8f348d2d8d6d8708c700ee20f830f83c9878d87a4d5a2e5d",
+"size": 517384,
+"taken": "2025-08-02 21:00:08",
+"date": "2025-08-02",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5704.jpg"
+},
+{
+"file": "IMG_5710.jpg",
+"fp": "0000000000000000000000000070007c033c07fc07f007800000000000000000",
+"size": 90594,
+"taken": "2025-08-02 22:14:51",
+"date": "2025-08-02",
+"place": "Guía de Isora, Spanyolország",
+"bg": "backgrounds/IMG_5710.jpg"
+},
+{
+"file": "IMG_5716.jpg",
+"fp": "e804fc21ffc2ffddfffd7fff1fff07ff01ff03ff86fd06380000000000000000",
+"size": 194192,
+"taken": "2025-08-02 22:45:19",
+"date": "2025-08-02",
+"place": "Guía de Isora, Spanyolország",
+"bg": "backgrounds/IMG_5716.jpg"
+},
+{
+"file": "IMG_5722.jpg",
+"fp": "e7ce58be19f60fc060df401c57190610c442ce13d8b3d598f3185f40fec21e43",
+"size": 619533,
+"taken": "2025-08-03 10:34:11",
+"date": "2025-08-03",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5722.jpg"
+},
+{
+"file": "IMG_5734.jpg",
+"fp": "c7c3c6e3e667f7d2ff82b136d23ace6b8edbc757c1137386d0460e013d3d38ba",
+"size": 675620,
+"taken": "2025-08-03 11:03:12",
+"date": "2025-08-03",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5734.jpg"
+},
+{
+"file": "IMG_5736.jpg",
+"fp": "e4edcc7c5c3e3c77bc7b88fcc3942796c79c879a83872b81e790e31ce7876703",
+"size": 491020,
+"taken": "2025-08-03 11:03:24",
+"date": "2025-08-03",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5736.jpg"
+},
+{
+"file": "IMG_5737.jpg",
+"fp": "68fc7c3828e10e512243200f631e439cc39983ae13ae72860f369c978ff11678",
+"size": 823991,
+"taken": "2025-08-03 11:07:32",
+"date": "2025-08-03",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5737.jpg"
+},
+{
+"file": "IMG_5739.jpg",
+"fp": "9446010f810c170e1f769f61bfa09e044f0e0d8e8d3675c492ec06c475e1e5e1",
+"size": 906289,
+"taken": "2025-08-03 11:12:08",
+"date": "2025-08-03",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5739.jpg"
+},
+{
+"file": "IMG_5757.jpg",
+"fp": "287d0c5d12730067081f301f343d04bc231c331eed97ec885c427c481e129826",
+"size": 970508,
+"taken": "2025-08-03 13:13:58",
+"date": "2025-08-03",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5757.jpg"
+},
+{
+"file": "IMG_5758.jpg",
+"fp": "0c57125d12734a27281f703d143d02bc231c3a3fe70d6440644366081a069804",
+"size": 907034,
+"taken": "2025-08-03 13:14:01",
+"date": "2025-08-03",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5758.jpg"
+},
+{
+"file": "IMG_5759.jpg",
+"fp": "1cdb24f3046f981f603dec7b2d782738663c523fc619cc84e5134405100c9807",
+"size": 931871,
+"taken": "2025-08-03 13:14:05",
+"date": "2025-08-03",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5759.jpg"
+},
+{
+"file": "IMG_5766.jpg",
+"fp": "0007001f021e007802f046f030e4f9e013221323134789c784c3c6d0c670ce30",
+"size": 424518,
+"taken": "2025-08-03 13:35:52",
+"date": "2025-08-03",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5766.jpg"
+},
+{
+"file": "IMG_5769.jpg",
+"fp": "070e003f31073e0009060493800b010e0085008d001ba0cc00c611da5b8887f3",
+"size": 537210,
+"taken": "2025-08-03 13:48:40",
+"date": "2025-08-03",
+"place": "Santiago del Teide, Spanyolország",
+"bg": "backgrounds/IMG_5769.jpg"
+},
+{
+"file": "IMG_5783.jpg",
+"fp": "ff3fff6bffc8ffccfbb29605190a41bc47c1de6277623670fc71fe33fa51fe31",
+"size": 687478,
+"taken": "2025-08-05 16:49:17",
+"date": "2025-08-05",
+"place": "La Guancha, Spanyolország",
+"bg": "backgrounds/IMG_5783.jpg"
+},
+{
+"file": "IMG_5791.jpg",
+"fp": "00000000000000000000000000000e009f08ff39bf28df084f1c8e119a13ec07",
+"size": 514399,
+"taken": "2025-08-05 16:51:55",
+"date": "2025-08-05",
+"place": "La Guancha, Spanyolország",
+"bg": "backgrounds/IMG_5791.jpg"
+},
+{
+"file": "IMG_5794.jpg",
+"fp": "7e00ff00ff400008000000008171c361f6cdd6c906c95f099d047d1c6f1cee0c",
+"size": 448543,
+"taken": "2025-08-05 16:52:17",
+"date": "2025-08-05",
+"place": "La Guancha, Spanyolország",
+"bg": "backgrounds/IMG_5794.jpg"
+},
+{
+"file": "IMG_5805.JPG",
+"fp": "00000000000000000000000000000206063e8e3ddc17db24db249be5e0e964eb",
+"size": 438968,
+"taken": "2025-08-05 16:54:59",
+"date": "2025-08-05",
+"place": "La Guancha, Spanyolország",
+"bg": "backgrounds/IMG_5805.JPG"
+},
+{
+"file": "IMG_5825.JPG",
+"fp": "0000000000000000000000000001000d0c7d1cfabc26fc69bd68934ae1d289d3",
+"size": 440652,
+"taken": "2025-08-05 16:55:47",
+"date": "2025-08-05",
+"place": "La Guancha, Spanyolország",
+"bg": "backgrounds/IMG_5825.JPG"
+},
+{
+"file": "IMG_5849.jpg",
+"fp": "01ff01ff03ff03ff07ff03ff007f27be31b20b80e30063032316233043311733",
+"size": 588078,
+"taken": "2025-08-05 17:13:39",
+"date": "2025-08-05",
+"place": "La Guancha, Spanyolország",
+"bg": "backgrounds/IMG_5849.jpg"
+},
+{
+"file": "IMG_5895.jpg",
+"fp": "ffffffffffffffffffffffff07ffe3fff139fc39ff3efd946d396338e370e262",
+"size": 298861,
+"taken": "2025-08-05 20:12:16",
+"date": "2025-08-05",
+"place": "Guía de Isora, Spanyolország",
+"bg": "backgrounds/IMG_5895.jpg"
+},
+{
+"file": "IMG_5896.jpg",
+"fp": "03ff01ff01ff01ff01ff01ff01ff06e1eefd00ff007f2ae76256001908324a32",
+"size": 284751,
+"taken": "2025-08-05 20:14:00",
+"date": "2025-08-05",
+"place": "Guía de Isora, Spanyolország",
+"bg": "backgrounds/IMG_5896.jpg"
+},
+{
+"file": "IMG_5908.jpg",
+"fp": "000f001f001f001f001f001f001f00190fd0ffc0042b400f018f000310010001",
+"size": 274406,
+"taken": "2025-08-08 20:45:49",
+"date": "2025-08-08",
+"place": "Guía de Isora, Spanyolország",
+"bg": "backgrounds/IMG_5908.jpg"
+},
+{
+"file": "IMG_5916.jpg",
+"fp": "007f003f003f003f00170320ff00803f903901fb059a8d9e34c05078059e1cce",
+"size": 450334,
+"taken": "2025-08-08 20:51:40",
+"date": "2025-08-08",
+"place": "Guía de Isora, Spanyolország",
+"bg": "backgrounds/IMG_5916.jpg"
+},
+{
+"file": "IMG_5920.jpg",
+"fp": "003f003f003f003f003f000b0120fd3888fe80ff06ff0e9e4cc6e8f3e1bbc2cb",
+"size": 244520,
+"taken": "2025-08-08 20:51:49",
+"date": "2025-08-08",
+"place": "Guía de Isora, Spanyolország",
+"bg": "backgrounds/IMG_5920.jpg"
+},
+{
+"file": "IMG_5925.jpg",
+"fp": "0003001700bf0c3ffc06f3bed11e038e038c0bc42fe4e1e4e1b6d1d658f8cdfe",
+"size": 367430,
+"taken": "2025-08-08 20:53:13",
+"date": "2025-08-08",
+"place": "Guía de Isora, Spanyolország",
+"bg": "backgrounds/IMG_5925.jpg"
+},
+{
+"file": "IMG_5935.jpg",
+"fp": "30f1d0f064f0e8f069d0e1d0c1d2c1d2d0d3d4d2d4d134d0bcc6bce6b8f190f1",
+"size": 823439,
+"taken": "2025-08-09 14:08:00",
+"date": "2025-08-09",
+"place": "Playa de las Américas, Spanyolország",
+"bg": "backgrounds/IMG_5935.jpg"
+},
+{
+"file": "IMG_5946.jpg",
+"fp": "c79a43db4a7a7c7e1ddc4f9e071691d631c677c6678fe4fdffcf5f671cf622fa",
+"size": 1036544,
+"taken": "2025-08-11 15:39:17",
+"date": "2025-08-11",
+"place": "Solčava, Szlovénia",
+"bg": "backgrounds/IMG_5946.jpg"
+},
+{
+"file": "IMG_5950.jpg",
+"fp": "817685768ec6868d0419876887ae11ee91c711ecf0f8df98dcb8f89cf83eed26",
+"size": 1052371,
+"taken": "2025-08-11 15:39:25",
+"date": "2025-08-11",
+"place": "Solčava, Szlovénia",
+"bg": "backgrounds/IMG_5950.jpg"
+},
+{
+"file": "IMG_5951.jpg",
+"fp": "7a0b366b7c367c2478334c73ccaf9c9fcc8ccf8ecdbb8db39f9baf87fd8effcc",
+"size": 1023134,
+"taken": "2025-08-11 15:39:26",
+"date": "2025-08-11",
+"place": "Solčava, Szlovénia",
+"bg": "backgrounds/IMG_5951.jpg"
+},
+{
+"file": "IMG_5952.jpg",
+"fp": "e816d8acf8d9f8d3f0cb98ce38f939393b313e3a166637ce7c4e7f173f277fb2",
+"size": 1089511,
+"taken": "2025-08-11 15:39:27",
+"date": "2025-08-11",
+"place": "Solčava, Szlovénia",
+"bg": "backgrounds/IMG_5952.jpg"
+},
+{
+"file": "IMG_5958.jpg",
+"fp": "847386c386ce86ce0795c715c8fb88f3e8d37c383c66cbeefe377e27372df988",
+"size": 1083622,
+"taken": "2025-08-11 15:39:33",
+"date": "2025-08-11",
+"place": "Solčava, Szlovénia",
+"bg": "backgrounds/IMG_5958.jpg"
+},
+{
+"file": "IMG_5959.jpg",
+"fp": "40fbc763c346c34e8395e394e8f3ccf3e8f37c311cee1bce7e2e7e0fff1bff99",
+"size": 1100817,
+"taken": "2025-08-11 15:39:34",
+"date": "2025-08-11",
+"place": "Solčava, Szlovénia",
+"bg": "backgrounds/IMG_5959.jpg"
+},
+{
+"file": "IMG_5969.jpg",
+"fp": "dc1ccb1fcb9ccb1fef0f331f1f0f0e660de703a747a683a6fbb43fee213f118b",
+"size": 867606,
+"taken": "2025-08-11 18:55:58",
+"date": "2025-08-11",
+"place": "Mojstrana, Szlovénia",
+"bg": "backgrounds/IMG_5969.jpg"
+},
+{
+"file": "IMG_6010.jpg",
+"fp": "9a46934793738e358e16d22330620e09022b117e0cf1086889311c374c6cc3ed",
+"size": 1369111,
+"taken": "2025-08-12 13:03:07",
+"date": "2025-08-12",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_6010.jpg"
+},
+{
+"file": "IMG_6017.jpg",
+"fp": "03e7a5c3a1f7e187639763c761ce30ce3c1f9e1793151137113f38933a87107a",
+"size": 972313,
+"taken": "2025-08-12 13:21:16",
+"date": "2025-08-12",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_6017.jpg"
+},
+{
+"file": "IMG_6021.jpg",
+"fp": "4f0f470f22cf23cd11cf186f0e4f3e4f76e538e338e296631b09c988c185cc95",
+"size": 649274,
+"taken": "2025-08-12 13:21:52",
+"date": "2025-08-12",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_6021.jpg"
+},
+{
+"file": "IMG_6023.jpg",
+"fp": "d27f1c3d2c3d0c39cc394f39463a325e7cdce7dc739c298d378f972d83259113",
+"size": 587485,
+"taken": "2025-08-12 13:21:56",
+"date": "2025-08-12",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_6023.jpg"
+},
+{
+"file": "IMG_6043.jpg",
+"fp": "7277d077144f48dfc0c7d0ccd19c30de191e1c4b0cf9067360274e371e3e0d3c",
+"size": 805774,
+"taken": "2025-08-12 13:25:42",
+"date": "2025-08-12",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_6043.jpg"
+},
+{
+"file": "IMG_6089.jpg",
+"fp": "223f2273007360e7c0c7a1e7e1e731e681e0c1e380c691c8c1e6a6e6866a877f",
+"size": 1092692,
+"taken": "2025-08-14 13:30:09",
+"date": "2025-08-14",
+"place": "Tolmin, Szlovénia",
+"bg": "backgrounds/IMG_6089.jpg"
+},
+{
+"file": "IMG_6096.jpg",
+"fp": "cfff0fff07ff03ff00ef6c27d896b8747f61dc60fcac7d33238307c18ffc0fbc",
+"size": 782950,
+"taken": "2025-08-14 13:51:15",
+"date": "2025-08-14",
+"place": "Tolmin, Szlovénia",
+"bg": "backgrounds/IMG_6096.jpg"
+},
+{
+"file": "IMG_6108.jpg",
+"fp": "7fff7fffffcf1f8f0fcec3ffd37fd37cc33cb37c584412a87331f213736ce741",
+"size": 781894,
+"taken": "2025-08-14 13:57:20",
+"date": "2025-08-14",
+"place": "Tolmin, Szlovénia",
+"bg": "backgrounds/IMG_6108.jpg"
+},
+{
+"file": "IMG_6142.jpg",
+"fp": "c00e403e106e007f00fb01e9d0e9c933443f0d3f7a99b3c64ec30ec107c00dc8",
+"size": 723927,
+"taken": "2025-08-15 20:01:27",
+"date": "2025-08-15",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_6142.jpg"
+},
+{
+"file": "IMG_6144.jpg",
+"fp": "c00e002e107e007f00fb01e9d8c9cddb445f0c9f798db70e42c30ce10cd00dd0",
+"size": 695629,
+"taken": "2025-08-15 20:01:28",
+"date": "2025-08-15",
+"place": "Bovec, Szlovénia",
+"bg": "backgrounds/IMG_6144.jpg"
+},
+{
+"file": "IMG_6199.jpg",
+"fp": "f319c370cfc08e08ba109a0359235c22d607e457c44f383e3039313131b9313c",
+"size": 442787,
+"taken": "2025-08-19 19:07:36",
+"date": "2025-08-19",
+"place": "Balatonalmádi, Magyarország",
+"bg": "backgrounds/IMG_6199.jpg"
+},
+{
+"file": "IMG_6491.jpg",
+"fp": "3f7e3679b07bb87e3217613f798ef30f3308b26c7c16f263730d73897c0c3c8c",
+"size": 501924,
+"taken": "2025-09-12 23:30:41",
+"date": "2025-09-12",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_6491.jpg"
+},
+{
+"file": "IMG_6542.jpg",
+"fp": "8528880089608616071f033b423fe01fe01d2a1c3a1e9d0e3b9c7b088f040ec4",
+"size": 879784,
+"taken": "2025-09-20 13:27:44",
+"date": "2025-09-20",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_6542.jpg"
+},
+{
+"file": "IMG_6545.jpg",
+"fp": "e43cf01eee26e47aea33cc46f84799cef91ef996f8a2dc65f470e30ce3cfee00",
+"size": 1291493,
+"taken": "2025-09-20 13:28:03",
+"date": "2025-09-20",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_6545.jpg"
+},
+{
+"file": "IMG_6547.jpg",
+"fp": "16e98ccca43cb838b8c36043e1c7e357e32ff92dc9418c8c9c38e9a4c18ccf05",
+"size": 1132430,
+"taken": "2025-09-20 13:31:13",
+"date": "2025-09-20",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_6547.jpg"
+},
+{
+"file": "IMG_6552.jpg",
+"fp": "0000000000600043304770c00dc6a203a21320ba525853891f883d80d7c07760",
+"size": 752649,
+"taken": "2025-09-20 18:35:19",
+"date": "2025-09-20",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_6552.jpg"
+},
+{
+"file": "IMG_6557.jpg",
+"fp": "0004008f01d17bc079c6fcc97c2176446740d70177414f801e997f1eb9ce61e7",
+"size": 633120,
+"taken": "2025-09-20 18:35:39",
+"date": "2025-09-20",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_6557.jpg"
+},
+{
+"file": "IMG_6558.jpg",
+"fp": "00010037087e0bde5f904e498f4c23cd5b80d7081eb83e3c7f9c8f9e0b8f139e",
+"size": 662335,
+"taken": "2025-09-20 18:35:41",
+"date": "2025-09-20",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_6558.jpg"
+},
+{
+"file": "IMG_6562.jpg",
+"fp": "00000010001000100d139018da505a408a689066a9e3a1e7a3ee639f73389873",
+"size": 731054,
+"taken": "2025-09-20 18:35:53",
+"date": "2025-09-20",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_6562.jpg"
+},
+{
+"file": "IMG_6563.jpg",
+"fp": "00000040004020c728c2d5c6d007d0734b365b1c071a0f301ef009c0c398c21c",
+"size": 767890,
+"taken": "2025-09-20 18:35:54",
+"date": "2025-09-20",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_6563.jpg"
+},
+{
+"file": "IMG_6564.jpg",
+"fp": "01a0019ea3bd8a4430c620c6390bb81b988fd8cf70c531cc31de109800392013",
+"size": 607093,
+"taken": "2025-09-20 18:36:05",
+"date": "2025-09-20",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_6564.jpg"
+},
+{
+"file": "IMG_6567.jpg",
+"fp": "00000000000000000603060306ff6330533b10792c692c671c3c8c3c643c217b",
+"size": 613352,
+"taken": "2025-09-20 19:08:57",
+"date": "2025-09-20",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_6567.jpg"
+},
+{
+"file": "IMG_6613.jpg",
+"fp": "823980f2e7e6fcd56934c32f9cc62ca69ca60ce63ce499807b007b20ce60aed8",
+"size": 553186,
+"taken": "2025-09-28 16:42:43",
+"date": "2025-09-28",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_6613.jpg"
+},
+{
+"file": "IMG_6707.JPG",
+"fp": "101f101e0c2e0639011f051c0c380c388c7b10780cdc069e34c6744774338e37",
+"size": 870661,
+"taken": "2025-08-12 13:44:03",
+"date": "2025-08-12",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_6707.JPG"
+},
+{
+"file": "IMG_6711.JPG",
+"fp": "7f7fffffffffb7fe7ffebefeb9db1b9b2738233832733c61dc01ee63bec7ce0f",
+"size": 802315,
+"taken": "2025-08-11 15:12:56",
+"date": "2025-08-11",
+"bg": "backgrounds/IMG_6711.JPG"
+},
+{
+"file": "IMG_6712.JPG",
+"fp": "00000000000000000000000300070c0f0c3f0d3a0d04cde89c7f001f00072201",
+"size": 469855,
+"taken": "2025-08-11 15:08:48",
+"date": "2025-08-11",
+"bg": "backgrounds/IMG_6712.JPG"
+},
+{
+"file": "IMG_6720.jpg",
+"fp": "c470c4f047d047e0e9e461a47064617c707a68f278e3f8e2f960fb38eb39d769",
+"size": 556484,
+"taken": "2025-10-16 21:03:50",
+"date": "2025-10-16",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_6720.jpg"
+},
+{
+"file": "IMG_6738.jpg",
+"fp": "6c308c183a4836812a8b09a189e25996c8ce82e41a4c1a55fa211871399d799d",
+"size": 1083857,
+"taken": "2025-10-18 10:59:09",
+"date": "2025-10-18",
+"place": "Budakeszi, Magyarország",
+"bg": "backgrounds/IMG_6738.jpg"
+},
+{
+"file": "IMG_6740.jpg",
+"fp": "383a3a3c3631324112e29bcbfb3e8dfe03ef454e4f49ee51fefc6eb8f7f4e4fe",
+"size": 669953,
+"taken": "2025-10-18 12:01:10",
+"date": "2025-10-18",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_6740.jpg"
+},
+{
+"file": "IMG_6741.jpg",
+"fp": "33181f9e04d684f09939505c899a3503071903c880ece0d3c4358b38ab1c8c8c",
+"size": 544472,
+"taken": "2025-10-18 12:01:13",
+"date": "2025-10-18",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_6741.jpg"
+},
+{
+"file": "IMG_6745.jpg",
+"fp": "fe81b76793efbbe56cff149f9c391ff805fe0f9e07a738873e30779176b9e261",
+"size": 659879,
+"taken": "2025-10-18 12:04:00",
+"date": "2025-10-18",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_6745.jpg"
+},
+{
+"file": "IMG_6748.jpg",
+"fp": "4fff4fff6fef6eff0bbfcfe393831f08d0fcf873f1b1d9f8f8f0f0617061bd21",
+"size": 655863,
+"taken": "2025-10-18 12:34:04",
+"date": "2025-10-18",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_6748.jpg"
+},
+{
+"file": "IMG_6755.jpg",
+"fp": "3fff3fff9f7d9ffc1eac9f1cae85818b239761b278f17870fc70b830b8145852",
+"size": 710047,
+"taken": "2025-10-18 12:34:32",
+"date": "2025-10-18",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_6755.jpg"
+},
+{
+"file": "IMG_6760.jpg",
+"fp": "fe38af008e000c8438edf1f8fdc0f9001527d132b11db9cd79cd79cf71cbb1c3",
+"size": 655127,
+"taken": "2025-10-18 12:36:57",
+"date": "2025-10-18",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_6760.jpg"
+},
+{
+"file": "IMG_6807.jpg",
+"fp": "7f8f7dce79ce1e8c0f800f98a318a538713c6db8679133993b113d49f809ee0b",
+"size": 440859,
+"taken": "2025-10-24 11:25:52",
+"date": "2025-10-24",
+"place": "Charlottenlund, Dánia",
+"bg": "backgrounds/IMG_6807.jpg"
+},
+{
+"file": "IMG_6829.jpg",
+"fp": "a5a3e6fdc3f883e181e5c330c324a3640304737153380379037902f8027c1ffc",
+"size": 706510,
+"taken": "2025-10-25 16:02:20",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6829.jpg"
+},
+{
+"file": "IMG_6839.jpg",
+"fp": "107511f177e372e710ef38c974b15d87570f15cf1eaa1fac0eb10ef00ed05ec6",
+"size": 560046,
+"taken": "2025-10-25 16:10:19",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6839.jpg"
+},
+{
+"file": "IMG_6848.jpg",
+"fp": "33f9f1f3c31f1b9f1f881b83f9cb9dc31d811a4f9b099909dc09dc49f84bf84c",
+"size": 630259,
+"taken": "2025-10-25 16:35:44",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6848.jpg"
+},
+{
+"file": "IMG_6849.jpg",
+"fp": "33f1f1f3c31f1f1f1f881b83f9cb9dc21d811a479b09dd09dc08dc48f84af84c",
+"size": 633845,
+"taken": "2025-10-25 16:35:44",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6849.jpg"
+},
+{
+"file": "IMG_6854.jpg",
+"fp": "1087266023608468421cf2003c54ce0478251c641c651867fc6618667a19d839",
+"size": 591690,
+"taken": "2025-10-25 16:36:36",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6854.jpg"
+},
+{
+"file": "IMG_6856.jpg",
+"fp": "0c310b30a9b82337d0865c9245d37bc0e188478c038c038c1b0cc3080f43b987",
+"size": 598384,
+"taken": "2025-10-25 16:36:40",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6856.jpg"
+},
+{
+"file": "IMG_6858.jpg",
+"fp": "0e310a71b1b89033acc68688a18a7980e78c678c070c070c1e84c60c1e90be81",
+"size": 648992,
+"taken": "2025-10-25 16:36:43",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6858.jpg"
+},
+{
+"file": "IMG_6859.jpg",
+"fp": "1e311a7291b89052aec4a6c8a198798073142654034403041b84e38c1f007b87",
+"size": 670623,
+"taken": "2025-10-25 16:36:45",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6859.jpg"
+},
+{
+"file": "IMG_6860.jpg",
+"fp": "1c711e76d1b0d042aec4aec8a1987980730c230c030403041b84c3881f00cb87",
+"size": 650789,
+"taken": "2025-10-25 16:36:46",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6860.jpg"
+},
+{
+"file": "IMG_6861.jpg",
+"fp": "1c611e66d1f2d066ecc6aec8a198398073cc238c030403041b84e38c0f004bc3",
+"size": 631322,
+"taken": "2025-10-25 16:36:47",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6861.jpg"
+},
+{
+"file": "IMG_6862.jpg",
+"fp": "1c611c66d1f2d076ecc4aec8a5983980734c238c071403041f84e38c0f006fc1",
+"size": 662953,
+"taken": "2025-10-25 16:36:47",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6862.jpg"
+},
+{
+"file": "IMG_6872.jpg",
+"fp": "7f0c7f087f813fe1773d30ffb0d39091f833131a57c8d5d8b0d970f871fd31ed",
+"size": 530534,
+"taken": "2025-10-25 16:37:40",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6872.jpg"
+},
+{
+"file": "IMG_6874.jpg",
+"fp": "e46bf071f831c8a31e8f1fc304b104b00c38842c6c677607f0c036e036a23ca2",
+"size": 613059,
+"taken": "2025-10-25 16:37:48",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6874.jpg"
+},
+{
+"file": "IMG_6879.jpg",
+"fp": "38ba38db7a9b65924b1a9f508fcc5bc863c83bd3db93fd93eb93cb8383b39393",
+"size": 572937,
+"taken": "2025-10-25 16:38:02",
+"date": "2025-10-25",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6879.jpg"
+},
+{
+"file": "IMG_6888.jpg",
+"fp": "b1b0b190b190b190e192cc9648d34993689121d32312831f831b031e030fc30f",
+"size": 977561,
+"taken": "2025-10-26 13:17:06",
+"date": "2025-10-26",
+"place": "Koppenhága, Dánia",
+"bg": "backgrounds/IMG_6888.jpg"
+},
+{
+"file": "IMG_7202.jpg",
+"fp": "fc1def86ecd2ccf2c7f2a78666c969406dd065c837e401682304064c0639321a",
+"size": 881112,
+"taken": "2025-11-09 15:11:15",
+"date": "2025-11-09",
+"place": "Paradise Valley, Egyesült Államok",
+"bg": "backgrounds/IMG_7202.jpg"
+},
+{
+"file": "IMG_7321.jpg",
+"fp": "67107c007cc3469fc1bdde3ddcf9f86db86db8eea0e871ec71f1712533207360",
+"size": 554172,
+"taken": "2025-11-29 13:03:40",
+"date": "2025-11-29",
+"place": "Fót, Magyarország",
+"bg": "backgrounds/IMG_7321.jpg"
+},
+{
+"file": "IMG_7329.jpg",
+"fp": "952194239463c783c733c7b3c79fc2e7e26870e0f6709bb0d38058c04c4b6c4e",
+"size": 453626,
+"taken": "2025-11-29 14:31:20",
+"date": "2025-11-29",
+"place": "Fót, Magyarország",
+"bg": "backgrounds/IMG_7329.jpg"
+},
+{
+"file": "IMG_7335.jpg",
+"fp": "0c0c08180c650474fc26d8a4c48ec10ec34cc60f9a4f308f21073067b063b063",
+"size": 367844,
+"taken": "2025-11-30 22:11:38",
+"date": "2025-11-30",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_7335.jpg"
+},
+{
+"file": "IMG_7452.jpg",
+"fp": "803f803f003f003f4237e07368316737e71c9b181b1b3a573a5c707968f360f2",
+"size": 406152,
+"taken": "2025-12-17 19:55:05",
+"date": "2025-12-17",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_7452.jpg"
+},
+{
+"file": "IMG_7453.jpg",
+"fp": "300fd80fb01f901fdc5edc469e0d9c6e952fd1b8f1b2f238f233e6436605c688",
+"size": 478580,
+"taken": "2025-12-17 19:55:11",
+"date": "2025-12-17",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_7453.jpg"
+},
+{
+"file": "IMG_7479.jpg",
+"fp": "e800f870e8e8ec0dec0c4c8e189c193a3132211a2198209c001404f120c420c4",
+"size": 191692,
+"taken": "2025-12-20 22:46:58",
+"date": "2025-12-20",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_7479.jpg"
+},
+{
+"file": "IMG_7481.jpg",
+"fp": "300180c3c8c3c90338019801300328d268daece8bce8cc69ac6039e178606c60",
+"size": 230509,
+"taken": "2025-12-21 00:12:05",
+"date": "2025-12-21",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_7481.jpg"
+},
+{
+"file": "IMG_7502.jpg",
+"fp": "8f7cca7df0d671f679f28de2afeb2f8b2c692c732e56881f1c877cecefbcf89e",
+"size": 351525,
+"taken": "2025-12-25 17:34:11",
+"date": "2025-12-25",
+"place": "Balatonfüred, Magyarország",
+"bg": "backgrounds/IMG_7502.jpg"
+},
+{
+"file": "IMG_7507.jpg",
+"fp": "3ce22c6211061903109371f17709671d672c793c91fc05fc0cde3cf8fcf27aea",
+"size": 460343,
+"taken": "2025-12-25 18:41:40",
+"date": "2025-12-25",
+"place": "Balatonfüred, Magyarország",
+"bg": "backgrounds/IMG_7507.jpg"
+},
+{
+"file": "IMG_7516.jpg",
+"fp": "000000000000000108031d813cc67c9cf5cce30ce20c720c7f0cfe047e41fd01",
+"size": 417305,
+"taken": "2025-12-26 14:29:40",
+"date": "2025-12-26",
+"place": "Balatonfüred, Magyarország",
+"bg": "backgrounds/IMG_7516.jpg"
+},
+{
+"file": "IMG_7520.jpg",
+"fp": "2983998719170e136c376c466f426c005e1197d19198871887260f2e9e971697",
+"size": 987464,
+"taken": "2025-12-26 14:58:31",
+"date": "2025-12-26",
+"place": "Balatonfüred, Magyarország",
+"bg": "backgrounds/IMG_7520.jpg"
+},
+{
+"file": "IMG_7526.jpg",
+"fp": "3c033e07120f031ca3b8a4f19c638f07078717b11e811e807b98e331e05de38c",
+"size": 333389,
+"taken": "2025-12-28 18:05:18",
+"date": "2025-12-28",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_7526.jpg"
+},
+{
+"file": "IMG_7545.JPG",
+"fp": "ccdf2cdc8dfe51fe91fe11f910e358c538e1d9b198b3997239321b1a0b831783",
+"size": 443804,
+"taken": "2025-12-28 18:35:33",
+"date": "2025-12-28",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_7545.JPG"
+},
+{
+"file": "IMG_7617.jpg",
+"fp": "06784670427052208a24cc08c100d900f900f980f100dc00ecd3ee51ecd2f0f3",
+"size": 573584,
+"taken": "2026-01-18 11:18:30",
+"date": "2026-01-18",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_7617.jpg"
+},
+{
+"file": "IMG_7646.jpg",
+"fp": "ffc0ffc0ffa0ffa0ffa0ffc0ffe0ffeffe3fff3f9f161707a728993c9e328f08",
+"size": 466497,
+"taken": "2026-01-18 15:08:22",
+"date": "2026-01-18",
+"place": "Balatonkenese, Magyarország",
+"bg": "backgrounds/IMG_7646.jpg"
+},
+{
+"file": "IMG_7650.jpg",
+"fp": "ffc8ffe0ffc0ffe0ffc0ffe0ffe0fd9ffd9fdc97be843c839da89dbc9e898f98",
+"size": 436309,
+"taken": "2026-01-18 15:08:23",
+"date": "2026-01-18",
+"place": "Balatonkenese, Magyarország",
+"bg": "backgrounds/IMG_7650.jpg"
+},
+{
+"file": "IMG_7651.jpg",
+"fp": "ffe8ffe0ffe0ffc0ff80ffa0ff80fcdffcdffc86f9863d839d819d949f818f98",
+"size": 430403,
+"taken": "2026-01-18 15:08:24",
+"date": "2026-01-18",
+"place": "Balatonkenese, Magyarország",
+"bg": "backgrounds/IMG_7651.jpg"
+},
+{
+"file": "IMG_7666.jpg",
+"fp": "fffffffffffffffffffffb3fdf1fdb079bc2b8f07290f698e698e688ecc8ec99",
+"size": 373964,
+"taken": "2026-01-18 15:09:48",
+"date": "2026-01-18",
+"place": "Balatonkenese, Magyarország",
+"bg": "backgrounds/IMG_7666.jpg"
+},
+{
+"file": "IMG_7667.jpg",
+"fp": "fffffffffffffffffffffecffec7de418c708d581d4cb95c397c7378f3743264",
+"size": 397085,
+"taken": "2026-01-18 15:09:51",
+"date": "2026-01-18",
+"place": "Balatonkenese, Magyarország",
+"bg": "backgrounds/IMG_7667.jpg"
+},
+{
+"file": "IMG_7671.jpg",
+"fp": "fffffffffffffffffffffffffffff6e3b073e070f0f8d1dcd19cd9789b718878",
+"size": 381094,
+"taken": "2026-01-18 15:10:31",
+"date": "2026-01-18",
+"place": "Balatonkenese, Magyarország",
+"bg": "backgrounds/IMG_7671.jpg"
+},
+{
+"file": "IMG_7676.jpg",
+"fp": "5c03581f101f5e19ce01865904d804dc18ec28aa88b08aa0c98cc5ccc5cc44cc",
+"size": 388150,
+"taken": "2026-01-18 16:27:37",
+"date": "2026-01-18",
+"place": "Balatonkenese, Magyarország",
+"bg": "backgrounds/IMG_7676.jpg"
+},
+{
+"file": "IMG_7678.jpg",
+"fp": "01f700037801dabfcc6f856f416775e533c132c3ab23cb21e321e36563677266",
+"size": 421405,
+"taken": "2026-01-18 16:27:43",
+"date": "2026-01-18",
+"place": "Balatonkenese, Magyarország",
+"bg": "backgrounds/IMG_7678.jpg"
+},
+{
+"file": "IMG_7766.jpg",
+"fp": "5f0e359e391f7106f1eef27ee483ac83af076a4692068f048f241b481f4d1e19",
+"size": 553763,
+"taken": "2026-02-02 12:25:15",
+"date": "2026-02-02",
+"place": "Mont-de-Lans, Franciaország",
+"bg": "backgrounds/IMG_7766.jpg"
+},
+{
+"file": "IMG_7772.jpg",
+"fp": "d5867918db18bb0e7b8cbad678e378c713c5a786e390e391f303db43ee63c46b",
+"size": 564652,
+"taken": "2026-02-03 12:24:09",
+"date": "2026-02-03",
+"place": "Huez, Franciaország",
+"bg": "backgrounds/IMG_7772.jpg"
+},
+{
+"file": "IMG_7774.jpg",
+"fp": "33b003b6e1f3e3e7fe0f3e0e3d3c3e8377217f236f0fc708670376036e03d801",
+"size": 363012,
+"taken": "2026-02-03 18:56:26",
+"date": "2026-02-03",
+"place": "Huez, Franciaország",
+"bg": "backgrounds/IMG_7774.jpg"
+},
+{
+"file": "IMG_7776.jpg",
+"fp": "487c886ec9ea48be0c8cc4c7d3c7ccd5cc730c3f7c6fcc750c795c2afc2b0c72",
+"size": 445950,
+"taken": "2026-02-04 12:21:29",
+"date": "2026-02-04",
+"place": "Huez, Franciaország",
+"bg": "backgrounds/IMG_7776.jpg"
+},
+{
+"file": "IMG_7827.jpg",
+"fp": "006000608602c382e141e043063614c61ccc5cc7e61f984e8433863bc04e40e7",
+"size": 393076,
+"taken": "2026-02-04 12:46:32",
+"date": "2026-02-04",
+"place": "Huez, Franciaország",
+"bg": "backgrounds/IMG_7827.jpg"
+},
+{
+"file": "IMG_7834.jpg",
+"fp": "809d0804cd70df3f261f4e9a4eba637a286a086a097801e0412141011d223f01",
+"size": 451745,
+"taken": "2026-02-05 09:46:47",
+"date": "2026-02-05",
+"place": "Huez, Franciaország",
+"bg": "backgrounds/IMG_7834.jpg"
+},
+{
+"file": "IMG_7847.jpg",
+"fp": "0020000800040014000d804fc30d270a0e181e041e828c821f88fee88ee0e780",
+"size": 289001,
+"taken": "2026-02-06 11:18:51",
+"date": "2026-02-06",
+"place": "Huez, Franciaország",
+"bg": "backgrounds/IMG_7847.jpg"
+},
+{
+"file": "IMG_7878.jpg",
+"fp": "9c33da4bcc1e0e1ccb0cf66c44ecc1e085b011b6213c670e678f711cef87cf00",
+"size": 502020,
+"taken": "2026-02-08 17:39:08",
+"date": "2026-02-08",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_7878.jpg"
+},
+{
+"file": "IMG_7928.jpg",
+"fp": "1f000f0967a7cba0d3c8dfdcb341339865992c18881f9c1b1f9b9f989218d8f1",
+"size": 414740,
+"taken": "2026-02-21 12:53:21",
+"date": "2026-02-21",
+"place": "Spital am Semmering, Ausztria",
+"bg": "backgrounds/IMG_7928.jpg"
+},
+{
+"file": "IMG_7977.jpg",
+"fp": "a33ef038f0001f0083e02afc1b7fcb2763a5e4e8e4f8e4bec61c879c37cfaffc",
+"size": 616065,
+"taken": "2026-02-28 15:53:12",
+"date": "2026-02-28",
+"place": "Budakeszi, Magyarország",
+"bg": "backgrounds/IMG_7977.jpg"
+},
+{
+"file": "IMG_8050.jpg",
+"fp": "63fe667033e138d1b9802c8e3d8f2f873f071d074e706674a39f63cf13cc80c6",
+"size": 531327,
+"taken": "2026-03-20 14:45:23",
+"date": "2026-03-20",
+"place": "Szombathely, Magyarország",
+"bg": "backgrounds/IMG_8050.jpg"
+},
+{
+"file": "IMG_8061.jpg",
+"fp": "1a0f024f407fe13f613f62806280262130350e27a467806031103640e261fc20",
+"size": 517490,
+"taken": "2026-03-21 13:50:15",
+"date": "2026-03-21",
+"place": "Hodoš, Szlovénia",
+"bg": "backgrounds/IMG_8061.jpg"
+},
+{
+"file": "IMG_8067.jpg",
+"fp": "39e2fb8e638c03ee06feef9de83e30beb8bc3a9e3a8e7ec4f8cff99dd99af9f2",
+"size": 790580,
+"taken": "2026-03-21 13:50:38",
+"date": "2026-03-21",
+"place": "Hodoš, Szlovénia",
+"bg": "backgrounds/IMG_8067.jpg"
+},
+{
+"file": "IMG_8069.jpg",
+"fp": "e01ff08fb0dfb1d019c099609c648c20ec22a3887a46ee13f91b93603a743e23",
+"size": 548954,
+"taken": "2026-03-21 13:56:41",
+"date": "2026-03-21",
+"place": "Hodoš, Szlovénia",
+"bg": "backgrounds/IMG_8069.jpg"
+},
+{
+"file": "IMG_8075.jpg",
+"fp": "ec1f4f7f8f798e41a18da38dc3c9f3c8e799ff18fd1c3a1775f788ce1d8c5f98",
+"size": 806818,
+"taken": "2026-03-21 14:04:15",
+"date": "2026-03-21",
+"place": "Hodoš, Szlovénia",
+"bg": "backgrounds/IMG_8075.jpg"
+},
+{
+"file": "IMG_8082.jpg",
+"fp": "f826a39fcf0ffc63f350cf20dc807c233fa21dd608d78c5f183d391df71f601f",
+"size": 775041,
+"taken": "2026-03-21 14:14:47",
+"date": "2026-03-21",
+"place": "Hodoš, Szlovénia",
+"bg": "backgrounds/IMG_8082.jpg"
+},
+{
+"file": "IMG_8084.jpg",
+"fp": "3fdb3fc33fdf369e223d363b7f3e7f386f3f3c4b3cc8bac19ae0038c41a2864b",
+"size": 804024,
+"taken": "2026-03-21 15:07:41",
+"date": "2026-03-21",
+"place": "Hodoš, Szlovénia",
+"bg": "backgrounds/IMG_8084.jpg"
+},
+{
+"file": "IMG_8092.jpg",
+"fp": "075f477f6dff20ff6a3b6e3eeb1cc73b47ff7cc07e60742977001f0603922352",
+"size": 864726,
+"taken": "2026-03-21 15:17:56",
+"date": "2026-03-21",
+"place": "Hodoš, Szlovénia",
+"bg": "backgrounds/IMG_8092.jpg"
+},
+{
+"file": "IMG_8096.jpg",
+"fp": "03cf03cb07c307d709c70dc709c7194f18c71c63e672ec371e20ee07341b3b93",
+"size": 719843,
+"taken": "2026-03-21 15:18:03",
+"date": "2026-03-21",
+"place": "Hodoš, Szlovénia",
+"bg": "backgrounds/IMG_8096.jpg"
+},
+{
+"file": "IMG_8148.jpg",
+"fp": "756cedcee98fe19cecb3ec73e663c4abcce3cca3c7a3c7b3c6b3dcb1f235f335",
+"size": 427731,
+"taken": "2026-04-03 12:27:35",
+"date": "2026-04-03",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_8148.jpg"
+},
+{
+"file": "IMG_8153.jpg",
+"fp": "de007e003f000b40c1c0c040904090e188f0e0e0e073f81ce707f782ff13ef0b",
+"size": 390344,
+"taken": "2026-04-03 16:20:44",
+"date": "2026-04-03",
+"place": "Balatonkenese, Magyarország",
+"bg": "backgrounds/IMG_8153.jpg"
+},
+{
+"file": "IMG_8162.jpg",
+"fp": "6d876787e7876f87c487c4e7e671e770e370e4ece378a360e433c831cf18c708",
+"size": 560316,
+"taken": "2026-04-04 10:50:15",
+"date": "2026-04-04",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_8162.jpg"
+},
+{
+"file": "IMG_8166.jpg",
+"fp": "160036013e0538053804388c3a0823008d809d970d036ce30c7ec1d691d731d7",
+"size": 422450,
+"taken": "2026-04-04 13:27:52",
+"date": "2026-04-04",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_8166.jpg"
+},
+{
+"file": "IMG_8167.jpg",
+"fp": "9e91933616de5cdccc4a6260e1e4e3c0234961c5e1e048f0c860c8f082f081f0",
+"size": 839088,
+"taken": "2026-04-04 16:54:28",
+"date": "2026-04-04",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8167.jpg"
+},
+{
+"file": "IMG_8169.jpg",
+"fp": "bcc6b866ba72e0d828d81a700f710fe11fc134e105b883b4803188708c788e7c",
+"size": 697473,
+"taken": "2026-04-04 16:54:40",
+"date": "2026-04-04",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8169.jpg"
+},
+{
+"file": "IMG_8172.jpg",
+"fp": "3f92df09fe0cbc33fc17fd136d876c4d7da0b9383c987eceff60ff20ed31c931",
+"size": 492400,
+"taken": "2026-04-04 17:16:06",
+"date": "2026-04-04",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8172.jpg"
+},
+{
+"file": "IMG_8173.jpg",
+"fp": "3c39f87cb8cf3c2dde2ede27df0fdb434bc02fe04fe01de43ff07fd0fdd0f952",
+"size": 443004,
+"taken": "2026-04-04 17:16:09",
+"date": "2026-04-04",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8173.jpg"
+},
+{
+"file": "IMG_8180.jpg",
+"fp": "7e097e0d2e2d77a4d1c507e33fc1766426cf0dcf1c9e1c8306cb1ac9b0c411c6",
+"size": 667027,
+"taken": "2026-04-05 11:51:30",
+"date": "2026-04-05",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_8180.jpg"
+},
+{
+"file": "IMG_8261.jpg",
+"fp": "2100a0006800b400250003003700e760ff206f602aa006308270026002608118",
+"size": 198302,
+"taken": "2026-04-05 17:43:51",
+"date": "2026-04-05",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_8261.jpg"
+},
+{
+"file": "IMG_8262.jpg",
+"fp": "42005000e400e8002400030003002e600660c24072600278c260626000e000f0",
+"size": 209160,
+"taken": "2026-04-05 17:43:56",
+"date": "2026-04-05",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_8262.jpg"
+},
+{
+"file": "IMG_8270.jpg",
+"fp": "0000000000000000000001c00240060006000710071007000610073087184300",
+"size": 206962,
+"taken": "2026-04-05 17:47:33",
+"date": "2026-04-05",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_8270.jpg"
+},
+{
+"file": "IMG_8271.jpg",
+"fp": "000000000000000000000000008002c00680028006000700c600030002300218",
+"size": 217656,
+"taken": "2026-04-05 17:47:34",
+"date": "2026-04-05",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_8271.jpg"
+},
+{
+"file": "IMG_8277.jpg",
+"fp": "ffe3ffe2ffe3ffe77fa43ffc3ff41bf43bb729b51bad1bf818ef1da69dbb919f",
+"size": 747810,
+"taken": "2026-04-05 18:07:47",
+"date": "2026-04-05",
+"place": "Révfülöp, Magyarország",
+"bg": "backgrounds/IMG_8277.jpg"
+},
+{
+"file": "IMG_8284.jpg",
+"fp": "6f806b80c080c06018d01d98589818d818ec12e713c1418be1c721c723c727c3",
+"size": 421239,
+"taken": "2026-04-05 18:50:27",
+"date": "2026-04-05",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8284.jpg"
+},
+{
+"file": "IMG_8285.jpg",
+"fp": "034002800140e140e18099609960992098d0138c8307a38f938e978fdd9399ba",
+"size": 389552,
+"taken": "2026-04-05 18:50:29",
+"date": "2026-04-05",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8285.jpg"
+},
+{
+"file": "IMG_8299.jpg",
+"fp": "dd40de40fe00fa00f800f830f870bc60fc60b4f1f4d9f4dc1de2e1e3c5e34de0",
+"size": 380285,
+"taken": "2026-04-05 18:55:05",
+"date": "2026-04-05",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8299.jpg"
+},
+{
+"file": "IMG_8309.jpg",
+"fp": "edd7f7efef7defe6b74e16cb087f11bf31951d90cd88e308730623b02bf833bf",
+"size": 312632,
+"taken": "2026-04-05 19:17:31",
+"date": "2026-04-05",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8309.jpg"
+},
+{
+"file": "IMG_8315.jpg",
+"fp": "fffcfffffff9fff17fff63ec619c639cd35854711c739cf79ce6bce654f634f8",
+"size": 294781,
+"taken": "2026-04-05 19:17:55",
+"date": "2026-04-05",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8315.jpg"
+},
+{
+"file": "IMG_8321.jpg",
+"fp": "83601300c300862076231ca73c0338c3188264cf2247bec63980e183e0c3f2c0",
+"size": 633513,
+"taken": "2026-04-05 19:40:02",
+"date": "2026-04-05",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8321.jpg"
+},
+{
+"file": "IMG_8332.jpg",
+"fp": "63936323d324da4cda4c301f3d2e392e714e39cc49cc19c6c9e6c9e22be72b47",
+"size": 627376,
+"taken": "2026-04-06 12:50:12",
+"date": "2026-04-06",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8332.jpg"
+},
+{
+"file": "IMG_8334.jpg",
+"fp": "8d4ccc4ec96c4a1d6269b0e930f139717b6122616671ae71cb710f31073b4f3b",
+"size": 699047,
+"taken": "2026-04-06 12:50:19",
+"date": "2026-04-06",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8334.jpg"
+},
+{
+"file": "IMG_8362.jpg",
+"fp": "c54f8e8e8e1d0e0c4e2c760c77273e2706675b515b205fe05fe0ff2873a0e7e0",
+"size": 1202125,
+"taken": "2026-04-06 14:21:53",
+"date": "2026-04-06",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8362.jpg"
+},
+{
+"file": "IMG_8365.jpg",
+"fp": "b1333133533a733866387498559c531c0e1832cc38ec64feacff09bf00f6b1e7",
+"size": 1190707,
+"taken": "2026-04-06 14:22:14",
+"date": "2026-04-06",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_8365.jpg"
+},
+{
+"file": "IMG_8625.jpg",
+"fp": "f3c0f9f080f0c5d8e519e609f0a1b689b2cd32e612679267a26d225f664f662f",
+"size": 494709,
+"taken": "2026-05-28 18:58:35",
+"date": "2026-05-28",
+"place": "Passau, Németország",
+"bg": "backgrounds/IMG_8625.jpg"
+},
+{
+"file": "IMG_8626.jpg",
+"fp": "6088c070c1c1818096e4032406304c18781c683ccc2dc060c430c430a04cc70e",
+"size": 541937,
+"taken": "2026-05-28 19:08:36",
+"date": "2026-05-28",
+"place": "Passau, Németország",
+"bg": "backgrounds/IMG_8626.jpg"
+},
+{
+"file": "IMG_8627.jpg",
+"fp": "602160246121c181cb018311069126c324612ce134a324a128c90a50007e006f",
+"size": 547042,
+"taken": "2026-05-28 19:08:41",
+"date": "2026-05-28",
+"place": "Passau, Németország",
+"bg": "backgrounds/IMG_8627.jpg"
+},
+{
+"file": "IMG_8643.jpg",
+"fp": "dedbcedfb55bb51a590c3ecbfedb24d37dc17841f8e13ce0bce0fe681f615363",
+"size": 388373,
+"taken": "2026-05-28 20:02:51",
+"date": "2026-05-28",
+"place": "Passau, Németország",
+"bg": "backgrounds/IMG_8643.jpg"
+},
+{
+"file": "IMG_8647.jpg",
+"fp": "ee13fd576fa37fdbf9964926db223a16f312f010783337332d47fd0dfd24be24",
+"size": 539394,
+"taken": "2026-05-28 20:03:28",
+"date": "2026-05-28",
+"place": "Passau, Németország",
+"bg": "backgrounds/IMG_8647.jpg"
+},
+{
+"file": "IMG_8648.jpg",
+"fp": "400400a52dcd7389f19b91927c1be41de70de11fe11fe10de9052d91f591b596",
+"size": 514551,
+"taken": "2026-05-28 20:03:35",
+"date": "2026-05-28",
+"place": "Passau, Németország",
+"bg": "backgrounds/IMG_8648.jpg"
+},
+{
+"file": "IMG_8652.jpg",
+"fp": "bc7f9bfe17ec17edca04c80612f3b26196c81866ceb3db2d176c17ec13fad45e",
+"size": 608014,
+"taken": "2026-05-28 20:21:35",
+"date": "2026-05-28",
+"place": "Passau, Németország",
+"bg": "backgrounds/IMG_8652.jpg"
+},
+{
+"file": "IMG_8659.jpg",
+"fp": "c0d9405ac101fd813c101cc00e8f8e8718630c6e8534f137dc1f07121bc004f8",
+"size": 795992,
+"taken": "2026-05-29 11:32:55",
+"date": "2026-05-29",
+"place": "Obernzell, Németország",
+"bg": "backgrounds/IMG_8659.jpg"
+},
+{
+"file": "IMG_8666.jpg",
+"fp": "0d77016ef06ed81fbc63625160f140f100f184d8c19c76c87cd88ff89ff13ef1",
+"size": 401019,
+"taken": "2026-05-29 15:49:06",
+"date": "2026-05-29",
+"place": "Waldkirchen am Wesen, Ausztria",
+"bg": "backgrounds/IMG_8666.jpg"
+},
+{
+"file": "IMG_8670.jpg",
+"fp": "0ee0047f1ffebfd06e00e03fe27fa07ea279f3cfe2cfe366c3f0e3f8e678a379",
+"size": 443405,
+"taken": "2026-05-29 15:49:33",
+"date": "2026-05-29",
+"place": "Waldkirchen am Wesen, Ausztria",
+"bg": "backgrounds/IMG_8670.jpg"
+},
+{
+"file": "IMG_8671.jpg",
+"fp": "fe21fc01fc0178017000f03cb3a7b7879f878f878dc606620703f313f399f1f9",
+"size": 446146,
+"taken": "2026-05-29 17:31:27",
+"date": "2026-05-29",
+"place": "Aschach an der Donau, Ausztria",
+"bg": "backgrounds/IMG_8671.jpg"
+},
+{
+"file": "IMG_8723.jpg",
+"fp": "00ff501f07002a401e0c13209702331230c0a6d1ec9173919f98b998998cdd84",
+"size": 807748,
+"taken": "2026-06-14 19:57:32",
+"date": "2026-06-14",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_8723.jpg"
+},
+{
+"file": "IMG_8724.jpg",
+"fp": "4000400062003f003d83238309c788e0b964d6707c323e712e719c709c788e38",
+"size": 638867,
+"taken": "2026-06-14 19:57:54",
+"date": "2026-06-14",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_8724.jpg"
+},
+{
+"file": "IMG_8726.jpg",
+"fp": "000ff341c7078f078fcc0cc284d88c387d1bb1da16f9473813381b98c9d84d78",
+"size": 825423,
+"taken": "2026-06-14 19:57:58",
+"date": "2026-06-14",
+"place": "Budaörs, Magyarország",
+"bg": "backgrounds/IMG_8726.jpg"
+},
+{
+"file": "IMG_8782.jpg",
+"fp": "033607230ec328c724c766c7266b66cde64566306630271827a027a407840b84",
+"size": 720828,
+"taken": "2026-06-22 19:50:52",
+"date": "2026-06-22",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_8782.jpg"
+},
+{
+"file": "IMG_8790.jpg",
+"fp": "fe3867b069e069404dc04cc4078e170e9f8e9b8e73cca7cd9fc53ec53ac1f668",
+"size": 556432,
+"taken": "2026-06-22 20:55:10",
+"date": "2026-06-22",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_8790.jpg"
+},
+{
+"file": "IMG_8791.jpg",
+"fp": "06338f210d8c0c9a510e1b891b4c364c26dc3edce6d8c64cc74ca54da1cde9dd",
+"size": 677954,
+"taken": "2026-06-22 20:56:26",
+"date": "2026-06-22",
+"place": "Budapest, Magyarország",
+"bg": "backgrounds/IMG_8791.jpg"
+},
+{
+"file": "IMG_8804.jpg",
+"fp": "fcc4f889b9a29c739a534e716cdc6d6c3c4c1d434e53ce71cd71cbd171e1f9e5",
+"size": 663315,
+"taken": "2026-06-28 20:00:28",
+"date": "2026-06-28",
+"place": "Szarvas, Magyarország",
+"bg": "backgrounds/IMG_8804.jpg"
+},
+{
+"file": "IMG_8989.jpg",
+"fp": "31e0f998c71cc71cc794c7910593619263b16383b1833121b010b0389878e3fc",
+"size": 449754,
+"taken": "2026-07-11 20:22:58",
+"date": "2026-07-11",
+"place": "Balatonlelle, Magyarország",
+"bg": "backgrounds/IMG_8989.jpg"
+},
+{
+"file": "IMG_9051.jpg",
+"fp": "198a4b0e470c4580c5c0c9e01b611b627a16f14ed8ce3c0a7e825b92f19fc0cf",
+"size": 1067761,
+"taken": "2026-07-20 17:49:04",
+"date": "2026-07-20",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_9051.jpg"
+},
+{
+"file": "IMG_9060.jpg",
+"fp": "590c6085008701a60307086134606d30e9f0c9e0a1e02160f94cf1486548ec41",
+"size": 609549,
+"taken": "2026-07-20 19:27:41",
+"date": "2026-07-20",
+"place": "Badacsonytomaj, Magyarország",
+"bg": "backgrounds/IMG_9060.jpg"
+},
+{
+"file": "IMG_9063.jpg",
+"fp": "d30c2f183f103e197908790a7c0c3e013a013f003e014e00788178c978c1f603",
+"size": 424587,
+"taken": "2026-07-23 00:06:58",
+"date": "2026-07-23",
+"place": "Zánka, Magyarország",
+"bg": "backgrounds/IMG_9063.jpg"
+},
+{
+"file": "IMG_9082.jpg",
+"fp": "03c00780c730c7b0e8f0fb187a83c8b4c9f4f0fc6739e64ff84ff803e037c346",
+"size": 892435,
+"taken": "2026-08-01 14:46:32",
+"date": "2026-08-01",
+"place": "Podčetrtek, Szlovénia",
+"bg": "backgrounds/IMG_9082.jpg"
+},
+{
+"file": "IMG_9103.jpg",
+"fp": "89306d36e53ca50ca588a4e13ae31aa79da7e9edb9c7f067f1abe4b30fe30be7",
+"size": 917786,
+"taken": "2026-08-02 13:10:41",
+"date": "2026-08-02",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_9103.jpg"
+},
+{
+"file": "IMG_9104.jpg",
+"fp": "89326d3ee53ca58ce4c834e11ae31aa78da7e9e7f9e7f067f0abe6f30fe30be4",
+"size": 927708,
+"taken": "2026-08-02 13:10:43",
+"date": "2026-08-02",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_9104.jpg"
+},
+{
+"file": "IMG_9109.jpg",
+"fp": "841e361f1c1f1e1f0c1b1f378e31c631e26ff2ef59e899e8dcbe9c3c2a523671",
+"size": 866920,
+"taken": "2026-08-02 13:14:41",
+"date": "2026-08-02",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_9109.jpg"
+},
+{
+"file": "IMG_9111.jpg",
+"fp": "009e821f1a1f1e1e0c1b0d178e31c333e667f26778e898e8c43ecc3eba523e31",
+"size": 851149,
+"taken": "2026-08-02 13:14:45",
+"date": "2026-08-02",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_9111.jpg"
+},
+{
+"file": "IMG_9113.jpg",
+"fp": "02cf420f1b0f8e0d8f0f8c1b8f9bc33bf33a789d58d58cccdcecee2fc73eb363",
+"size": 873567,
+"taken": "2026-08-02 13:14:50",
+"date": "2026-08-02",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_9113.jpg"
+},
+{
+"file": "IMG_9115.jpg",
+"fp": "014f41070d07c707c70fc68dc78d619d789f399f3d3a4626f636e50fe62fdf12",
+"size": 939517,
+"taken": "2026-08-02 13:15:03",
+"date": "2026-08-02",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_9115.jpg"
+},
+{
+"file": "IMG_9119.jpg",
+"fp": "034f014f01078d07c707c70dc78d639d73cf39cf3ccf16ce6773f307f5076d1a",
+"size": 867785,
+"taken": "2026-08-02 13:15:29",
+"date": "2026-08-02",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_9119.jpg"
+},
+{
+"file": "IMG_9122.jpg",
+"fp": "00e7840782c3c387f18fe18fb226328f398f5f8f1f1f6f1f771df393e203cf1b",
+"size": 849612,
+"taken": "2026-08-02 13:22:02",
+"date": "2026-08-02",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_9122.jpg"
+},
+{
+"file": "IMG_9140.jpg",
+"fp": "0087849f800f468f738f734fb39a1ddf16cf0cdf3cdc3a3c771f6d2fcd918fa0",
+"size": 886046,
+"taken": "2026-08-02 13:23:04",
+"date": "2026-08-02",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_9140.jpg"
+},
+{
+"file": "IMG_9144.jpg",
+"fp": "019f011f850fe60fe21fe29f339a391f1d1f1e9d269c7f0f751e6f2bcf018f20",
+"size": 899490,
+"taken": "2026-08-02 13:23:14",
+"date": "2026-08-02",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_9144.jpg"
+},
+{
+"file": "IMG_9145.jpg",
+"fp": "009f800f840f620f738f73cfb19b391e9d1e0f9f361c3e0f730f273fef918720",
+"size": 911174,
+"taken": "2026-08-02 13:23:15",
+"date": "2026-08-02",
+"place": "Kranjska Gora, Szlovénia",
+"bg": "backgrounds/IMG_9145.jpg"
+},
+{
+"file": "IMG_9177.jpg",
+"fp": "2707278007180fc0a9e2e9c7e387c72f9f0f3f1eccfc18ff71b9e3bce0bc301c",
+"size": 487626,
+"taken": "2026-08-03 18:35:13",
+"date": "2026-08-03",
+"place": "Kobarid, Szlovénia",
+"bg": "backgrounds/IMG_9177.jpg"
+},
+{
+"file": "IMG_9178.jpg",
+"fp": "f880f8c4c2e060e962c472e0388c398c271c27bc3cf879f8f1fcd1f690733473",
+"size": 541739,
+"taken": "2026-08-03 18:35:20",
+"date": "2026-08-03",
+"place": "Kobarid, Szlovénia",
+"bg": "backgrounds/IMG_9178.jpg"
+},
+{
+"file": "IMG_9179.jpg",
+"fp": "c8b2b8ee3ae66c6649c147830f07cf8f638e46964ea61ee61e275ca51ce71ec7",
+"size": 616432,
+"taken": "2026-08-03 18:35:32",
+"date": "2026-08-03",
+"place": "Kobarid, Szlovénia",
+"bg": "backgrounds/IMG_9179.jpg"
+},
+{
+"file": "IMG_9214.jpg",
+"fp": "f000e800ea00d800ec40dc6059802f007e007ee52a90b316721d135702114c91",
+"size": 465651,
+"taken": "2026-08-04 15:58:36",
+"date": "2026-08-04",
+"place": "Kobarid, Szlovénia",
+"bg": "backgrounds/IMG_9214.jpg"
+},
+{
+"file": "IMG_9217.jpg",
+"fp": "e800ec00e400ea00dd005d2059902b001e105eb01a18131b320e13670b122c11",
+"size": 457406,
+"taken": "2026-08-04 15:58:41",
+"date": "2026-08-04",
+"place": "Kobarid, Szlovénia",
+"bg": "backgrounds/IMG_9217.jpg"
+},
+{
+"file": "IMG_9287.jpg",
+"fp": "0001000100010001000000000000000100c0460386331f3d3f19f1319831b831",
+"size": 297747,
+"taken": "2026-08-04 16:15:47",
+"date": "2026-08-04",
+"place": "Kobarid, Szlovénia",
+"bg": "backgrounds/IMG_9287.jpg"
+},
+{
+"file": "IMG_9293.jpg",
+"fp": "01ff00ff01ff01ff03ff00ff00ff101f003819b83b58e9d8119901d913c93a9c",
+"size": 440962,
+"taken": "2026-08-04 16:19:31",
+"date": "2026-08-04",
+"place": "Kobarid, Szlovénia",
+"bg": "backgrounds/IMG_9293.jpg"
+},
+{
+"file": "IMG_9295.jpg",
+"fp": "0000600000000000000000000000003006001e03fb3fce1c1b8ccc0784e33c31",
+"size": 349682,
+"taken": "2026-08-04 18:00:42",
+"date": "2026-08-04",
+"place": "Kobarid, Szlovénia",
+"bg": "backgrounds/IMG_9295.jpg"
+},
+{
+"file": "IMG_9332.jpg",
+"fp": "c95699108335c32f336a336145660f070f87cf097c016c831d1f3c1a7839781b",
+"size": 890415,
+"taken": "2026-08-07 10:12:46",
+"date": "2026-08-07",
+"place": "Tarvisio, Olaszország",
+"bg": "backgrounds/IMG_9332.jpg"
+},
+{
+"file": "IMG_9333.jpg",
+"fp": "cd42c742468703158bc94ad06600370013d206c1275326786438a439661c629d",
+"size": 888871,
+"taken": "2026-08-07 10:12:48",
+"date": "2026-08-07",
+"place": "Tarvisio, Olaszország",
+"bg": "backgrounds/IMG_9333.jpg"
+},
+{
+"file": "IMG_9335.jpg",
+"fp": "027f863d0c670c6709cd1b0d1f0f9e1f1e1f38fe30fc33f08e63ece35ca6755e",
+"size": 968651,
+"taken": "2026-08-07 10:17:10",
+"date": "2026-08-07",
+"place": "Tarvisio, Olaszország",
+"bg": "backgrounds/IMG_9335.jpg"
+},
+{
+"file": "IMG_9369.jpg",
+"fp": "b9ce79caf9deb8fc3ce41c631f8326cbfbc519c15950d9d3d65976383719d734",
+"size": 1007321,
+"taken": "2026-08-07 11:11:36",
+"date": "2026-08-07",
+"place": "Tarvisio, Olaszország",
+"bg": "backgrounds/IMG_9369.jpg"
+},
+{
+"file": "IMG_9379.jpg",
+"fp": "5abfc0e3c5cfe58e678c6b9d3b99374db343b2186e0daec726c3e2d1c398c3cc",
+"size": 984047,
+"taken": "2026-08-07 11:13:12",
+"date": "2026-08-07",
+"place": "Tarvisio, Olaszország",
+"bg": "backgrounds/IMG_9379.jpg"
+},
+{
+"file": "IMG_9386.jpg",
+"fp": "043c00394c396c3b663c26fc33fe96ee4dec24f26273431f811707c81dd02ed0",
+"size": 716930,
+"taken": "2026-08-07 11:47:15",
+"date": "2026-08-07",
+"place": "Tarvisio, Olaszország",
+"bg": "backgrounds/IMG_9386.jpg"
+},
+{
+"file": "IMG_9407.jpg",
+"fp": "fb02fb809d95813e809c601f61ca43b26376e676e366ce64dc31dc31fe33f671",
+"size": 422195,
+"taken": "2026-08-10 19:48:32",
+"date": "2026-08-10",
+"place": "Lochbuie, Egyesült Államok",
+"bg": "backgrounds/IMG_9407.jpg"
+},
+{
+"file": "IMG_9418.jpg",
+"fp": "c00ec67cce98dd9cdd9dc79bd359c5b987cccdcc4cc758e7f1e7f1e3e1f1e1f5",
+"size": 566636,
+"taken": "2026-08-11 16:30:28",
+"date": "2026-08-11",
+"place": "Paradise Valley, Egyesült Államok",
+"bg": "backgrounds/IMG_9418.jpg"
+},
+{
+"file": "IMG_9419.jpg",
+"fp": "e36eee4eecce6fcf21ac688ce2cec5e6f3b703a37383f38ed6c2c9cfd1fe81fe",
+"size": 685982,
+"taken": "2026-08-11 16:30:33",
+"date": "2026-08-11",
+"place": "Paradise Valley, Egyesült Államok",
+"bg": "backgrounds/IMG_9419.jpg"
+},
+{
+"file": "IMG_9457.jpg",
+"fp": "003f003f021f038f030301e7054f8d0e871e433e033c430683008720c7109784",
+"size": 261579,
+"taken": "2026-08-13 09:41:00",
+"date": "2026-08-13",
+"place": "Pismo Beach, Egyesült Államok",
+"bg": "backgrounds/IMG_9457.jpg"
+},
+{
+"file": "IMG_9458.jpg",
+"fp": "007e003f003b010f010301e7016f8f060f0e633e8334820e8300c301e7009f94",
+"size": 249665,
+"taken": "2026-08-13 09:41:00",
+"date": "2026-08-13",
+"place": "Pismo Beach, Egyesült Államok",
+"bg": "backgrounds/IMG_9458.jpg"
+},
+{
+"file": "IMG_9459.jpg",
+"fp": "003d003f02070281050301c7066107072701232182010201c301c3008f0ccc66",
+"size": 247328,
+"taken": "2026-08-13 09:41:02",
+"date": "2026-08-13",
+"place": "Pismo Beach, Egyesült Államok",
+"bg": "backgrounds/IMG_9459.jpg"
+},
+{
+"file": "IMG_9463.jpg",
+"fp": "000f001d030302826780049111f48326060e0f8f03070317239f029d839c0314",
+"size": 212377,
+"taken": "2026-08-13 09:41:05",
+"date": "2026-08-13",
+"place": "Pismo Beach, Egyesült Államok",
+"bg": "backgrounds/IMG_9463.jpg"
+},
+{
+"file": "IMG_9464.jpg",
+"fp": "0605068707009b2283e302e726631e3b8e3c8e3e8c3c9c3c8c3d9c3c0e3c8e3e",
+"size": 228890,
+"taken": "2026-08-13 09:41:07",
+"date": "2026-08-13",
+"place": "Pismo Beach, Egyesült Államok",
+"bg": "backgrounds/IMG_9464.jpg"
+},
+{
+"file": "IMG_9477.jpg",
+"fp": "706cdc41036000a09420e40064004e024f026861e96038f109f2007c7124f040",
+"size": 407496,
+"taken": "2026-08-13 12:30:32",
+"date": "2026-08-13",
+"place": "Morro Bay, Egyesült Államok",
+"bg": "backgrounds/IMG_9477.jpg"
+},
+{
+"file": "IMG_9478.jpg",
+"fp": "f8147c2081688b90d140c400e600e6803f01bd60fc70bcf108f3016e3526f040",
+"size": 391727,
+"taken": "2026-08-13 12:30:33",
+"date": "2026-08-13",
+"place": "Morro Bay, Egyesült Államok",
+"bg": "backgrounds/IMG_9478.jpg"
+},
+{
+"file": "IMG_9479.jpg",
+"fp": "dd809f009e40bf00830040009040c84074c0f8f161d91498507844702a702901",
+"size": 407025,
+"taken": "2026-08-13 12:31:25",
+"date": "2026-08-13",
+"place": "Morro Bay, Egyesült Államok",
+"bg": "backgrounds/IMG_9479.jpg"
+},
+{
+"file": "IMG_9506.jpg",
+"fp": "205800680020002000040091000300133014720072201f0f1d833ec13e703f3a",
+"size": 344696,
+"taken": "2026-08-13 14:16:08",
+"date": "2026-08-13",
+"place": "Cambria, Egyesült Államok",
+"bg": "backgrounds/IMG_9506.jpg"
+},
+{
+"file": "IMG_9589.jpg",
+"fp": "18e718e398f399a399e38cb29c62c5828d910d0019883d043b037b006f007700",
+"size": 539427,
+"taken": "2026-08-17 10:40:32",
+"date": "2026-08-17",
+"place": "Mill Valley, Egyesült Államok",
+"bg": "backgrounds/IMG_9589.jpg"
+},
+{
+"file": "IMG_9608.jpg",
+"fp": "1cc72405261c84dcadccf7c76654663f4e5be677f327e201e600ee60fca0fcc0",
+"size": 512811,
+"taken": "2026-08-17 12:14:32",
+"date": "2026-08-17",
+"place": "Tamalpais Valley, Egyesült Államok",
+"bg": "backgrounds/IMG_9608.jpg"
+},
+{
+"file": "IMG_9614.jpg",
+"fp": "003c007439741c5818cc0c904d5099d179d379c37983ec97cc0f5c08d86aeb62",
+"size": 837647,
+"taken": "2026-08-17 12:18:58",
+"date": "2026-08-17",
+"place": "Tamalpais Valley, Egyesült Államok",
+"bg": "backgrounds/IMG_9614.jpg"
+},
+{
+"file": "IMG_9635.jpg",
+"fp": "1e780e6945e904c9b5cc23488a4acb48595d45184e7ade397819f818fa98afca",
+"size": 1094717,
+"taken": "2026-08-19 15:30:34",
+"date": "2026-08-19",
+"place": "Lewiston, Egyesült Államok",
+"bg": "backgrounds/IMG_9635.jpg"
+},
+{
+"file": "IMG_9645.jpg",
+"fp": "1ccf0e4f0fcf05cf05cf21cf698b667d427d0f8f6793c7b9c30003c10398878c",
+"size": 1085739,
+"taken": "2026-08-20 10:09:02",
+"date": "2026-08-20",
+"place": "Weed, Egyesült Államok",
+"bg": "backgrounds/IMG_9645.jpg"
+},
+{
+"file": "IMG_9650.jpg",
+"fp": "1ccf0e4f07cf05cf05cf21cf6dcb667e467d4e477f53ce18c38003f0c398c38c",
+"size": 1053632,
+"taken": "2026-08-20 10:09:07",
+"date": "2026-08-20",
+"place": "Weed, Egyesült Államok",
+"bg": "backgrounds/IMG_9650.jpg"
+},
+{
+"file": "IMG_9651.jpg",
+"fp": "1ccf0e4f07cf05cf05ef35cf6d8f767e467f0e677f19c518e30083f0c398cb8c",
+"size": 1048057,
+"taken": "2026-08-20 10:09:07",
+"date": "2026-08-20",
+"place": "Weed, Egyesült Államok",
+"bg": "backgrounds/IMG_9651.jpg"
+},
+{
+"file": "IMG_9653.jpg",
+"fp": "1c4f0e4707c705ed05ed35cd6d8d7cfe4c7f0c677c39e738f3012300c398cb86",
+"size": 1030155,
+"taken": "2026-08-20 10:09:08",
+"date": "2026-08-20",
+"place": "Weed, Egyesült Államok",
+"bg": "backgrounds/IMG_9653.jpg"
+},
+{
+"file": "IMG_9654.jpg",
+"fp": "1c6f066707c705e504e534ed758d74fecc7e0c637c39ed18f180b140c748cb86",
+"size": 1020306,
+"taken": "2026-08-20 10:09:08",
+"date": "2026-08-20",
+"place": "Weed, Egyesült Államok",
+"bg": "backgrounds/IMG_9654.jpg"
+},
+{
+"file": "IMG_9655.jpg",
+"fp": "1e67076707e705e714e514e5383d383e8c3e1c333c89fd98f980b3c0a1ace982",
+"size": 970700,
+"taken": "2026-08-20 10:09:08",
+"date": "2026-08-20",
+"place": "Weed, Egyesült Államok",
+"bg": "backgrounds/IMG_9655.jpg"
+},
+{
+"file": "IMG_9656.jpg",
+"fp": "0e67076707e704e714e734e7b7cfb0dbb05eb83f393c7818f8c0edc8698c6b83",
+"size": 912967,
+"taken": "2026-08-20 10:09:08",
+"date": "2026-08-20",
+"place": "Weed, Egyesült Államok",
+"bg": "backgrounds/IMG_9656.jpg"
+},
+{
+"file": "IMG_9657.jpg",
+"fp": "0e27076307e706e612f61ce7d3e7d2c7e207e18fe38ff30be18be2c7c3f02ff0",
+"size": 750333,
+"taken": "2026-08-20 10:09:09",
+"date": "2026-08-20",
+"place": "Weed, Egyesült Államok",
+"bg": "backgrounds/IMG_9657.jpg"
+},
+{
+"file": "IMG_9666.jpg",
+"fp": "038e00ef0c3f0e6f074f05cf04ef14ef35cfb1bf839e0ec73f5cf08848e010e4",
+"size": 959190,
+"taken": "2026-08-20 10:10:04",
+"date": "2026-08-20",
+"place": "Weed, Egyesült Államok",
+"bg": "backgrounds/IMG_9666.jpg"
+},
+{
+"file": "IMG_9667.jpg",
+"fp": "038e00ef0c3f064f074f05cf04ef14ef354fb19e819e0f873a5cf98840a010e4",
+"size": 951170,
+"taken": "2026-08-20 10:10:05",
+"date": "2026-08-20",
+"place": "Weed, Egyesült Államok",
+"bg": "backgrounds/IMG_9667.jpg"
+},
+{
+"file": "IMG_9668.jpg",
+"fp": "038e08ef0c3f064f074f05cf04ef14ef318fb39e859e0d87349cf480c8e010e4",
+"size": 935156,
+"taken": "2026-08-20 10:10:05",
+"date": "2026-08-20",
+"place": "Weed, Egyesült Államok",
+"bg": "backgrounds/IMG_9668.jpg"
+},
+{
+"file": "IMG_9670.jpg",
+"fp": "018e08ef1c3f0e4f074f05cf05ef35cf3d8fa78f83ce23c739c4f8c0f8c0d8c4",
+"size": 907289,
+"taken": "2026-08-20 10:10:05",
+"date": "2026-08-20",
+"place": "Weed, Egyesült Államok",
+"bg": "backgrounds/IMG_9670.jpg"
+},
+{
+"file": "IMG_9673.jpg",
+"fp": "018e08ee1c2e0e4f07cf85cf05f345d3751364f14ee15ee23ce82ce40c7008e6",
+"size": 684169,
+"taken": "2026-08-20 10:10:06",
+"date": "2026-08-20",
+"place": "Weed, Egyesült Államok",
+"bg": "backgrounds/IMG_9673.jpg"
+},
+{
+"file": "IMG_9719.jpg",
+"fp": "ff07df87ffd7bb77f36f21ce2b067301110139813f831e00ed40e861e0a3f81f",
+"size": 427449,
+"taken": "2026-08-20 16:11:36",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9719.jpg"
+},
+{
+"file": "IMG_9728.jpg",
+"fp": "fe83cf836fc059b9793f14c3ad8365800383038e770ce79ce79885809ce0bcfc",
+"size": 319640,
+"taken": "2026-08-20 16:11:45",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9728.jpg"
+},
+{
+"file": "IMG_9731.jpg",
+"fp": "fce3ff07cf80b3f1f27f21970b03f38011c231c07dc0f1c0f1c0b2e08e30de38",
+"size": 303776,
+"taken": "2026-08-20 16:11:47",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9731.jpg"
+},
+{
+"file": "IMG_9736.jpg",
+"fp": "0c1d8e0f4f0ebf0c3e6c7a6c6c32c7b1030c06ae039c022e811ac4b9c470c272",
+"size": 707142,
+"taken": "2026-08-20 16:16:16",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9736.jpg"
+},
+{
+"file": "IMG_9762.jpg",
+"fp": "c70fc37fc27ff2f40de08a478c61a66386c0c6c787060a267bd02c305830c908",
+"size": 555983,
+"taken": "2026-08-20 17:06:14",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9762.jpg"
+},
+{
+"file": "IMG_9764.jpg",
+"fp": "9fa3db8cf33822f9b0f039c00fc7e09d7ec7c6c7e687c68fe78fc60fc44e8e5c",
+"size": 372904,
+"taken": "2026-08-20 17:06:17",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9764.jpg"
+},
+{
+"file": "IMG_9774.jpg",
+"fp": "fc01f000f100f0010efe07ff7fe616f073c7e1d9e1f000e0d361fa4ff85ef07e",
+"size": 369002,
+"taken": "2026-08-20 17:09:18",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9774.jpg"
+},
+{
+"file": "IMG_9778.jpg",
+"fp": "ff03fe00f8003c40781cc3ff23f73bf20b1e7960786cb0fc80f96999ec1bfe3f",
+"size": 311639,
+"taken": "2026-08-20 17:09:24",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9778.jpg"
+},
+{
+"file": "IMG_9780.jpg",
+"fp": "79277d3cc7786c3cccb6788fcf12ef9cef96cf9c9f0e171707100b00237449a3",
+"size": 492809,
+"taken": "2026-08-20 17:09:46",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9780.jpg"
+},
+{
+"file": "IMG_9784.jpg",
+"fp": "c13ef8f303c6c7c7816ff18ef38c03837180a38e0b0f068f2b4026686c296624",
+"size": 502864,
+"taken": "2026-08-20 17:11:04",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9784.jpg"
+},
+{
+"file": "IMG_9786.jpg",
+"fp": "e53ee83101c665c70367f08ef38287837181b18e090e030f0b6127606e296624",
+"size": 487819,
+"taken": "2026-08-20 17:11:06",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9786.jpg"
+},
+{
+"file": "IMG_9787.jpg",
+"fp": "e53ff83101c265c70367f0cefb84838b7181b38e090e024f2b2127786e286424",
+"size": 486361,
+"taken": "2026-08-20 17:11:07",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9787.jpg"
+},
+{
+"file": "IMG_9788.jpg",
+"fp": "c51fe07303c4c3c5074ff0ccf30407976181638c030c061f3a414e404c284848",
+"size": 480691,
+"taken": "2026-08-20 17:11:08",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9788.jpg"
+},
+{
+"file": "IMG_9794.jpg",
+"fp": "03f847cde43d7ce261c46767c0eefb2eb71ea708e386a38e67c7078407871e81",
+"size": 309558,
+"taken": "2026-08-20 17:11:16",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9794.jpg"
+},
+{
+"file": "IMG_9796.jpg",
+"fp": "07e4e78f743181c265e381a77a4ef6c286c2e7c0a1c685c6a7c187870e8fbe81",
+"size": 346148,
+"taken": "2026-08-20 17:11:18",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9796.jpg"
+},
+{
+"file": "IMG_9797.jpg",
+"fp": "07e4c70f703301c665c78167f2cef6ce0ecb6fa1ab8e078f4785078f1c8f3c82",
+"size": 334713,
+"taken": "2026-08-20 17:11:19",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9797.jpg"
+},
+{
+"file": "IMG_9799.jpg",
+"fp": "83f833c7781c4e7150f1d1dbee3b6e1b4c066780e783c183f1c0d1c107c77f00",
+"size": 334226,
+"taken": "2026-08-20 17:11:22",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9799.jpg"
+},
+{
+"file": "IMG_9800.jpg",
+"fp": "83f833c7381cca7150f1c1dbfe336e194e066780e783c2c3d1c0c9c103c77f80",
+"size": 346609,
+"taken": "2026-08-20 17:11:23",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9800.jpg"
+},
+{
+"file": "IMG_9801.jpg",
+"fp": "03f233c7781ccae152f1c0dbb8377715c70473c0c383c1c3d1e0c9e103c71fa0",
+"size": 366800,
+"taken": "2026-08-20 17:11:23",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9801.jpg"
+},
+{
+"file": "IMG_9802.jpg",
+"fp": "07e2628f703984e2b2e3c1b779c6f6c7c3cde7a2c5a7c786a38083c70ecf3e40",
+"size": 349284,
+"taken": "2026-08-20 17:11:25",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9802.jpg"
+},
+{
+"file": "IMG_9803.jpg",
+"fp": "07e2629ff23984e2b2e3c0b77737ff0fc78ce742cf4f4796e782878f0f873d40",
+"size": 344511,
+"taken": "2026-08-20 17:11:26",
+"date": "2026-08-20",
+"place": "Shady Cove, Egyesült Államok",
+"bg": "backgrounds/IMG_9803.jpg"
+},
+{
+"file": "IMG_9811.jpg",
+"fp": "d396d31ed2c6f25ef07ef078f278f138e13ae12ee136c336c35ec75ee14ee35c",
+"size": 432802,
+"taken": "2024-07-29 19:49:34",
+"date": "2024-07-29",
+"place": "Fót, Magyarország",
+"bg": "backgrounds/IMG_9811.jpg"
+},
+{
+"file": "IMG_9817.jpg",
+"fp": "7ff8fce0dc6eb03cc3ff3e0e007e5ffa91518e531e523270024114ac54d92158",
+"size": 514226,
+"taken": "2026-08-22 13:48:57",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9817.jpg"
+},
+{
+"file": "IMG_9819.jpg",
+"fp": "11cb31c77f1a679387db801f9011118309e700f0636931d60fc24a883a2ada60",
+"size": 534908,
+"taken": "2026-08-22 13:57:03",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9819.jpg"
+},
+{
+"file": "IMG_9823.jpg",
+"fp": "fe1cfe1cff31ff83c703e700e7066624f625de05fe07ff0ebf0ebf1f3f0f3e8e",
+"size": 414247,
+"taken": "2026-08-22 14:17:04",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9823.jpg"
+},
+{
+"file": "IMG_9824.jpg",
+"fp": "1e5ba69de69ee6ed7ec9348c25ac6caea61fe71fe71be49f745bf673d31b9b1f",
+"size": 569715,
+"taken": "2026-08-22 14:17:27",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9824.jpg"
+},
+{
+"file": "IMG_9835.jpg",
+"fp": "987371e071c06181e1f16318370f1f0f670f8383a39c8b87490318116c397471",
+"size": 487132,
+"taken": "2026-08-22 14:30:13",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9835.jpg"
+},
+{
+"file": "IMG_9838.jpg",
+"fp": "66386e387c709070113001700774166436761f5a1f7906f808fc11f323fcc7fa",
+"size": 696940,
+"taken": "2026-08-22 14:44:47",
+"date": "2026-08-22",
+"bg": "backgrounds/IMG_9838.jpg"
+},
+{
+"file": "IMG_9843.jpg",
+"fp": "38dc0c6146e363f530ec02461878187e00ff2674006f790a6e324e25a39d08d8",
+"size": 697833,
+"taken": "2026-08-22 14:55:09",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9843.jpg"
+},
+{
+"file": "IMG_9845.jpg",
+"fp": "3b6e679ee79317133723055c400f04cf4c5b073b00c9041d0c130047004b206c",
+"size": 661800,
+"taken": "2026-08-22 14:58:08",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9845.jpg"
+},
+{
+"file": "IMG_9855.jpg",
+"fp": "638e330c967c8728673f742e679d669fa617b6176116e117a197b1dda13f211f",
+"size": 567014,
+"taken": "2026-08-22 15:17:22",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9855.jpg"
+},
+{
+"file": "IMG_9862.jpg",
+"fp": "f2093d383538707910054b1d724df209f05970db701334231c653ca1f167336b",
+"size": 631989,
+"taken": "2026-08-22 15:57:54",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9862.jpg"
+},
+{
+"file": "IMG_9868.jpg",
+"fp": "845704378c3290e191c181e0c032c21ce9fce9e3c060126c06e324e144274c0f",
+"size": 684867,
+"taken": "2026-08-22 16:02:05",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9868.jpg"
+},
+{
+"file": "IMG_9869.jpg",
+"fp": "227f067fce330c250e0f0666034691805ba05fc15c4602260798b64c66676671",
+"size": 624720,
+"taken": "2026-08-22 16:02:09",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9869.jpg"
+},
+{
+"file": "IMG_9870.jpg",
+"fp": "18380c388039988fe01e60b9059c037e013e079b439f72efd5bfdc5766716654",
+"size": 502564,
+"taken": "2026-08-22 16:03:31",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9870.jpg"
+},
+{
+"file": "IMG_9876.jpg",
+"fp": "0f188c3fc0bfe0ffe1df70b7780a5f9c8fe35e40704fe0eec18f80b884b8443c",
+"size": 568188,
+"taken": "2026-08-22 16:12:57",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9876.jpg"
+},
+{
+"file": "IMG_9877.jpg",
+"fp": "39c7080f1e7b0af0f9b913b19806c8ce01ca10b102e1c765c08e9984c9dbc332",
+"size": 460780,
+"taken": "2026-08-22 16:15:20",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9877.jpg"
+},
+{
+"file": "IMG_9879.jpg",
+"fp": "79fc31dc30fc230ed9127a11c453e01613370475c91c4e08505c5032c033c00f",
+"size": 537268,
+"taken": "2026-08-22 16:16:29",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9879.jpg"
+},
+{
+"file": "IMG_9881.jpg",
+"fp": "b0d1f519819e8117178539614908c23cc37939031710f11cf31eb13323cf9b40",
+"size": 479069,
+"taken": "2026-08-22 16:18:01",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9881.jpg"
+},
+{
+"file": "IMG_9891.jpg",
+"fp": "05f300fb007f01bf03df79fc3e893e013b1f5b98da710c713ce1f1c8c5f8c391",
+"size": 585907,
+"taken": "2026-08-22 19:33:03",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9891.jpg"
+},
+{
+"file": "IMG_9901.jpg",
+"fp": "0a1d01e7838f8267c27932193a3e3a3c3b9c1290f084e0336023502329210c81",
+"size": 484634,
+"taken": "2026-08-22 19:49:47",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9901.jpg"
+},
+{
+"file": "IMG_9911.jpg",
+"fp": "f060f82058603cf00f680b03ac0f3c643437b83770337923713770a732b836fc",
+"size": 521879,
+"taken": "2026-08-22 19:55:04",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9911.jpg"
+},
+{
+"file": "IMG_9912.jpg",
+"fp": "f060f020b8603cf00f480b23ad0f3c653417b833783339a3f937789332b832bc",
+"size": 537970,
+"taken": "2026-08-22 19:55:06",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9912.jpg"
+},
+{
+"file": "IMG_9916.jpg",
+"fp": "70bcbe18bf50a127101f04340784005484d3a4f3ccf3cce308f318f738e720f7",
+"size": 580949,
+"taken": "2026-08-22 20:00:31",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9916.jpg"
+},
+{
+"file": "IMG_9919.jpg",
+"fp": "c0397047f84ff8cfbc8fc133001e0418851980a7c4e7e0e7c9e789e799ef99cf",
+"size": 542164,
+"taken": "2026-08-22 20:04:14",
+"date": "2026-08-22",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9919.jpg"
+},
+{
+"file": "IMG_9933.jpg",
+"fp": "0f1f7b1f871dc35c974727871d8e13ff07f9cc9167915bf34a73b9f388d382c9",
+"size": 722588,
+"taken": "2026-08-23 13:20:46",
+"date": "2026-08-23",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9933.jpg"
+},
+{
+"file": "IMG_9943.jpg",
+"fp": "1ba01f803be07b04fb0efb06de13dc33dcb5fa21fe21fe40fe40fa0afa39e0f9",
+"size": 373842,
+"taken": "2026-08-23 15:11:54",
+"date": "2026-08-23",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9943.jpg"
+},
+{
+"file": "IMG_9945.jpg",
+"fp": "64c001e083e2ce813989cd21cb854ee346652f0d4f0d9705438443c603cf11ef",
+"size": 495598,
+"taken": "2026-08-23 15:12:09",
+"date": "2026-08-23",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9945.jpg"
+},
+{
+"file": "IMG_9983.jpg",
+"fp": "0bf001f003f0079800306061676177e03fc07c407e407748f361f6b07670e759",
+"size": 431822,
+"taken": "2026-08-23 16:40:11",
+"date": "2026-08-23",
+"place": "West Yellowstone, Egyesült Államok",
+"bg": "backgrounds/IMG_9983.jpg"
+},
+{
+"file": "IMG_9988.jpg",
+"fp": "e7e7f3e3df87df8d4789429f401fc879907380ef80df804f03999789df0ddf0a",
+"size": 629941,
+"taken": "2026-08-23 17:00:26",
+"date": "2026-08-23",
+"bg": "backgrounds/IMG_9988.jpg"
+},
+{
+"file": "cbe849c3-353c-4ce7-b03c-61d4a6c5c667.jpg",
+"fp": "0f7c0f1f0f1f0e1b0c38e8b88034983018a018901080e188e1807982f918f0e8",
+"size": 405179,
+"bg": "backgrounds/cbe849c3-353c-4ce7-b03c-61d4a6c5c667.jpg"
+},
+{
+"file": "fb928c5f-68cc-4408-a53d-ff2f02d16709.jpg",
+"fp": "0af80050c003c003f102b1c391c334c33c4336833d823d1e3d1e270c2f0c2e8c",
+"size": 196554,
+"bg": "backgrounds/fb928c5f-68cc-4408-a53d-ff2f02d16709.jpg"
+}
+]
