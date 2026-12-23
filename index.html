@@ -16,6 +16,9 @@
     -webkit-tap-highlight-color: rgba(0,0,0,0);
     cursor: pointer;
   }
+  /* set by fitScreen(): the page is as tall as the real screen */
+  html.tall, html.tall body { overflow: visible; }
+  html.tall body { position: relative; }
   .slide {
     position: absolute; top: 0; left: 0; right: 0; bottom: 0;
     background-color: #000; background-repeat: no-repeat;
@@ -184,14 +187,35 @@ var REFRESH_MINUTES = 30; // look for new photos (and page changes) this often
     if (paused) { clearTimeout(timer); } else { showNext(); }
   }
 
+  // Opened from the home screen with a see-through status bar, some iPads say
+  // the page is about 20 px shorter than the screen, which leaves a black bar at
+  // the bottom. Then use the real screen height.
+  function fitScreen() {
+    var root = document.documentElement, w = window.innerWidth, h = window.innerHeight;
+    var full = w > h ? Math.min(screen.width, screen.height) : Math.max(screen.width, screen.height);
+    var gap = full - h;
+    var tall = window.navigator.standalone && gap > 0 && gap <= 60;
+    root.className = tall ? 'tall' : '';
+    root.style.height = document.body.style.height = tall ? full + 'px' : '';
+    window.scrollTo(0, 0);
+  }
+  fitScreen();
+  setTimeout(fitScreen, 500);
+  setTimeout(fitScreen, 3000);
+  window.addEventListener('resize', fitScreen, false);
+  window.addEventListener('orientationchange', function () { setTimeout(fitScreen, 500); }, false);
+  window.addEventListener('scroll', function () {
+    if (window.pageYOffset || window.pageXOffset) { window.scrollTo(0, 0); }
+  }, false);
+
   var touched = false;
   document.addEventListener('touchend', function (e) {
     touched = true; e.preventDefault(); togglePause();
-  }, false);
+  }, { passive: false });
   document.addEventListener('click', function () {
     if (!touched) { togglePause(); }
   }, false);
-  document.addEventListener('touchmove', function (e) { e.preventDefault(); }, false);
+  document.addEventListener('touchmove', function (e) { e.preventDefault(); }, { passive: false });
 
   if (SETTINGS.showClock) {
     updateClock();
