@@ -34,9 +34,9 @@
   .slide .fg { -webkit-background-size: contain; background-size: contain; }
   #caption {
     position: absolute; right: 24px; bottom: 20px; max-width: 70%;
-    text-align: right; color: #fff; font-size: 18px; font-weight: 300;
+    text-align: right; color: #ff7a00; font-size: 21px; font-weight: 400;
     letter-spacing: 0.3px; line-height: 1.35;
-    text-shadow: 0 1px 6px rgba(0,0,0,0.9);
+    text-shadow: 0 1px 3px rgba(0,0,0,0.95), 0 0 10px rgba(255,100,0,0.55);
     opacity: 0;
     -webkit-transition: opacity 1.5s ease-in-out;
     transition: opacity 1.5s ease-in-out;
@@ -72,7 +72,7 @@
 var SETTINGS = {
   interval: 15,      // seconds per photo
   shuffle: true,     // true = random order, false = list order
-  showClock: true,   // true = show clock and date in the corner
+  showClock: false,   // true = show clock and date in the corner
   fit: 'contain',    // 'contain' = whole photo visible, 'cover' = fill screen (may crop)
   blurFill: true,    // fill the black bars beside portrait photos with a soft blurred copy
   showPlace: true,   // show where the photo was taken (bottom right)
