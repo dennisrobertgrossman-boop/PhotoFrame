@@ -56,6 +56,7 @@
     text-align: center; color: #fff; font-size: 26px;
     text-shadow: 0 1px 6px rgba(0,0,0,0.9); display: none;
   }
+  #info { font-size: 13px; margin-top: 10px; opacity: 0.8; }
   #empty {
     position: absolute; top: 40%; left: 0; right: 0; text-align: center;
     color: #aaa; font-size: 20px; padding: 0 30px; display: none;
@@ -67,7 +68,7 @@
 <div id="b" class="slide"><div class="bg"></div><div class="fg"></div></div>
 <div id="caption"></div>
 <div id="clock"><div id="time"></div><div id="date"></div></div>
-<div id="paused">&#10074;&#10074; Szünet</div>
+<div id="paused">&#10074;&#10074; Szünet<div id="info"></div></div>
 <div id="empty">Még nincs fotó. Tölts fel képeket a GitHubon a photos mappába, pár perc múlva megjelennek.</div>
 
 <script>
@@ -193,10 +194,20 @@ var REFRESH_MINUTES = 30; // look for new photos (and page changes) this often
   function fitScreen() {
     var root = document.documentElement, w = window.innerWidth, h = window.innerHeight;
     var full = w > h ? Math.min(screen.width, screen.height) : Math.max(screen.width, screen.height);
-    var gap = full - h;
-    var tall = window.navigator.standalone && gap > 0 && gap <= 60;
+    // Do not trust the reported height: iOS 12 can report the full height and
+    // still lay the page out 20 px too short. So always set it from the screen.
+    var tall = window.navigator.standalone && full - h <= 60;
     root.className = tall ? 'tall' : '';
     root.style.height = document.body.style.height = tall ? full + 'px' : '';
+    root.style.minHeight = document.body.style.minHeight = tall ? full + 'px' : '';
+    var boxes = [slides[0], slides[1]];
+    for (var i = 0; i < boxes.length; i++) {
+      boxes[i].style.bottom = tall ? 'auto' : '';
+      boxes[i].style.height = tall ? full + 'px' : '';
+    }
+    document.getElementById('info').textContent = 'v3 \u00b7 ' + (window.navigator.standalone ? 'app' : 'web') +
+      ' \u00b7 screen ' + screen.width + 'x' + screen.height + ' \u00b7 window ' + w + 'x' + h +
+      ' \u00b7 page ' + root.clientHeight + ' \u00b7 photo ' + Math.round(slides[0].getBoundingClientRect().height);
     window.scrollTo(0, 0);
   }
   fitScreen();
