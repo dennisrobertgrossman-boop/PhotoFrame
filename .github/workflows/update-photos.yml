@@ -4,10 +4,13 @@ on:
   push:
     branches: [main]
     paths: ['photos/**']
+  schedule:
+    - cron: '17 2 * * *'   # every night, 3:17 in winter / 4:17 in summer in Budapest
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: write       # only to keep the nightly run switched on
 
 concurrency:
   group: update-photos
@@ -28,6 +31,14 @@ jobs:
       - name: Install image tools
         run: pip install --quiet pillow pillow-heif reverse_geocode babel
 
+      - name: Fetch new photos from the shared Drive folder
+        if: github.event_name != 'push'
+        id: drive
+        continue-on-error: true
+        env:
+          DRIVE_FOLDER: ${{ secrets.DRIVE_FOLDER }}
+        run: python scripts/fetch_from_drive.py
+
       - name: Convert, shrink, read date and place, write photos.json
         run: python scripts/process_photos.py
 
@@ -35,7 +46,8 @@ jobs:
         run: |
           git config user.name "photo-list-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A photos photos.json backgrounds
+          touch drive_seen.json
+          git add -A photos photos.json backgrounds drive_seen.json
           if git diff --cached --quiet; then
             echo "Nothing to commit"
           else
@@ -43,3 +55,14 @@ jobs:
             git pull --rebase
             git push
           fi
+
+      - name: Keep the nightly run on   # GitHub pauses it after 60 quiet days
+        if: github.event_name == 'schedule'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/update-photos.yml/enable"
+
+      - name: Report a problem with the Drive folder   # makes GitHub send an email
+        if: steps.drive.outcome == 'failure'
+        run: exit 1

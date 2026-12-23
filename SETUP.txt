@@ -15,6 +15,8 @@ DIGITAL PHOTO FRAME FOR AN OLD IPAD — SETUP
          deleted. Burst shots taken a second apart are kept,
        * updates the photo list (photos.json). You never edit any code.
    - Keep your originals elsewhere: the copies on GitHub are the smaller ones.
+   - Photos uploaded directly here keep their original, with its exact location,
+     in the repository's public history. The Drive folder (1b) avoids that.
    - You can delete the 3 sample photos the same way (open one -> Delete file).
    - JPG, PNG and iPhone HEIC photos all work.
    - In index.html, SETTINGS lets you change the interval, shuffle, clock, fit,
@@ -23,6 +25,21 @@ DIGITAL PHOTO FRAME FOR AN OLD IPAD — SETUP
      a soft, blurred copy of the same photo above and below instead of black
      bars (blurFill). If you ever turn the iPad on its side, the page adapts
      by itself: then the blurred fill appears beside upright photos.
+
+1b. ADD PHOTOS THE EASY WAY: THE SHARED DRIVE FOLDER
+   - Drop photos into the shared Google Drive folder, from any phone or computer.
+   - Every night, around 3-4 am, GitHub fetches the new ones and does everything
+     listed above. Videos are ignored. Nothing is changed or deleted in Drive.
+   - To run it right away: repository -> Actions -> "Update photo list" ->
+     Run workflow.
+   - Deleting a photo in Drive does not remove it from the frame. Delete it in
+     the photos folder here instead; it will not come back.
+   - Setup, once: share the Drive folder as "Anyone with the link: Viewer", then
+     repository -> Settings -> Secrets and variables -> Actions -> New repository
+     secret, name DRIVE_FOLDER, value: the folder's link.
+     NEVER write that link into a file here: this repository is public, and the
+     originals in Drive still contain exact locations.
+   - If the folder cannot be read, the run fails and GitHub sends you an email.
 
 2. PUT IT ONLINE FOR FREE (GitHub Pages)
    - Make a free account at github.com.
