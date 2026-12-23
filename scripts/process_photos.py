@@ -226,6 +226,24 @@ def save_photo(im, path):
     return os.path.basename(out)
 
 
+def give_back(name):
+    """A file from the Drive folder could not be used: do not publish the
+    original, and do not count it as done, so that it stays in Drive."""
+    try:
+        with open('.drive_new.json', encoding='utf-8') as fh:
+            mark = json.load(fh).get(name)
+        if not mark:
+            return
+        with open('drive_seen.json', encoding='utf-8') as fh:
+            seen = json.load(fh)
+        with open('drive_seen.json', 'w', encoding='utf-8') as fh:
+            json.dump([m for m in seen if m != mark], fh, indent=0)
+        os.remove(os.path.join(PHOTO_DIR, name))
+        print('Left in Drive: %s' % name)
+    except (OSError, ValueError):
+        pass
+
+
 def main():
     entries = load_list()
     present = set(os.listdir(PHOTO_DIR))
@@ -263,6 +281,7 @@ def main():
             im, taken, gps, fp = read_photo(path)
         except Exception as err:            # one bad file must not stop the rest
             print('Skipped %s: %s' % (name, err))
+            give_back(name)
             continue
         if is_duplicate(fp, taken, known):
             im.close()
@@ -274,6 +293,7 @@ def main():
             out = save_photo(im, path)
         except Exception as err:
             print('Skipped %s: %s' % (name, err))
+            give_back(name)
             continue
         known.append((fp, taken))
         print('Prepared %s -> %s (taken %s, gps %s)' % (name, out, taken, 'yes' if gps else 'no'))

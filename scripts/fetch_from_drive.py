@@ -6,7 +6,9 @@ and the originals in Drive still hold their exact GPS position. For the same
 reason nothing here prints a Drive ID or link: the run logs are public too.
 
 drive_seen.json remembers what was already fetched (as fingerprints, not IDs),
-so a photo you delete from the frame does not come back the next night.
+so a photo you delete from the frame does not come back the next night. The
+clean-up script in Google Drive reads the same list: it only removes photos from
+the Drive folder that are listed there, so that really are on the frame.
 """
 import hashlib
 import html
@@ -22,6 +24,7 @@ import urllib.request
 
 PHOTO_DIR = 'photos'
 SEEN_FILE = 'drive_seen.json'
+NEW_FILE = '.drive_new.json'        # file name -> mark, for process_photos.py only
 READY_EXT = ('.jpg', '.jpeg', '.png', '.heic', '.heif')
 MAX_PER_RUN = 400
 MAX_FILE = 60 * 1024 * 1024
@@ -119,6 +122,7 @@ def main():
     except (OSError, ValueError):
         seen = set()
 
+    new = {}
     size = site_size()
     added = skipped = failed = 0
     os.makedirs(PHOTO_DIR, exist_ok=True)
@@ -150,8 +154,10 @@ def main():
             continue
         # The extra letters keep it from replacing another photo of the same name
         stem = re.sub(r'[^\w.-]+', '_', stem).strip('._')[:60] or 'photo'
-        with open(os.path.join(PHOTO_DIR, '%s_%s%s' % (stem, mark[:6], ext)), 'wb') as fh:
+        out = '%s_%s%s' % (stem, mark[:6], ext)
+        with open(os.path.join(PHOTO_DIR, out), 'wb') as fh:
             fh.write(data)
+        new[out] = mark
         seen.add(mark)
         size += 700 * 1024                     # typical size after shrinking
         added += 1
@@ -159,6 +165,8 @@ def main():
 
     with open(SEEN_FILE, 'w', encoding='utf-8') as fh:
         json.dump(sorted(seen), fh, indent=0)
+    with open(NEW_FILE, 'w', encoding='utf-8') as fh:
+        json.dump(new, fh)
     print('Drive folder: %d files, %d new photos, %d not photos, %d failed'
           % (len(files), added, skipped, failed))
     return 0

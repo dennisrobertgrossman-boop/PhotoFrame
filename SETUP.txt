@@ -68,7 +68,7 @@ DIGITAL PHOTO FRAME FOR AN OLD IPAD — SETUP
 4. USING IT
    - Tap the screen to pause / resume.
    - New photos appear on the iPad by themselves: the page checks for them every
-     6 hours. If the Wi-Fi drops, it keeps showing the photos it already has.
+     30 minutes, and loads design changes by itself too. If the Wi-Fi drops, it keeps showing the photos it already has.
 
 Safety: an old iPad plugged in all day can have a swelling battery. If the
 screen starts to bulge or lift, unplug it and stop using it.

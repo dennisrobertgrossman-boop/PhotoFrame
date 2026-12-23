@@ -83,7 +83,7 @@ var SETTINGS = {
    Nothing to edit here. Just upload photos into the "photos" folder on GitHub.
    GitHub then shrinks them and writes the list (photos.json) by itself. */
 var PHOTOS = [];
-var REFRESH_HOURS = 6; // look for new photos every few hours
+var REFRESH_MINUTES = 30; // look for new photos (and page changes) this often
 
 /* ===================== CODE (no need to edit) ===================== */
 (function () {
@@ -203,7 +203,24 @@ var REFRESH_HOURS = 6; // look for new photos every few hours
   // Load the photo list that GitHub writes automatically. If the internet is
   // down, keep showing the photos we already have and try again later
   // (never reload the whole page: offline, that would leave an error screen).
-  var started = false;
+  var started = false, lastList = '', pageText = '';
+
+  // If the page itself was updated on GitHub, load the new version. The new
+  // page has just been downloaded, so the internet is certainly working.
+  function checkPage() {
+    var req = new XMLHttpRequest();
+    req.open('GET', 'index.html?t=' + new Date().getTime(), true);
+    req.onreadystatechange = function () {
+      if (req.readyState !== 4 || req.status !== 200) { return; }
+      if (req.responseText.indexOf('id="caption"') < 0) { return; } // not our page
+      if (!pageText) { pageText = req.responseText; return; }
+      if (req.responseText !== pageText) { location.reload(true); }
+    };
+    req.send();
+  }
+  checkPage();
+  setInterval(checkPage, REFRESH_MINUTES * 60 * 1000);
+
   function loadList() {
     var xhr = new XMLHttpRequest();
     xhr.open('GET', 'photos.json?t=' + new Date().getTime(), true);
@@ -221,7 +238,8 @@ var REFRESH_HOURS = 6; // look for new photos every few hours
           }
         } catch (err) { list = null; }
       }
-      if (list !== null) {
+      if (list !== null && xhr.responseText !== lastList) {   // only when something changed
+        lastList = xhr.responseText;
         PHOTOS = list;
         order = []; index = -1;   // new round with the new list
       }
@@ -233,7 +251,7 @@ var REFRESH_HOURS = 6; // look for new photos every few hours
       }
       emptyEl.style.display = 'none';
       if (!started) { started = true; showNext(); }
-      setTimeout(loadList, (list === null ? 0.25 : REFRESH_HOURS) * 60 * 60 * 1000);
+      setTimeout(loadList, (list === null ? 15 : REFRESH_MINUTES) * 60 * 1000);
     };
     xhr.send();
   }
