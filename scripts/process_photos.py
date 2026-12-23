@@ -128,6 +128,24 @@ def read_gps(exif):
     return lat, lon
 
 
+# Neighbourhoods of big cities show as the city itself
+CITY_PARTS = {'Christianshavn': 'Koppenhága', 'Copenhagen': 'Koppenhága',
+              'Frederiksberg': 'Koppenhága', 'Opéra': 'Párizs'}
+
+
+def big_city(town, hit):
+    if hit.get('state') == 'Budapest':
+        return 'Budapest'
+    if hit.get('state') in ('Vienna', 'Wien') or hit.get('state') == 'State of Vienna':
+        return 'Bécs'
+    if hit.get('country_code') == 'FR':
+        if hit.get('county') == 'Paris' or town.startswith('Paris '):
+            return 'Párizs'
+        if town.startswith('Marseille '):
+            return 'Marseille'
+    return CITY_PARTS.get(town, town)
+
+
 def place_names(coords):
     """Town + country (country in Hungarian) for each coordinate, offline."""
     if not coords:
@@ -140,6 +158,7 @@ def place_names(coords):
         town = (hit.get('city') or '').strip()
         # "Budapest VI. kerület" -> "Budapest" (the nearest district is often wrong)
         town = re.sub(r'\s+[IVXLC]+\.\s*kerület$', '', town)
+        town = big_city(town, hit)
         cc = hit.get('country_code', '')
         country = countries.get(cc, hit.get('country', cc))
         names.append(', '.join(x for x in (town, country) if x))
@@ -148,7 +167,7 @@ def place_names(coords):
 
 def make_background(name):
     """Tiny, blurred, darkened copy used behind portrait photos on a landscape screen."""
-    out = os.path.join(BG_DIR, os.path.splitext(name)[0] + '.jpg')
+    out = os.path.join(BG_DIR, name if name.lower().endswith('.jpg') else name + '.jpg')
     if os.path.exists(out):
         return out
     with Image.open(os.path.join(PHOTO_DIR, name)) as im:
@@ -161,9 +180,13 @@ def make_background(name):
 
 
 def free_name(base):
+    # compare without upper/lower case: IMG_1.HEIC must not become IMG_1.jpg
+    # next to a different photo called IMG_1.JPG
+    folder = os.path.dirname(base)
+    taken = {f.lower() for f in os.listdir(folder or '.')}
     out = base + '.jpg'
     n = 1
-    while os.path.exists(out):
+    while os.path.basename(out).lower() in taken:
         out = '%s_%d.jpg' % (base, n)
         n += 1
     return out
